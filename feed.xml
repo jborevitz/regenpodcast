@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+ <channel>
+  <title>Ground Truth: Regenerative Agriculture Research</title>
+  <link>https://github.com/jborevitz/regenpodcast</link>
+  <atom:link href="https://raw.githubusercontent.com/jborevitz/regenpodcast/main/feed.xml" rel="self" type="application/rss+xml"/>
+  <language>en-au</language>
+  <description>A research briefing on regenerative agriculture in south-eastern Australia, organised around five cycles: light, water, soil minerals, ecosystems and succession, and the human economy. Recent science and market data, with evidence and speculation clearly separated. Voices are synthetic (Kokoro TTS).</description>
+  <itunes:author>Ground Truth</itunes:author>
+  <itunes:summary>Research-led regenerative agriculture podcast anchored on the Monaro and Southern Tablelands, NSW.</itunes:summary>
+  <itunes:image href="https://raw.githubusercontent.com/jborevitz/regenpodcast/main/cover.jpg"/>
+  <image><url>https://raw.githubusercontent.com/jborevitz/regenpodcast/main/cover.jpg</url><title>Ground Truth: Regenerative Agriculture Research</title><link>https://github.com/jborevitz/regenpodcast</link></image>
+  <itunes:category text="Science"><itunes:category text="Earth Sciences"/></itunes:category>
+  <itunes:category text="Business"/>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:type>episodic</itunes:type>
+  <item>
+   <title>Cycle 5: The human cycle</title>
+   <description>Livestock supply cycles, export markets, land value capitalisation, Jindabyne, carbon and natural capital investment, and the Bombala softwood gap.</description>
+   <itunes:summary>Livestock supply cycles, export markets, land value capitalisation, Jindabyne, carbon and natural capital investment, and the Bombala softwood gap.</itunes:summary>
+   <enclosure url="https://raw.githubusercontent.com/jborevitz/regenpodcast/main/audio/Ep5-Human-Economy.mp3" length="10388247" type="audio/mpeg"/>
+   <guid isPermaLink="false">groundtruth-audio/Ep5-Human-Economy.mp3</guid>
+   <pubDate>Sun, 13 Dec 2026 09:24:00 +0000</pubDate>
+   <itunes:duration>00:14:25</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Cycle 4: Ecosystems and succession</title>
+   <description>State-and-transition models, nutrient thresholds and sugar addition, kangaroo grass and fire, lovegrass apomixis, ribbon gum dieback, and grazing meta-analyses.</description>
+   <itunes:summary>State-and-transition models, nutrient thresholds and sugar addition, kangaroo grass and fire, lovegrass apomixis, ribbon gum dieback, and grazing meta-analyses.</itunes:summary>
+   <enclosure url="https://raw.githubusercontent.com/jborevitz/regenpodcast/main/audio/Ep4-Ecosystems-Succession.mp3" length="11080023" type="audio/mpeg"/>
+   <guid isPermaLink="false">groundtruth-audio/Ep4-Ecosystems-Succession.mp3</guid>
+   <pubDate>Sun, 13 Dec 2026 09:23:00 +0000</pubDate>
+   <itunes:duration>00:15:22</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Cycle 3: Soil minerals</title>
+   <description>Nitrogen fixation, acidity and rhizobia, phosphorus-efficient legumes, MAOM saturation, soil carbon credits, enhanced rock weathering, and the evidence on microbial products.</description>
+   <itunes:summary>Nitrogen fixation, acidity and rhizobia, phosphorus-efficient legumes, MAOM saturation, soil carbon credits, enhanced rock weathering, and the evidence on microbial products.</itunes:summary>
+   <enclosure url="https://raw.githubusercontent.com/jborevitz/regenpodcast/main/audio/Ep3-Soil-Minerals.mp3" length="11845815" type="audio/mpeg"/>
+   <guid isPermaLink="false">groundtruth-audio/Ep3-Soil-Minerals.mp3</guid>
+   <pubDate>Sun, 13 Dec 2026 09:22:00 +0000</pubDate>
+   <itunes:duration>00:16:26</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Cycle 2: Water</title>
+   <description>Transpiration efficiency and carbon isotope breeding, water-limited yield, the soil sponge evidence, vertic clays, swampy meadows and rehydration, and alpine peatlands.</description>
+   <itunes:summary>Transpiration efficiency and carbon isotope breeding, water-limited yield, the soil sponge evidence, vertic clays, swampy meadows and rehydration, and alpine peatlands.</itunes:summary>
+   <enclosure url="https://raw.githubusercontent.com/jborevitz/regenpodcast/main/audio/Ep2-Water.mp3" length="11506551" type="audio/mpeg"/>
+   <guid isPermaLink="false">groundtruth-audio/Ep2-Water.mp3</guid>
+   <pubDate>Sun, 13 Dec 2026 09:21:00 +0000</pubDate>
+   <itunes:duration>00:15:58</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Cycle 1: Light</title>
+   <description>Photosynthetic efficiency limits, Monteith and leaf area under grazing, C3 vs C4 and the BioCON reversal, engineering photoprotection, belowground carbon allocation, and reading light capture from Sentinel-2.</description>
+   <itunes:summary>Photosynthetic efficiency limits, Monteith and leaf area under grazing, C3 vs C4 and the BioCON reversal, engineering photoprotection, belowground carbon allocation, and reading light capture from Sentinel-2.</itunes:summary>
+   <enclosure url="https://raw.githubusercontent.com/jborevitz/regenpodcast/main/audio/Ep1-Light.mp3" length="13444215" type="audio/mpeg"/>
+   <guid isPermaLink="false">groundtruth-audio/Ep1-Light.mp3</guid>
+   <pubDate>Sun, 13 Dec 2026 09:20:00 +0000</pubDate>
+   <itunes:duration>00:18:39</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>v1 Ep5: Water and carbon cycles</title>
+   <description>Stomata to landscapes: the soil sponge, swampy meadows and Mulloon rehydration, and Kosciuszko peatlands.</description>
+   <itunes:summary>Stomata to landscapes: the soil sponge, swampy meadows and Mulloon rehydration, and Kosciuszko peatlands.</itunes:summary>
+   <enclosure url="https://raw.githubusercontent.com/jborevitz/regenpodcast/main/v1/audio/Ep5-Water-and-Carbon.mp3" length="14353719" type="audio/mpeg"/>
+   <guid isPermaLink="false">groundtruth-v1/audio/Ep5-Water-and-Carbon.mp3</guid>
+   <pubDate>Sun, 13 Dec 2026 09:13:00 +0000</pubDate>
+   <itunes:duration>00:19:55</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>v1 Ep4: Carbon and microbes</title>
+   <description>Soil carbon ACCUs, POM vs MAOM, the Berridale trial, biochar and rock weathering, microbial products and nitrogen fixation.</description>
+   <itunes:summary>Soil carbon ACCUs, POM vs MAOM, the Berridale trial, biochar and rock weathering, microbial products and nitrogen fixation.</itunes:summary>
+   <enclosure url="https://raw.githubusercontent.com/jborevitz/regenpodcast/main/v1/audio/Ep4-Carbon-and-Microbes.mp3" length="15251415" type="audio/mpeg"/>
+   <guid isPermaLink="false">groundtruth-v1/audio/Ep4-Carbon-and-Microbes.mp3</guid>
+   <pubDate>Sun, 13 Dec 2026 09:12:00 +0000</pubDate>
+   <itunes:duration>00:21:10</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>v1 Ep3: Eyes in the sky</title>
+   <description>Sentinel-2, PaddockTS paddock time series, the shelterbelts package and TERN national tree map, and agroforestry.</description>
+   <itunes:summary>Sentinel-2, PaddockTS paddock time series, the shelterbelts package and TERN national tree map, and agroforestry.</itunes:summary>
+   <enclosure url="https://raw.githubusercontent.com/jborevitz/regenpodcast/main/v1/audio/Ep3-Eyes-in-the-Sky.mp3" length="12953463" type="audio/mpeg"/>
+   <guid isPermaLink="false">groundtruth-v1/audio/Ep3-Eyes-in-the-Sky.mp3</guid>
+   <pubDate>Sun, 13 Dec 2026 09:11:00 +0000</pubDate>
+   <itunes:duration>00:17:58</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>v1 Ep2: Sheep, cattle and the regional economy</title>
+   <description>Sheep, wool and cattle markets, land values, carbon buyers, Jindabyne tree changers and Bombala forestry.</description>
+   <itunes:summary>Sheep, wool and cattle markets, land values, carbon buyers, Jindabyne tree changers and Bombala forestry.</itunes:summary>
+   <enclosure url="https://raw.githubusercontent.com/jborevitz/regenpodcast/main/v1/audio/Ep2-Sheep-Cattle-and-the-Economy.mp3" length="14517015" type="audio/mpeg"/>
+   <guid isPermaLink="false">groundtruth-v1/audio/Ep2-Sheep-Cattle-and-the-Economy.mp3</guid>
+   <pubDate>Sun, 13 Dec 2026 09:10:00 +0000</pubDate>
+   <itunes:duration>00:20:09</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>v1 Ep1: Reading the Monaro from the road</title>
+   <description>Treeless basalt plains, native grasslands, ribbon gum dieback, improved pastures, lovegrass, no-till and rotational grazing, and regional comparisons.</description>
+   <itunes:summary>Treeless basalt plains, native grasslands, ribbon gum dieback, improved pastures, lovegrass, no-till and rotational grazing, and regional comparisons.</itunes:summary>
+   <enclosure url="https://raw.githubusercontent.com/jborevitz/regenpodcast/main/v1/audio/Ep1-Reading-the-Monaro.mp3" length="18608919" type="audio/mpeg"/>
+   <guid isPermaLink="false">groundtruth-v1/audio/Ep1-Reading-the-Monaro.mp3</guid>
+   <pubDate>Sun, 13 Dec 2026 09:09:00 +0000</pubDate>
+   <itunes:duration>00:25:50</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+ </channel>
+</rss>

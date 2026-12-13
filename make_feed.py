@@ -1,0 +1,66 @@
+import os, subprocess, html, datetime
+from email.utils import format_datetime
+from PIL import Image, ImageDraw, ImageFont
+R=os.path.dirname(os.path.abspath(__file__)); BASE="https://raw.githubusercontent.com/jborevitz/regenpodcast/main/"
+# cover art
+W=3000; im=Image.new("RGB",(W,W),(46,64,43)); d=ImageDraw.Draw(im)
+for i in range(12):  # rolling hills bands
+    y=1900+i*95; d.ellipse((-800+i*120, y, W+800-i*90, y+1800), fill=(70+i*6, 95+i*5, 55+i*3))
+d.ellipse((2150,450,2650,950), fill=(240,200,90))
+fb=ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf",360)
+fs=ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",130)
+d.text((220,700),"Ground",font=fb,fill=(250,245,230)); d.text((220,1080),"Truth",font=fb,fill=(250,245,230))
+d.text((230,1560),"Regenerative agriculture research",font=fs,fill=(235,230,210))
+d.text((230,1720),"Light · Water · Minerals · Ecosystems · People",font=ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",95),fill=(220,215,195))
+im.save(f"{R}/cover.jpg",quality=88)
+eps=[
+ ("v1/audio/Ep1-Reading-the-Monaro.mp3","v1 Ep1: Reading the Monaro from the road","Treeless basalt plains, native grasslands, ribbon gum dieback, improved pastures, lovegrass, no-till and rotational grazing, and regional comparisons.",9),
+ ("v1/audio/Ep2-Sheep-Cattle-and-the-Economy.mp3","v1 Ep2: Sheep, cattle and the regional economy","Sheep, wool and cattle markets, land values, carbon buyers, Jindabyne tree changers and Bombala forestry.",10),
+ ("v1/audio/Ep3-Eyes-in-the-Sky.mp3","v1 Ep3: Eyes in the sky","Sentinel-2, PaddockTS paddock time series, the shelterbelts package and TERN national tree map, and agroforestry.",11),
+ ("v1/audio/Ep4-Carbon-and-Microbes.mp3","v1 Ep4: Carbon and microbes","Soil carbon ACCUs, POM vs MAOM, the Berridale trial, biochar and rock weathering, microbial products and nitrogen fixation.",12),
+ ("v1/audio/Ep5-Water-and-Carbon.mp3","v1 Ep5: Water and carbon cycles","Stomata to landscapes: the soil sponge, swampy meadows and Mulloon rehydration, and Kosciuszko peatlands.",13),
+ ("audio/Ep1-Light.mp3","Cycle 1: Light","Photosynthetic efficiency limits, Monteith and leaf area under grazing, C3 vs C4 and the BioCON reversal, engineering photoprotection, belowground carbon allocation, and reading light capture from Sentinel-2.",20),
+ ("audio/Ep2-Water.mp3","Cycle 2: Water","Transpiration efficiency and carbon isotope breeding, water-limited yield, the soil sponge evidence, vertic clays, swampy meadows and rehydration, and alpine peatlands.",21),
+ ("audio/Ep3-Soil-Minerals.mp3","Cycle 3: Soil minerals","Nitrogen fixation, acidity and rhizobia, phosphorus-efficient legumes, MAOM saturation, soil carbon credits, enhanced rock weathering, and the evidence on microbial products.",22),
+ ("audio/Ep4-Ecosystems-Succession.mp3","Cycle 4: Ecosystems and succession","State-and-transition models, nutrient thresholds and sugar addition, kangaroo grass and fire, lovegrass apomixis, ribbon gum dieback, and grazing meta-analyses.",23),
+ ("audio/Ep5-Human-Economy.mp3","Cycle 5: The human cycle","Livestock supply cycles, export markets, land value capitalisation, Jindabyne, carbon and natural capital investment, and the Bombala softwood gap.",24),
+]
+items=[]
+for n,(path,title,desc,minute) in enumerate(eps):
+    full=f"{R}/{path}"; size=os.path.getsize(full)
+    dur=float(subprocess.check_output(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",full]).decode())
+    dt=datetime.datetime(2026,12,13,9,minute,tzinfo=datetime.timezone.utc)
+    h,m,s=int(dur//3600),int(dur%3600//60),int(dur%60)
+    items.append(f"""  <item>
+   <title>{html.escape(title)}</title>
+   <description>{html.escape(desc)}</description>
+   <itunes:summary>{html.escape(desc)}</itunes:summary>
+   <enclosure url="{BASE}{path}" length="{size}" type="audio/mpeg"/>
+   <guid isPermaLink="false">groundtruth-{path}</guid>
+   <pubDate>{format_datetime(dt)}</pubDate>
+   <itunes:duration>{h:02d}:{m:02d}:{s:02d}</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>""")
+items.reverse()
+feed=f"""<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+ <channel>
+  <title>Ground Truth: Regenerative Agriculture Research</title>
+  <link>https://github.com/jborevitz/regenpodcast</link>
+  <atom:link href="{BASE}feed.xml" rel="self" type="application/rss+xml"/>
+  <language>en-au</language>
+  <description>A research briefing on regenerative agriculture in south-eastern Australia, organised around five cycles: light, water, soil minerals, ecosystems and succession, and the human economy. Recent science and market data, with evidence and speculation clearly separated. Voices are synthetic (Kokoro TTS).</description>
+  <itunes:author>Ground Truth</itunes:author>
+  <itunes:summary>Research-led regenerative agriculture podcast anchored on the Monaro and Southern Tablelands, NSW.</itunes:summary>
+  <itunes:image href="{BASE}cover.jpg"/>
+  <image><url>{BASE}cover.jpg</url><title>Ground Truth: Regenerative Agriculture Research</title><link>https://github.com/jborevitz/regenpodcast</link></image>
+  <itunes:category text="Science"><itunes:category text="Earth Sciences"/></itunes:category>
+  <itunes:category text="Business"/>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:type>episodic</itunes:type>
+{chr(10).join(items)}
+ </channel>
+</rss>
+"""
+open(f"{R}/feed.xml","w").write(feed); print("ok", len(items))

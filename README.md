@@ -4,6 +4,15 @@ A research briefing podcast on regenerative agriculture in south-eastern Austral
 
 The series is organised around **five interacting cycles**: light, water, soil minerals, dynamic ecosystems and succession, and the human cycle (social, economic and international demand). See [EDITORIAL.md](EDITORIAL.md) for the editorial rules. The plan is weekly episodes.
 
+## Subscribe
+Podcast RSS feed (Apple Podcasts: Library → ⋯ → **Follow a Show by URL**):
+
+```
+https://raw.githubusercontent.com/jborevitz/regenpodcast/main/feed.xml
+```
+
+Regenerate it after adding episodes with `python3 make_feed.py`. Edit the episode list inside the script first.
+
 ## Series 1 (v2, December 2026): the five cycles
 
 | # | Cycle | Audio | Script |
