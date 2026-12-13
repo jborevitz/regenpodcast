@@ -4,6 +4,8 @@ A custom podcast on regenerative agriculture in south-eastern Australia, made fo
 
 The plan is weekly episodes. Series 1 (December 2026) has four core episodes plus a bonus fifth.
 
+See [EDITORIAL.md](EDITORIAL.md) for the editorial rules and the five-cycle framework (light, water, soil minerals, dynamic ecosystems and succession, and human/economic demand) that guides future episodes.
+
 ## Series 1 episodes
 
 | # | Title | Length | Audio | Script |
