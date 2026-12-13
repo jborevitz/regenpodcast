@@ -39,7 +39,7 @@ The plan is weekly episodes. Series 1 (December 2026) has four.
 ### 4. Carbon and microbes
 - Soil carbon ACCUs: about 950 registered projects, 53 credited, and three Queensland projects account for about 56% of issuance
 - POM vs MAOM, saturation, and basalt vs granite soils
-- Berridale grazing trial (Orgill et al.): 32.9 vs 25.6 t C/ha (0–30 cm) for cell-grazed vs ungrazed
+- Berridale grazing trial (Orgill et al. 2018, LDD): 32.9 vs 25.6 t C/ha (0–30 cm) for cell-grazed vs ungrazed
 - Biochar and enhanced rock weathering (with a speculative local-basalt angle)
 - Microbial products: rhizobia work. Most other inoculants and biostimulants lack field evidence (Rose et al. 2025, Karst et al. 2023)
 - Nitrogen fixation: about 20 kg N per t legume shoot DM (Peoples et al. 2012), limited by rhizobia, pH and P. Pivot Bio and the frontier of non-legume fixation
@@ -49,11 +49,12 @@ The plan is weekly episodes. Series 1 (December 2026) has four.
 - McGrath Rural NSW Property Market Report H2 2026
 - Carbon Eyes ACCU analyses (2026) and the Clean Energy Regulator
 - GRDC Farm Practices Survey 2025
-- Orgill et al., *Land Degradation & Development*, doi:10.1002/ldr.2560
-- Peoples et al. 2012, *Crop & Pasture Science* 63:759, doi:10.1071/CP12123
-- Rose, Gibson & Boschma 2025, *Crop & Pasture Science*, CP25059
-- Carballo et al. 2023, *Frontiers in Plant Science* 14:1133986 (*E. curvula* genomes)
-- Bradley, Burley, Pucino & Borevitz, TERN shelterbelt dataset, doi:10.25901/9rcb-9m87
+- Orgill SE, Condon JR, Conyers MK, Morris SG, Alcock DJ, Murphy BW, Greene RSB (2018) Removing grazing pressure from a native pasture decreases soil organic carbon in southern New South Wales, Australia. *Land Degradation & Development* 29(2):274–283. [doi:10.1002/ldr.2560](https://doi.org/10.1002/ldr.2560) (the Berridale trial; first published online 2016)
+- Peoples MB et al. (2012) Factors affecting the potential contributions of N2 fixation by legumes in Australian pasture systems. *Crop & Pasture Science* 63(9):759–786. [doi:10.1071/CP12123](https://doi.org/10.1071/CP12123)
+- Rose TJ, Gibson AJ, Boschma SP (2025) Perspective on biostimulants for pasture dieback recovery. *Crop & Pasture Science* 76, CP25059. [doi:10.1071/CP25059](https://doi.org/10.1071/CP25059)
+- Carballo J et al. (2023) *Eragrostis curvula* genomes (tetraploid apomictic vs diploid sexual). *Frontiers in Plant Science* 14:1133986. [doi:10.3389/fpls.2023.1133986](https://doi.org/10.3389/fpls.2023.1133986)
+- Karst J et al. (2023) Positive citation bias and overinterpreted results lead to misinformation on common mycorrhizal networks in forests. *Nature Ecology & Evolution* 7:501–511
+- Bradley C, Burley J, Pucino N, Borevitz J (2026) National Shelterbelt Structure and Extent in Australian Agricultural Landscapes 2017–2025. TERN. [doi:10.25901/9rcb-9m87](https://doi.org/10.25901/9rcb-9m87)
 - [PaddockTS on PyPI](https://pypi.org/project/PaddockTS/) and [shelterbelts on PyPI](https://pypi.org/project/shelterbelts/)
 - Fenner School (ANU) and Greening Australia work on Monaro dieback
 
