@@ -1,0 +1,73 @@
+SARAH: This is Ground Truth. I'm Sarah.
+TOM: And I'm Tom. Episode three of our five-cycle series: soil minerals. Nitrogen, phosphorus, soil acidity, how carbon binds to minerals, rock weathering as a carbon removal pathway, and what the evidence says about microbial products.
+SARAH: Same rules. Recent research, mechanisms, numbers, and explicit flags on speculation.
+TOM: Start with the big picture for Australian soils.
+SARAH: Australian soils are, on average, old and highly weathered, particularly on the ancient landscapes of the west and inland. Weathering over long periods leaches nutrients, and phosphorus in particular becomes bound to iron and aluminium oxides in forms plants struggle to access. So low plant-available phosphorus has been a defining constraint on Australian agriculture.
+TOM: Though the Monaro is somewhat different.
+SARAH: Partly. The central Monaro basalts are younger, Cenozoic volcanic rocks, and weather into relatively fertile clay soils. The granites around Berridale and further south give lighter, more acidic, lower-fertility soils. So within a short drive you cross quite different mineral starting points, which matters for everything else in this episode.
+TOM: Nitrogen first. Legumes.
+SARAH: Biological nitrogen fixation is carried out by rhizobia in root nodules of legumes. The enzyme nitrogenase reduces atmospheric dinitrogen to ammonia. It's energetically expensive: about sixteen ATP per molecule of nitrogen fixed, paid for with carbon from photosynthesis. That's a direct coupling between the light cycle and the mineral cycle.
+TOM: And how much do Australian pasture legumes fix?
+SARAH: The key reference is Peoples and colleagues, 2012, in Crop and Pasture Science. Across Australian pasture systems, legume nitrogen fixation ranged from under ten to over two hundred and fifty kilograms of nitrogen per hectare per year. A robust rule of thumb was about twenty kilograms of shoot nitrogen fixed per tonne of legume shoot dry matter. In on-farm surveys, the proportion of legume nitrogen derived from the atmosphere exceeded sixty-five percent in about three-quarters of annual legume samples.
+TOM: So fixed nitrogen scales mainly with legume biomass.
+SARAH: Yes. And they identified the main constraints: low numbers or poor effectiveness of rhizobia, water stress, high soil mineral nitrogen, which suppresses fixation, nutrient disorders, and the legume content of the sward.
+TOM: Soil acidity is a big one on the tablelands.
+SARAH: It is. Acidification is driven partly by the nitrogen cycle itself: leaching of nitrate from legume-based systems and removal of alkaline products in hay and animal products both acidify soil over time. As pH falls below about five in calcium chloride, aluminium becomes soluble and toxic to roots. Rhizobia are often more acid-sensitive than their host plants. Lucerne's rhizobia, Ensifer meliloti, are particularly sensitive, which is why lucerne struggles on acidic granite soils without lime. Molybdenum, needed for nitrogenase, also becomes less available in acid soils.
+TOM: So lime is a nitrogen-fixation intervention as much as a pH intervention.
+SARAH: That's a fair way to put it, and it's well established.
+TOM: Phosphorus.
+SARAH: Phosphorus fertiliser, mainly superphosphate, transformed southern Australian pastures from the 1950s, enabling subterranean clover-based systems. But phosphorus use efficiency is low, because much of the applied phosphorus is adsorbed by soil minerals. Fertiliser phosphorus comes from finite phosphate rock, and prices are volatile.
+TOM: And there's been research on phosphorus-efficient legumes.
+SARAH: Yes, led by Richard Simpson and colleagues at CSIRO. A 2019 paper by Graeme Sandral and co-authors in Crop and Pasture Science benchmarked the critical external phosphorus requirements of pasture legumes in field trials across southern Australia. Most legumes had similar critical soil phosphorus to subterranean clover. But serradella species and some other clovers had lower critical phosphorus requirements and could be managed at lower soil test phosphorus without yield loss. Lucerne appeared to need more.
+TOM: So species choice can reduce fertiliser requirements.
+SARAH: Yes, that's an established finding with direct economic relevance. The mechanism includes differences in root morphology, like root hair length, and in root exudation of organic anions that mobilise phosphorus.
+TOM: And mycorrhizae.
+SARAH: Arbuscular mycorrhizal fungi colonise most pasture plants. Their hyphae extend beyond the phosphorus depletion zone around roots and access phosphorus from a larger soil volume, in exchange for plant carbon. That's well established. The benefit declines as soil phosphorus rises, because plants supply less carbon to the fungi when they don't need them.
+TOM: Now soil carbon, from a mineral perspective.
+SARAH: The current conceptual framework, synthesised by Jocelyn Lavallee and colleagues in 2020, divides soil organic matter into particulate organic matter, or POM, and mineral-associated organic matter, or MAOM. POM is partly decomposed plant fragments, relatively accessible to microbes and turning over in years to decades. MAOM is organic matter bound to clay and silt surfaces or held in micro-aggregates, often microbially processed, and persists for decades to centuries.
+TOM: So MAOM capacity is set by mineralogy.
+SARAH: Largely, yes: by the amount and type of fine mineral surface. A 2022 global analysis by Katerina Georgiou and colleagues in Nature Communications estimated that soils currently hold about nine hundred billion tonnes of mineral-associated carbon to one metre depth, but have a mineralogical capacity of roughly four point six trillion tonnes. Topsoils are on average about forty-two percent saturated and subsoils about twenty-one percent.
+TOM: And agricultural soils?
+SARAH: Agricultural soils averaged about thirty-one percent saturation, compared with forty-six percent in natural systems. And importantly, across the accrual measurements they compiled, soils at about ten percent of capacity accumulated carbon roughly three times faster than soils at about fifty percent. So depleted soils have more room and accrue faster.
+TOM: For the Monaro?
+SARAH: Mechanistically, the clay-rich basalt soils should have a higher MAOM capacity than the sandy granite soils. That's a prediction from first principles; we haven't seen a Monaro-specific MAOM saturation study.
+TOM: Where do the inputs come from?
+SARAH: As we discussed in the light episode, Sokol and Bradford, in Nature Geoscience in 2019, found root-derived inputs were more efficient than above-ground inputs at forming mineral-associated carbon. That supports keeping living perennial roots in the soil.
+TOM: And the local field evidence.
+SARAH: The Berridale grazing trial. Susan Orgill and colleagues, published in Land Degradation and Development in 2018. Over five years on fertilised native pasture near Berridale, to thirty centimetres, cell-grazed pasture held about thirty-three tonnes of organic carbon per hectare, versus about twenty-six tonnes in ungrazed pasture. Tactical grazing, about twenty-nine and a half tonnes, did not differ significantly from cell grazing. The title captures the conclusion: removing grazing pressure from a native pasture decreased soil organic carbon.
+TOM: Caveats?
+SARAH: One site, one soil type, five years, with substantial spatial variability in soil carbon. It's consistent with the hypothesis that moderate grazing stimulates root turnover and nutrient cycling, but it doesn't establish mechanism.
+TOM: Soil carbon markets.
+SARAH: Under the Australian Carbon Credit Unit scheme, around nine hundred and fifty soil carbon projects were registered as of mid 2026, covering over a million hectares. But only fifty-three had ever been issued credits, totalling about four hundred and forty thousand ACCUs by July 2026. Three Queensland projects accounted for about fifty-six percent of all soil carbon credits issued. A periodic review by the Emissions Reduction Assurance Committee recommended changes to the 2021 method, including ending multiple projects on one land title.
+TOM: And the scientific reason it's hard?
+SARAH: Statistical power. Soil carbon stocks vary greatly within a paddock. Detecting a change of, say, a few tonnes per hectare against a background of thirty tonnes, with high spatial variance, requires many samples and deep cores, and drought can reduce stocks independently of management. Measurement innovation, such as mid-infrared spectroscopy to cut lab costs, and better stratified sampling designs, is an active research area. Susan Orgill, now Chief Scientist at the investment manager Impact Ag, has worked extensively on this.
+TOM: Now enhanced rock weathering, which connects to the Monaro's basalt.
+SARAH: The mechanism: silicate minerals in crushed basalt react with carbonic acid in soil water. Calcium and magnesium are released and charge-balanced by bicarbonate, which eventually reaches the ocean, storing carbon for thousands of years. The rock also raises pH and supplies some nutrients.
+TOM: And the best field evidence?
+SARAH: A 2024 paper in PNAS by David Beerling and colleagues reported a four-year trial in the US Corn Belt at the University of Illinois. They applied fifty tonnes of basalt per hectare per year. Using soil-based cation accounting with titanium as an immobile tracer, they estimated cumulative carbon dioxide removal of about ten and a half tonnes per hectare over four years, plus or minus about three point eight. Maize yield increased by twelve percent in one year and soybean by sixteen percent in another.
+TOM: Caveats?
+SARAH: The application rate is very high. The measurement approach infers removal from cation loss, and some researchers argue for direct measurement of bicarbonate export, because cations can be retained in soil or taken up by plants. Some carbon can also be lost if the bicarbonate degasses downstream. So, promising but still contested.
+TOM: And the Monaro angle?
+SARAH: Speculative. There's local basalt and quarrying. Weathering rates are faster in warm, wet, acidic conditions, so the colder, drier Monaro climate would slow reactions. Applying basalt fines to acidic granite soils nearby might provide a liming and nutrient benefit with some carbon removal. We know of no trials in the region.
+TOM: Biochar.
+SARAH: Biochar is pyrolysed biomass, highly aromatic and persistent, with mean residence times estimated in centuries. Meta-analyses find average yield benefits concentrated in acidic, low-fertility, often tropical soils, with little or no benefit in fertile temperate soils. On the Monaro, speculatively, feedstocks could include woody weeds, plantation residues from Bombala, or dead ribbon gums, but the economics haven't been demonstrated.
+TOM: Microbial products.
+SARAH: Here, a clear split in the evidence. Rhizobial inoculants are a near century-old success, with strong evidence for benefit when compatible rhizobia are absent or scarce. For most other products, including general biostimulants, the field evidence is weak.
+TOM: Examples?
+SARAH: In 2025, Terry Rose, Abraham Gibson and Suzanne Boschma published a perspective in Crop and Pasture Science examining four studies claiming that commercial biostimulants helped tropical pastures recover from pasture dieback. They found methods poorly described, statistical comparisons largely invalid, sampling underpowered, and conflicts of interest inadequately disclosed. Their own trial found no significant effect.
+TOM: And the mycorrhizal network story.
+SARAH: In 2023, Justine Karst and colleagues, in Nature Ecology and Evolution, reviewed field evidence for three popular claims about common mycorrhizal networks in forests: that they're widespread, that they transfer significant resources between trees, and that mature trees preferentially support seedlings through them. They concluded the field evidence for these claims is weak or overinterpreted, and identified citation bias in the literature.
+TOM: Why do inoculants so often fail in the field?
+SARAH: Mechanistically, an introduced strain must compete with an established, locally adapted soil community, often at densities of billions of cells per gram. Without a vacant niche, like an absent rhizobial partner or a sterilised soil, introduced organisms often fail to establish. Meta-analyses of microbial inoculation consistently find larger effects in glasshouse experiments than in the field.
+TOM: Engineered nitrogen fixers?
+SARAH: The company Pivot Bio sells engineered associative nitrogen-fixing bacteria for maize. It reports average yield gains of about two bushels per acre across a hundred and sixty-three fields and replacement of about thirty-three pounds of nitrogen fertiliser per acre. That's company-reported data, presented in sponsored content, with limited independent evaluation. And it's for maize, not temperate pastures.
+TOM: Coupling to other cycles.
+SARAH: Light: nitrogen fixation is paid for with photosynthate, and leaf nitrogen sets photosynthetic capacity. Water: nutrient uptake requires soil water, and leaching moves nitrate and acidifies soils. Ecosystems: nutrient enrichment shifts competitive balances, favouring exotic annuals over native perennials, which is a key mechanism in episode four. Human: fertiliser, lime and carbon markets drive what farmers can afford.
+TOM: Opportunities. Economic.
+SARAH: One: legume nitrogen. Soil testing, correcting pH and phosphorus, effective rhizobia, and maintaining legume content is well proven and reduces fertiliser costs. Two: phosphorus-efficient species like serradella can lower phosphorus requirements on suitable soils. Three: skepticism toward unproven products frees money for interventions with evidence.
+TOM: Ecological.
+SARAH: Keeping living perennial roots in the soil feeds the most efficient pathway to stable mineral-associated carbon. And avoiding excess nutrient enrichment on native grassland remnants helps protect them from exotic invasion.
+TOM: Open questions.
+SARAH: How saturated are Monaro basalt and granite soils in mineral-associated carbon? Does grazing increase root-derived carbon inputs in native pastures? Can enhanced weathering deliver measurable removal in cool, dry climates? And can soil carbon measurement become cheap enough to make credits viable for typical farms?
+TOM: Next episode: dynamic ecosystems and succession. Grassland states and thresholds, lovegrass invasion biology, ribbon gum dieback, and the evidence on grazing systems.
+SARAH: This has been Ground Truth.

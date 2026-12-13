@@ -1,87 +1,91 @@
-# Ground Truth: a regenerative agriculture podcast
+# Ground Truth: a regenerative agriculture research podcast
 
-A custom podcast on regenerative agriculture in south-eastern Australia, made for the drive from Canberra across the Monaro to Kosciuszko. Two hosts, Sarah and Tom, talk through the latest economic and ecological opportunities. They follow one rule: say what the evidence shows where it exists, and flag clearly when they move into speculation.
+A research briefing podcast on regenerative agriculture in south-eastern Australia, anchored on the Monaro and Southern Tablelands (Canberra to Kosciuszko). Two hosts, Sarah and Tom, report recent scientific and economic research, explain mechanisms, give the numbers, and say out loud when they move from evidence into speculation.
 
-The plan is weekly episodes. Series 1 (December 2026) has four core episodes plus a bonus fifth.
+The series is organised around **five interacting cycles**: light, water, soil minerals, dynamic ecosystems and succession, and the human cycle (social, economic and international demand). See [EDITORIAL.md](EDITORIAL.md) for the editorial rules. The plan is weekly episodes.
 
-See [EDITORIAL.md](EDITORIAL.md) for the editorial rules and the five-cycle framework (light, water, soil minerals, dynamic ecosystems and succession, and human/economic demand) that guides future episodes.
+## Series 1 (v2, December 2026): the five cycles
 
-## Series 1 episodes
+| # | Cycle | Audio | Script |
+|---|-------|-------|--------|
+| 1 | Light: photosynthesis, C3/C4, leaf area, seeing light capture from space | [MP3](audio/Ep1-Light.mp3) | [text](scripts/ep1-light.txt) |
+| 2 | Water: transpiration efficiency, infiltration, rehydration, peatlands | [MP3](audio/Ep2-Water.mp3) | [text](scripts/ep2-water.txt) |
+| 3 | Soil minerals: N fixation, P, acidity, MAOM, rock weathering, microbes | [MP3](audio/Ep3-Soil-Minerals.mp3) | [text](scripts/ep3-soil-minerals.txt) |
+| 4 | Ecosystems and succession: state-and-transition, lovegrass, dieback, grazing evidence | [MP3](audio/Ep4-Ecosystems-Succession.mp3) | [text](scripts/ep4-ecosystems-succession.txt) |
+| 5 | Human: sheep, wool and cattle markets, global demand, land, carbon, investment, forestry | [MP3](audio/Ep5-Human-Economy.mp3) | [text](scripts/ep5-human-economy.txt) |
+
+Episodes run 14 to 19 minutes (about 81 minutes in total) and ends with economic and ecological opportunities plus open research questions. Market figures are as of early to mid December 2026.
+
+## Series 1 (v1): the original road-trip episodes
+A more conversational version built around the Canberra–Kosciuszko drive. It has more local colour and less depth.
 
 | # | Title | Length | Audio | Script |
 |---|-------|--------|-------|--------|
-| 1 | Reading the Monaro from the road | 26 min | [MP3](audio/Ep1-Reading-the-Monaro.mp3) | [text](scripts/ep1-reading-the-monaro.txt) |
-| 2 | Sheep, cattle and the regional economy | 20 min | [MP3](audio/Ep2-Sheep-Cattle-and-the-Economy.mp3) | [text](scripts/ep2-sheep-cattle-economy.txt) |
-| 3 | Eyes in the sky | 18 min | [MP3](audio/Ep3-Eyes-in-the-Sky.mp3) | [text](scripts/ep3-eyes-in-the-sky.txt) |
-| 4 | Carbon and microbes | 21 min | [MP3](audio/Ep4-Carbon-and-Microbes.mp3) | [text](scripts/ep4-carbon-and-microbes.txt) |
-| 5 | Water and carbon cycles | 20 min | [MP3](audio/Ep5-Water-and-Carbon.mp3) | [text](scripts/ep5-water-and-carbon.txt) |
+| 1 | Reading the Monaro from the road | 26 min | [MP3](v1/audio/Ep1-Reading-the-Monaro.mp3) | [text](v1/scripts/ep1-reading-the-monaro.txt) |
+| 2 | Sheep, cattle and the regional economy | 20 min | [MP3](v1/audio/Ep2-Sheep-Cattle-and-the-Economy.mp3) | [text](v1/scripts/ep2-sheep-cattle-economy.txt) |
+| 3 | Eyes in the sky (Sentinel-2, PaddockTS, shelterbelts) | 18 min | [MP3](v1/audio/Ep3-Eyes-in-the-Sky.mp3) | [text](v1/scripts/ep3-eyes-in-the-sky.txt) |
+| 4 | Carbon and microbes | 21 min | [MP3](v1/audio/Ep4-Carbon-and-Microbes.mp3) | [text](v1/scripts/ep4-carbon-and-microbes.txt) |
+| 5 | Water and carbon cycles | 20 min | [MP3](v1/audio/Ep5-Water-and-Carbon.mp3) | [text](v1/scripts/ep5-water-and-carbon.txt) |
 
-### 1. Reading the Monaro from the road
-- Why the basalt plains are treeless (rain shadow, cold-air pooling, heavy clay soils), Ngarigo country, and the fine wool history
-- Natural temperate grassland (Themeda, Poa), now critically endangered with about 0.5% remaining
-- Ribbon gum (*Eucalyptus viminalis*) dieback across about 2,000 km² around Cooma
-- "Improved" pastures (phalaris, cocksfoot, subclover, super) compared with native perennial pastures
-- Weeds: serrated tussock and African lovegrass (*Eragrostis curvula*). Covers polyploidy, diplosporous apomixis, native *Eragrostis* relatives, and satellite detection
-- No-till (87% of grain farms, GRDC 2025) and the evidence on rotational grazing
-- How the Monaro compares with Yass, Braidwood and the western slopes (Albury–Wodonga)
+## Key sources by cycle
 
-### 2. Sheep, cattle and the regional economy
-- Flock of about 66M, the second-lowest in a century. Record mutton and lamb prices, and wool EMI about 1792c (2 Dec 2026)
-- Young cattle firm (EYCI above 1000c cwt in spring, AuctionsPlus steers about 640c/kg lwt)
-- NSW farmland values down about 9% in 2025 but up 39% on five years ago. Monaro land is comparatively cheap
-- Carbon buyers, e.g. Woodside's 4,300 ha Monaro purchase, and the debate over trees on grassland
-- Jindabyne tree changers, lifestyle blocks, Snowy 2.0 and the Special Activation Precinct
-- Bombala's pine estate (about 33,000 ha, about 31% burnt in 2019–20) and the mill's sale to Borg (Porta) in 2025
+### 1. Light
+- Zhu X-G, Long SP, Ort DR (2008) What is the maximum efficiency with which photosynthesis can convert solar energy into biomass? *Current Opinion in Biotechnology* 19:153–159
+- Monteith JL (1977) Climate and the efficiency of crop production in Britain. *Phil Trans R Soc B* 281:277–294
+- Reich PB et al. (2018) Unexpected reversal of C3 versus C4 grass response to elevated CO2 during a 20-year field experiment. *Science* 360:317–320
+- Kromdijk J et al. (2016) Improving photosynthesis and crop productivity by accelerating recovery from photoprotection. *Science* 354:857–861
+- De Souza AP et al. (2022) Soybean photosynthesis and crop yield are improved by accelerating recovery from photoprotection. *Science* 377:851–854. [doi:10.1126/science.adc9831](https://doi.org/10.1126/science.adc9831)
+- Kuzyakov Y, Domanski G (2000) Carbon input by plants into the soil. Review. *J Plant Nutr Soil Sci* 163:421–431
+- Sokol NW, Bradford MA (2019) Microbial formation of stable soil carbon is more efficient from belowground than aboveground input. *Nature Geoscience* 12:46–53
 
-### 3. Eyes in the sky
-- What Sentinel-2 can see: 10 m bands, a revisit every few days, NDVI, NDWI and fractional cover, via Digital Earth Australia
-- **PaddockTS** (Borevitz Lab, ANU): NDWI time series turned into Fourier false-colour images, segmented with SAMGeo into paddock time series. It works best on crops and is harder on pasture
-- **shelterbelts** (Christopher Bradley, ANU) and the TERN *National Shelterbelt Structure and Extent 2017–2025* dataset: seven structural tree classes, sheltered and unsheltered land, and potential planting sites
-- Agroforestry opportunities, and the open question of whether shelterbelts pay
-
-### 4. Carbon and microbes
-- Soil carbon ACCUs: about 950 registered projects, 53 credited, and three Queensland projects account for about 56% of issuance
-- POM vs MAOM, saturation, and basalt vs granite soils
-- Berridale grazing trial (Orgill et al. 2018, LDD): 32.9 vs 25.6 t C/ha (0–30 cm) for cell-grazed vs ungrazed
-- Biochar and enhanced rock weathering (with a speculative local-basalt angle)
-- Microbial products: rhizobia work. Most other inoculants and biostimulants lack field evidence (Rose et al. 2025, Karst et al. 2023)
-- Nitrogen fixation: about 20 kg N per t legume shoot DM (Peoples et al. 2012), limited by rhizobia, pH and P. Pivot Bio and the frontier of non-legume fixation
-
-### 5. Water and carbon cycles
-- Stomata couple carbon gain to water loss. C3 vs C4 water use efficiency, and French & Schultz water-limited yield
-- Rainfall caps carbon inputs, and drought can cut soil carbon stocks
-- The "soil sponge": SOC adds only a little water storage (Minasny & McBratney 2017), most on sandy soils. Infiltration and groundcover matter more
-- Swampy meadows and chains of ponds, post-settlement incision, and landscape rehydration at Mulloon Creek (leaky weirs, Peter Andrews, monitoring, the proposed National Code of Practice)
-- Downstream water trade-offs, methane, and the speculative "small water cycle"
-- Impact Ag (Chief Scientist Susan Orgill) and Soils for Life
-- Kosciuszko peatlands: about 45% more soil carbon without horse damage. Horses down from >18,000 (2022) to about 3,000 (2025)
-
-## Key sources
-- MLA, Elders, AuctionsPlus, AWEX and RaboResearch market reports (Nov–Dec 2026)
-- McGrath Rural NSW Property Market Report H2 2026
-- Carbon Eyes ACCU analyses (2026) and the Clean Energy Regulator
-- GRDC Farm Practices Survey 2025
-- Orgill SE, Condon JR, Conyers MK, Morris SG, Alcock DJ, Murphy BW, Greene RSB (2018) Removing grazing pressure from a native pasture decreases soil organic carbon in southern New South Wales, Australia. *Land Degradation & Development* 29(2):274–283. [doi:10.1002/ldr.2560](https://doi.org/10.1002/ldr.2560) (the Berridale trial; first published online 2016)
-- Peoples MB et al. (2012) Factors affecting the potential contributions of N2 fixation by legumes in Australian pasture systems. *Crop & Pasture Science* 63(9):759–786. [doi:10.1071/CP12123](https://doi.org/10.1071/CP12123)
-- Rose TJ, Gibson AJ, Boschma SP (2025) Perspective on biostimulants for pasture dieback recovery. *Crop & Pasture Science* 76, CP25059. [doi:10.1071/CP25059](https://doi.org/10.1071/CP25059)
-- Carballo J et al. (2023) *Eragrostis curvula* genomes (tetraploid apomictic vs diploid sexual). *Frontiers in Plant Science* 14:1133986. [doi:10.3389/fpls.2023.1133986](https://doi.org/10.3389/fpls.2023.1133986)
-- Karst J et al. (2023) Positive citation bias and overinterpreted results lead to misinformation on common mycorrhizal networks in forests. *Nature Ecology & Evolution* 7:501–511
+### 2. Water
+- Farquhar GD, Richards RA (1984) Isotopic composition of plant carbon correlates with water-use efficiency of wheat genotypes. *Aust J Plant Physiol* 11:539–552
+- French RJ, Schultz JE (1984) Water use efficiency of wheat in a Mediterranean-type environment. *Aust J Agric Res* 35:743–764
+- Sadras VO, Angus JF (2006) Benchmarking water-use efficiency of rainfed wheat in dry environments. *Aust J Agric Res* 57:847–856
 - Minasny B, McBratney AB (2018) Limited effect of organic matter on soil available water capacity. *European Journal of Soil Science* 69:39–47. [doi:10.1111/ejss.12475](https://doi.org/10.1111/ejss.12475)
 - Vanderkelen I et al. (2026) Global quantification of the eco-hydrological co-benefits of soil carbon sequestration. *Biogeosciences* 23:3829–3854
 - Peel et al. (2022) The Mulloon Rehydration Initiative: the project's establishment and monitoring framework. *Ecological Management & Restoration*. [doi:10.1111/emr.12549](https://doi.org/10.1111/emr.12549)
-- [Mulloon Institute](https://mullooninstitute.org/), [Soils for Life](https://soilsforlife.org.au/), [Impact Ag](https://impactag.com.au/)
-- Bradley C, Burley J, Pucino N, Borevitz J (2026) National Shelterbelt Structure and Extent in Australian Agricultural Landscapes 2017–2025. TERN. [doi:10.25901/9rcb-9m87](https://doi.org/10.25901/9rcb-9m87)
-- [PaddockTS on PyPI](https://pypi.org/project/PaddockTS/) and [shelterbelts on PyPI](https://pypi.org/project/shelterbelts/)
-- Fenner School (ANU) and Greening Australia work on Monaro dieback
+- RMIT-led study of feral horse impacts on Kosciuszko peatland carbon (2023–24). NSW NPWS horse population surveys (2022, 2025)
 
-Market figures are as of early to mid December 2026. A few details are framed loosely in the audio because they could not be fully verified: regional rainfall figures, native lovegrass species names, and the US rock weathering trial.
+### 3. Soil minerals
+- Peoples MB et al. (2012) Factors affecting the potential contributions of N2 fixation by legumes in Australian pasture systems. *Crop & Pasture Science* 63:759–786. [doi:10.1071/CP12123](https://doi.org/10.1071/CP12123)
+- Sandral GA et al. (2019) Field benchmarking of the critical external phosphorus requirements of pasture legumes for southern Australia. *Crop & Pasture Science* 70:1080–1096. [doi:10.1071/CP19014](https://doi.org/10.1071/CP19014)
+- Lavallee JM, Soong JL, Cotrufo MF (2020) Conceptualizing soil organic matter into particulate and mineral-associated forms. *Global Change Biology* 26:261–273
+- Georgiou K et al. (2022) Global stocks and capacity of mineral-associated soil organic carbon. *Nature Communications* 13:3797. [doi:10.1038/s41467-022-31540-9](https://doi.org/10.1038/s41467-022-31540-9)
+- Orgill SE et al. (2018) Removing grazing pressure from a native pasture decreases soil organic carbon in southern New South Wales, Australia. *Land Degradation & Development* 29:274–283. [doi:10.1002/ldr.2560](https://doi.org/10.1002/ldr.2560)
+- Beerling DJ et al. (2024) Enhanced weathering in the US Corn Belt delivers carbon removal with agronomic benefits. *PNAS* 121:e2319436121
+- Rose TJ, Gibson AJ, Boschma SP (2025) *Crop & Pasture Science* 76, CP25059. [doi:10.1071/CP25059](https://doi.org/10.1071/CP25059)
+- Karst J et al. (2023) Positive citation bias and overinterpreted results lead to misinformation on common mycorrhizal networks in forests. *Nature Ecology & Evolution* 7:501–511
+- Carbon Eyes ACCU analyses (2026). Clean Energy Regulator. ERAC soil carbon method review
+
+### 4. Ecosystems and succession
+- Westoby M, Walker B, Noy-Meir I (1989) Opportunistic management for rangelands not at equilibrium. *Journal of Range Management* 42:266–274
+- Prober SM, Thiele KR, Lunt ID, Koen TB (2005) Restoring ecological function in temperate grassy woodlands: manipulating soil nutrients, exotic annuals and native perennial grasses through carbon supplements and spring burns. *Journal of Applied Ecology* 42:1073–1085
+- Carballo J et al. (2023) *Eragrostis curvula* genomes. *Frontiers in Plant Science* 14:1133986. [doi:10.3389/fpls.2023.1133986](https://doi.org/10.3389/fpls.2023.1133986)
+- Gosper CR, Cullity J, Paczkowska G (2025) Flupropanate control of African lovegrass. *Australian Journal of Botany* 73, BT25005
+- Briske DD et al. (2008) Rotational grazing on rangelands: reconciliation of perception and experimental evidence. *Rangeland Ecology & Management* 61:3–17
+- Hawkins H-J (2017) A global assessment of Holistic Planned Grazing compared with season-long, continuous grazing: meta-analysis findings. *African Journal of Range & Forage Science* 34:65–75
+- Isbell F et al. (2015) Biodiversity increases the resistance of ecosystem productivity to climate extremes. *Nature* 526:574–577
+- Bradley C, Burley J, Pucino N, Borevitz J (2026) National Shelterbelt Structure and Extent in Australian Agricultural Landscapes 2017–2025. TERN. [doi:10.25901/9rcb-9m87](https://doi.org/10.25901/9rcb-9m87)
+- Fenner School (ANU) and Greening Australia work on Monaro ribbon gum dieback
+
+### 5. Human
+- MLA, Elders, AuctionsPlus, AWEX and RaboResearch market reports (Nov–Dec 2026). MLA Sheep Industry Projections 2026
+- Bendigo Bank 2025–26 Australian Agricultural Export Report
+- McGrath Rural NSW Property Market Report H2 2026
+- Impact Ag, SLM Partners (SLM Agri Carbon Fund, 2023). Soils for Life Strategic Plan 2026–29
+- Timberbiz (2025) Bombala mill sold to Borg Group
+
+### Tools
+- [PaddockTS](https://pypi.org/project/PaddockTS/) (Borevitz Lab, ANU): Sentinel-2 paddock segmentation and time series
+- [shelterbelts](https://pypi.org/project/shelterbelts/) (C. Bradley, ANU): farm tree structure classification
 
 ## How the audio is made
-Scripts are plain text with one `SARAH:` or `TOM:` line per turn. `make_audio.py` renders them with the open-source [Kokoro](https://github.com/thewh1teagle/kokoro-onnx) text-to-speech model (voices `af_heart` and `am_michael`). It respells local place names (Monaro, Kosciuszko, Bombala and others) for pronunciation, then normalises loudness and encodes a 96 kbps mono MP3 with ffmpeg.
+Scripts are plain text with one `SARAH:` or `TOM:` line per turn. `make_audio.py` renders them with the open-source [Kokoro](https://github.com/thewh1teagle/kokoro-onnx) text-to-speech model (voices `af_heart` and `am_michael`). It respells local place names for pronunciation, then normalises loudness and encodes a 96 kbps mono MP3 with ffmpeg.
 
 ```bash
 pip install kokoro-onnx soundfile
 # download kokoro-v1.0.onnx and voices-v1.0.bin from the kokoro-onnx GitHub releases (model-files-v1.0)
-python3 make_audio.py scripts/ep1-reading-the-monaro.txt audio/Ep1-Reading-the-Monaro.mp3
+python3 make_audio.py scripts/ep1-light.txt audio/Ep1-Light.mp3
 ```
 The model paths are hard-coded near the top of `make_audio.py`, so edit them to match where you saved the files.
