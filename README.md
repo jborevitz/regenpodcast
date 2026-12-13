@@ -2,7 +2,7 @@
 
 A custom podcast on regenerative agriculture in south-eastern Australia, made for the drive from Canberra across the Monaro to Kosciuszko. Two hosts, Sarah and Tom, talk through the latest economic and ecological opportunities. They follow one rule: say what the evidence shows where it exists, and flag clearly when they move into speculation.
 
-The plan is weekly episodes. Series 1 (December 2026) has four.
+The plan is weekly episodes. Series 1 (December 2026) has four core episodes plus a bonus fifth.
 
 ## Series 1 episodes
 
@@ -12,6 +12,7 @@ The plan is weekly episodes. Series 1 (December 2026) has four.
 | 2 | Sheep, cattle and the regional economy | 20 min | [MP3](audio/Ep2-Sheep-Cattle-and-the-Economy.mp3) | [text](scripts/ep2-sheep-cattle-economy.txt) |
 | 3 | Eyes in the sky | 18 min | [MP3](audio/Ep3-Eyes-in-the-Sky.mp3) | [text](scripts/ep3-eyes-in-the-sky.txt) |
 | 4 | Carbon and microbes | 21 min | [MP3](audio/Ep4-Carbon-and-Microbes.mp3) | [text](scripts/ep4-carbon-and-microbes.txt) |
+| 5 | Water and carbon cycles | 20 min | [MP3](audio/Ep5-Water-and-Carbon.mp3) | [text](scripts/ep5-water-and-carbon.txt) |
 
 ### 1. Reading the Monaro from the road
 - Why the basalt plains are treeless (rain shadow, cold-air pooling, heavy clay soils), Ngarigo country, and the fine wool history
@@ -44,6 +45,15 @@ The plan is weekly episodes. Series 1 (December 2026) has four.
 - Microbial products: rhizobia work. Most other inoculants and biostimulants lack field evidence (Rose et al. 2025, Karst et al. 2023)
 - Nitrogen fixation: about 20 kg N per t legume shoot DM (Peoples et al. 2012), limited by rhizobia, pH and P. Pivot Bio and the frontier of non-legume fixation
 
+### 5. Water and carbon cycles
+- Stomata couple carbon gain to water loss. C3 vs C4 water use efficiency, and French & Schultz water-limited yield
+- Rainfall caps carbon inputs, and drought can cut soil carbon stocks
+- The "soil sponge": SOC adds only a little water storage (Minasny & McBratney 2017), most on sandy soils. Infiltration and groundcover matter more
+- Swampy meadows and chains of ponds, post-settlement incision, and landscape rehydration at Mulloon Creek (leaky weirs, Peter Andrews, monitoring, the proposed National Code of Practice)
+- Downstream water trade-offs, methane, and the speculative "small water cycle"
+- Impact Ag (Chief Scientist Susan Orgill) and Soils for Life
+- Kosciuszko peatlands: about 45% more soil carbon without horse damage. Horses down from >18,000 (2022) to about 3,000 (2025)
+
 ## Key sources
 - MLA, Elders, AuctionsPlus, AWEX and RaboResearch market reports (Nov–Dec 2026)
 - McGrath Rural NSW Property Market Report H2 2026
@@ -54,6 +64,10 @@ The plan is weekly episodes. Series 1 (December 2026) has four.
 - Rose TJ, Gibson AJ, Boschma SP (2025) Perspective on biostimulants for pasture dieback recovery. *Crop & Pasture Science* 76, CP25059. [doi:10.1071/CP25059](https://doi.org/10.1071/CP25059)
 - Carballo J et al. (2023) *Eragrostis curvula* genomes (tetraploid apomictic vs diploid sexual). *Frontiers in Plant Science* 14:1133986. [doi:10.3389/fpls.2023.1133986](https://doi.org/10.3389/fpls.2023.1133986)
 - Karst J et al. (2023) Positive citation bias and overinterpreted results lead to misinformation on common mycorrhizal networks in forests. *Nature Ecology & Evolution* 7:501–511
+- Minasny B, McBratney AB (2018) Limited effect of organic matter on soil available water capacity. *European Journal of Soil Science* 69:39–47. [doi:10.1111/ejss.12475](https://doi.org/10.1111/ejss.12475)
+- Vanderkelen I et al. (2026) Global quantification of the eco-hydrological co-benefits of soil carbon sequestration. *Biogeosciences* 23:3829–3854
+- Peel et al. (2022) The Mulloon Rehydration Initiative: the project's establishment and monitoring framework. *Ecological Management & Restoration*. [doi:10.1111/emr.12549](https://doi.org/10.1111/emr.12549)
+- [Mulloon Institute](https://mullooninstitute.org/), [Soils for Life](https://soilsforlife.org.au/), [Impact Ag](https://impactag.com.au/)
 - Bradley C, Burley J, Pucino N, Borevitz J (2026) National Shelterbelt Structure and Extent in Australian Agricultural Landscapes 2017–2025. TERN. [doi:10.25901/9rcb-9m87](https://doi.org/10.25901/9rcb-9m87)
 - [PaddockTS on PyPI](https://pypi.org/project/PaddockTS/) and [shelterbelts on PyPI](https://pypi.org/project/shelterbelts/)
 - Fenner School (ANU) and Greening Australia work on Monaro dieback
