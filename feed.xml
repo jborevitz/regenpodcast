@@ -15,6 +15,28 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <item>
+   <title>Ep7: Creeks, swamps and the dual investment</title>
+   <description>Riparian fencing outcomes, swampy meadows and peat, Mulloon and natural sequence evidence, BCT, the Nature Repair Market and ACCUs, a Snowy 3.0 scale test (1M ha, 10 MtCO2/yr), and a staged ten-year plan.</description>
+   <itunes:summary>Riparian fencing outcomes, swampy meadows and peat, Mulloon and natural sequence evidence, BCT, the Nature Repair Market and ACCUs, a Snowy 3.0 scale test (1M ha, 10 MtCO2/yr), and a staged ten-year plan.</itunes:summary>
+   <enclosure url="https://raw.githubusercontent.com/jborevitz/regenpodcast/main/audio/Ep7-Restoration-and-Dual-Investment.mp3" length="18724695" type="audio/mpeg"/>
+   <guid isPermaLink="false">groundtruth-audio/Ep7-Restoration-and-Dual-Investment.mp3</guid>
+   <pubDate>Mon, 14 Dec 2026 09:41:00 +0000</pubDate>
+   <itunes:duration>00:25:59</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Ep6: Spare the grassland, intensify the broken land</title>
+   <description>Conservation vs production on the Monaro: the phosphorus and stocking threshold, land sparing vs sharing, mapping never-cultivated grassland vs improved and invaded paddocks, shelterbelts and filter strips as boundaries, lovegrass controversy, and learning rates.</description>
+   <itunes:summary>Conservation vs production on the Monaro: the phosphorus and stocking threshold, land sparing vs sharing, mapping never-cultivated grassland vs improved and invaded paddocks, shelterbelts and filter strips as boundaries, lovegrass controversy, and learning rates.</itunes:summary>
+   <enclosure url="https://raw.githubusercontent.com/jborevitz/regenpodcast/main/audio/Ep6-Sparing-and-Sharing.mp3" length="23353431" type="audio/mpeg"/>
+   <guid isPermaLink="false">groundtruth-audio/Ep6-Sparing-and-Sharing.mp3</guid>
+   <pubDate>Mon, 14 Dec 2026 09:40:00 +0000</pubDate>
+   <itunes:duration>00:32:25</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>Cycle 5: The human cycle</title>
    <description>Livestock supply cycles, export markets, land value capitalisation, Jindabyne, carbon and natural capital investment, and the Bombala softwood gap.</description>
    <itunes:summary>Livestock supply cycles, export markets, land value capitalisation, Jindabyne, carbon and natural capital investment, and the Bombala softwood gap.</itunes:summary>

@@ -24,12 +24,14 @@ eps=[
  ("audio/Ep3-Soil-Minerals.mp3","Cycle 3: Soil minerals","Nitrogen fixation, acidity and rhizobia, phosphorus-efficient legumes, MAOM saturation, soil carbon credits, enhanced rock weathering, and the evidence on microbial products.",22),
  ("audio/Ep4-Ecosystems-Succession.mp3","Cycle 4: Ecosystems and succession","State-and-transition models, nutrient thresholds and sugar addition, kangaroo grass and fire, lovegrass apomixis, ribbon gum dieback, and grazing meta-analyses.",23),
  ("audio/Ep5-Human-Economy.mp3","Cycle 5: The human cycle","Livestock supply cycles, export markets, land value capitalisation, Jindabyne, carbon and natural capital investment, and the Bombala softwood gap.",24),
+ ("audio/Ep6-Sparing-and-Sharing.mp3","Ep6: Spare the grassland, intensify the broken land","Conservation vs production on the Monaro: the phosphorus and stocking threshold, land sparing vs sharing, mapping never-cultivated grassland vs improved and invaded paddocks, shelterbelts and filter strips as boundaries, lovegrass controversy, and learning rates.",40),
+ ("audio/Ep7-Restoration-and-Dual-Investment.mp3","Ep7: Creeks, swamps and the dual investment","Riparian fencing outcomes, swampy meadows and peat, Mulloon and natural sequence evidence, BCT, the Nature Repair Market and ACCUs, a Snowy 3.0 scale test (1M ha, 10 MtCO2/yr), and a staged ten-year plan.",41),
 ]
 items=[]
 for n,(path,title,desc,minute) in enumerate(eps):
     full=f"{R}/{path}"; size=os.path.getsize(full)
     dur=float(subprocess.check_output(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",full]).decode())
-    dt=datetime.datetime(2026,12,13,9,minute,tzinfo=datetime.timezone.utc)
+    dt=datetime.datetime(2026,12,13 if minute<40 else 14,9,minute,tzinfo=datetime.timezone.utc)
     h,m,s=int(dur//3600),int(dur%3600//60),int(dur%60)
     items.append(f"""  <item>
    <title>{html.escape(title)}</title>

@@ -25,6 +25,34 @@ Regenerate it after adding episodes with `python3 make_feed.py`. Edit the episod
 
 Episodes run 14 to 19 minutes (about 81 minutes in total) and ends with economic and ecological opportunities plus open research questions. Market figures are as of early to mid December 2026.
 
+## Series 2 (December 2026): production and conservation
+
+| # | Topic | Audio | Script |
+|---|-------|-------|--------|
+| 6 | Spare the grassland, intensify the broken land: P and stocking thresholds, sparing vs sharing, mapping land classes, shelter and filter strips, lovegrass, learning rates | [MP3](audio/Ep6-Sparing-and-Sharing.mp3) | [text](scripts/ep6-sparing-and-sharing.txt) |
+| 7 | Creeks, swamps and the dual investment: riparian and swampy meadow restoration, Mulloon, BCT, Nature Repair Market, ACCUs, a "Snowy 3.0" scale test, ten-year plan | [MP3](audio/Ep7-Restoration-and-Dual-Investment.mp3) | [text](scripts/ep7-restoration-and-dual-investment.txt) |
+
+The research behind these episodes is in [research/Grassland conservation and regen investment.md](research/Grassland%20conservation%20and%20regen%20investment.md).
+
+**Snowy 3.0 test (1M ha, $1B/yr, 10 MtCO2/yr).** 10 Mt over 1M ha needs 10 tCO2/ha/yr on every hectare. Soil carbon gives roughly 0.4 to 2.2 tCO2/ha/yr, front-loaded and saturating (Sanderman et al. 2010). Trees can't go on the native grassland. A blended full build gives roughly 1.5 to 4 MtCO2/yr (our estimate), with droughts possibly net negative. So 10 Mt is a theoretical upper bound, not an achievable average even in wet years. At ~$38/ACCU carbon pays well under $1000/ha/yr, so the case rests on the bundle of production, water, biodiversity and carbon.
+
+### Key sources (Series 2)
+- Dorrough, McIntyre & Scroggie 2011, *Aust J Bot* 59:670–681 (P × stocking response surface)
+- Prober et al. 2005, *J Appl Ecol* (sugar, burning, Themeda seed)
+- Orgill et al. 2018, *Land Degrad Dev*, doi:10.1002/ldr.2560; Lunt & Morgan 1999, *Aust J Bot*
+- Augustiny et al. 2025, *PNAS Nexus* (sparing vs sharing synthesis); Phalan et al. 2011, *Science*
+- Watson, Restrepo-Coupe & Huete 2019, *Front Environ Sci* (C3/C4 phenology near Canberra)
+- Shennan, Crabbe & Kelly 2025, *Weed Research* (SkySat lovegrass, 89.9%)
+- Cleugh & Hughes 2002, *Aust J Exp Agric*; Baker et al. 2018, *Crop Pasture Sci*; Masters et al. 2023, *Anim Prod Sci*
+- Lindenmayer et al. 2012, *PLoS ONE*; Belder et al. 2021, *Ecol Appl*
+- McKergow et al. 2004, 2006 (*Hydrol Process*); Zhang et al. 2010 (buffer meta-analysis)
+- Jansen & Robertson 2001, *J Appl Ecol*; Ede et al. 2011 (Victorian stock exclusion evaluation)
+- Prosser et al. 1994 (swampy meadows); Cowley et al. 2020, *Proc Linn Soc NSW*; "Forgotten peatlands of eastern Australia" 2020, *Sci Total Environ* 730:139067; Schuster et al. 2025, *J Environ Manage*
+- Peel et al. 2022, *Ecol Manag Restor* 23:25; Aflah, van Ogtrop & Vervoort 2025, MODSIM; Dobes et al. 2013, *Rangeland J* 35:339, doi:10.1071/RJ12098
+- Evans, Smith et al. 2024, *Agric Ecosyst Environ* (farm dams)
+- Sanderman, Farquharson & Baldock 2010, CSIRO soil carbon review; CSIRO 2022 sequestration potential
+- NSW BCT (632,920 ha, $407m, Oct 2026); CER Quarterly Carbon Market Report, Sept quarter 2026
+
 ## Series 1 (v1): the original road-trip episodes
 A more conversational version built around the Canberra–Kosciuszko drive. It has more local colour and less depth.
 
