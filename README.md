@@ -31,6 +31,7 @@ Episodes run 14 to 19 minutes (about 81 minutes in total) and ends with economic
 |---|-------|-------|--------|
 | 6 | Spare the grassland, intensify the broken land: P and stocking thresholds, sparing vs sharing, mapping land classes, shelter and filter strips, lovegrass, learning rates | [MP3](audio/Ep6-Sparing-and-Sharing.mp3) | [text](scripts/ep6-sparing-and-sharing.txt) |
 | 7 | Creeks, swamps and the dual investment: riparian and swampy meadow restoration, Mulloon, BCT, Nature Repair Market, ACCUs, a "Snowy 3.0" scale test, ten-year plan | [MP3](audio/Ep7-Restoration-and-Dual-Investment.mp3) | [text](scripts/ep7-restoration-and-dual-investment.txt) |
+| 8 | The briefing: the research report as an episode, with an evidence scorecard, steelmanned controversies, plan decision gates, and the unverified research agenda | [MP3](audio/Ep8-The-Briefing.mp3) | [text](scripts/ep8-the-briefing.txt) |
 
 The research behind these episodes is in [research/Grassland conservation and regen investment.md](research/Grassland%20conservation%20and%20regen%20investment.md).
 

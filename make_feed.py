@@ -26,6 +26,7 @@ eps=[
  ("audio/Ep5-Human-Economy.mp3","Cycle 5: The human cycle","Livestock supply cycles, export markets, land value capitalisation, Jindabyne, carbon and natural capital investment, and the Bombala softwood gap.",24),
  ("audio/Ep6-Sparing-and-Sharing.mp3","Ep6: Spare the grassland, intensify the broken land","Conservation vs production on the Monaro: the phosphorus and stocking threshold, land sparing vs sharing, mapping never-cultivated grassland vs improved and invaded paddocks, shelterbelts and filter strips as boundaries, lovegrass controversy, and learning rates.",40),
  ("audio/Ep7-Restoration-and-Dual-Investment.mp3","Ep7: Creeks, swamps and the dual investment","Riparian fencing outcomes, swampy meadows and peat, Mulloon and natural sequence evidence, BCT, the Nature Repair Market and ACCUs, a Snowy 3.0 scale test (1M ha, 10 MtCO2/yr), and a staged ten-year plan.",41),
+ ("audio/Ep8-The-Briefing.mp3","Ep8: The briefing (research report)","The research report behind Ep6 and Ep7 as a briefing: an evidence scorecard for ten claims, steelmanned controversies, a ten-year plan with decision gates and indicators, and the list of what remains unverified.",42),
 ]
 items=[]
 for n,(path,title,desc,minute) in enumerate(eps):
