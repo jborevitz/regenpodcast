@@ -15,6 +15,28 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <item>
+   <title>Ep10: Biochar, rock and a Snowy 3.0 model</title>
+   <description>Labile biomass to biochar, nitrogen and feedstock choice, biochar persistence, biochar plus basalt synergies, and a zone model of 1M ha across dry, average and wet years with costs per tonne.</description>
+   <itunes:summary>Labile biomass to biochar, nitrogen and feedstock choice, biochar persistence, biochar plus basalt synergies, and a zone model of 1M ha across dry, average and wet years with costs per tonne.</itunes:summary>
+   <enclosure url="https://raw.githubusercontent.com/jborevitz/regenpodcast/main/audio/Ep10-Biochar-Rock-and-Snowy3.mp3" length="12243255" type="audio/mpeg"/>
+   <guid isPermaLink="false">groundtruth-audio/Ep10-Biochar-Rock-and-Snowy3.mp3</guid>
+   <pubDate>Thu, 17 Dec 2026 09:51:00 +0000</pubDate>
+   <itunes:duration>00:16:59</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Ep9: Enhanced rock weathering on the Monaro</title>
+   <description>Basalt ERW mechanism, field evidence (Beerling 2024, Hasemer/Borevitz/Buss 2024, Queensland sugarcane, Vienne 2026, UK cores, Rineau 2026, Tefera 2026 review), acidity and nitrogen, Monaro rainfall, costs vs EU carbon prices.</description>
+   <itunes:summary>Basalt ERW mechanism, field evidence (Beerling 2024, Hasemer/Borevitz/Buss 2024, Queensland sugarcane, Vienne 2026, UK cores, Rineau 2026, Tefera 2026 review), acidity and nitrogen, Monaro rainfall, costs vs EU carbon prices.</itunes:summary>
+   <enclosure url="https://raw.githubusercontent.com/jborevitz/regenpodcast/main/audio/Ep9-Rock-Weathering-Monaro.mp3" length="11387607" type="audio/mpeg"/>
+   <guid isPermaLink="false">groundtruth-audio/Ep9-Rock-Weathering-Monaro.mp3</guid>
+   <pubDate>Thu, 17 Dec 2026 09:50:00 +0000</pubDate>
+   <itunes:duration>00:15:48</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>Ep8: The briefing (research report)</title>
    <description>The research report behind Ep6 and Ep7 as a briefing: an evidence scorecard for ten claims, steelmanned controversies, a ten-year plan with decision gates and indicators, and the list of what remains unverified.</description>
    <itunes:summary>The research report behind Ep6 and Ep7 as a briefing: an evidence scorecard for ten claims, steelmanned controversies, a ten-year plan with decision gates and indicators, and the list of what remains unverified.</itunes:summary>

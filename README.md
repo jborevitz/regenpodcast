@@ -32,8 +32,10 @@ Episodes run 14 to 19 minutes (about 81 minutes in total) and ends with economic
 | 6 | Spare the grassland, intensify the broken land: P and stocking thresholds, sparing vs sharing, mapping land classes, shelter and filter strips, lovegrass, learning rates | [MP3](audio/Ep6-Sparing-and-Sharing.mp3) | [text](scripts/ep6-sparing-and-sharing.txt) |
 | 7 | Creeks, swamps and the dual investment: riparian and swampy meadow restoration, Mulloon, BCT, Nature Repair Market, ACCUs, a "Snowy 3.0" scale test, ten-year plan | [MP3](audio/Ep7-Restoration-and-Dual-Investment.mp3) | [text](scripts/ep7-restoration-and-dual-investment.txt) |
 | 8 | The briefing: the research report as an episode, with an evidence scorecard, steelmanned controversies, plan decision gates, and the unverified research agenda | [MP3](audio/Ep8-The-Briefing.mp3) | [text](scripts/ep8-the-briefing.txt) |
+| 9 | Enhanced rock weathering on the Monaro: mechanism, field evidence, acidity and nitrogen, rainfall, costs | [MP3](audio/Ep9-Rock-Weathering-Monaro.mp3) | [text](scripts/ep9-rock-weathering-monaro.txt) |
+| 10 | Biochar, rock and a Snowy 3.0 model: labile biomass, N, persistence, synergies, zone model by rainfall year | [MP3](audio/Ep10-Biochar-Rock-and-Snowy3.mp3) | [text](scripts/ep10-biochar-rock-and-snowy3.txt) |
 
-The research behind these episodes is in [research/Grassland conservation and regen investment.md](research/Grassland%20conservation%20and%20regen%20investment.md).
+The zone model behind Ep10 is in [research/snowy3-zone-model.md](research/snowy3-zone-model.md) with [CSV](research/snowy3_zone_model.csv). The research behind Ep6–8 is in [research/Grassland conservation and regen investment.md](research/Grassland%20conservation%20and%20regen%20investment.md).
 
 **Snowy 3.0 test (1M ha, $1B/yr, 10 MtCO2/yr).** 10 Mt over 1M ha needs 10 tCO2/ha/yr on every hectare. Soil carbon gives roughly 0.4 to 2.2 tCO2/ha/yr, front-loaded and saturating (Sanderman et al. 2010). Trees can't go on the native grassland. A blended full build gives roughly 1.5 to 4 MtCO2/yr (our estimate), with droughts possibly net negative. So 10 Mt is a theoretical upper bound, not an achievable average even in wet years. At ~$38/ACCU carbon pays well under $1000/ha/yr, so the case rests on the bundle of production, water, biodiversity and carbon.
 

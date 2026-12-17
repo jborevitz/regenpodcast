@@ -27,12 +27,14 @@ eps=[
  ("audio/Ep6-Sparing-and-Sharing.mp3","Ep6: Spare the grassland, intensify the broken land","Conservation vs production on the Monaro: the phosphorus and stocking threshold, land sparing vs sharing, mapping never-cultivated grassland vs improved and invaded paddocks, shelterbelts and filter strips as boundaries, lovegrass controversy, and learning rates.",40),
  ("audio/Ep7-Restoration-and-Dual-Investment.mp3","Ep7: Creeks, swamps and the dual investment","Riparian fencing outcomes, swampy meadows and peat, Mulloon and natural sequence evidence, BCT, the Nature Repair Market and ACCUs, a Snowy 3.0 scale test (1M ha, 10 MtCO2/yr), and a staged ten-year plan.",41),
  ("audio/Ep8-The-Briefing.mp3","Ep8: The briefing (research report)","The research report behind Ep6 and Ep7 as a briefing: an evidence scorecard for ten claims, steelmanned controversies, a ten-year plan with decision gates and indicators, and the list of what remains unverified.",42),
+ ("audio/Ep9-Rock-Weathering-Monaro.mp3","Ep9: Enhanced rock weathering on the Monaro","Basalt ERW mechanism, field evidence (Beerling 2024, Hasemer/Borevitz/Buss 2024, Queensland sugarcane, Vienne 2026, UK cores, Rineau 2026, Tefera 2026 review), acidity and nitrogen, Monaro rainfall, costs vs EU carbon prices.",50),
+ ("audio/Ep10-Biochar-Rock-and-Snowy3.mp3","Ep10: Biochar, rock and a Snowy 3.0 model","Labile biomass to biochar, nitrogen and feedstock choice, biochar persistence, biochar plus basalt synergies, and a zone model of 1M ha across dry, average and wet years with costs per tonne.",51),
 ]
 items=[]
 for n,(path,title,desc,minute) in enumerate(eps):
     full=f"{R}/{path}"; size=os.path.getsize(full)
     dur=float(subprocess.check_output(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",full]).decode())
-    dt=datetime.datetime(2026,12,13 if minute<40 else 14,9,minute,tzinfo=datetime.timezone.utc)
+    dt=datetime.datetime(2026,12,13 if minute<40 else (14 if minute<50 else 17),9,minute,tzinfo=datetime.timezone.utc)
     h,m,s=int(dur//3600),int(dur%3600//60),int(dur%60)
     items.append(f"""  <item>
    <title>{html.escape(title)}</title>
