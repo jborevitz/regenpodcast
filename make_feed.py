@@ -29,6 +29,8 @@ eps=[
  ("audio/Ep8-The-Briefing.mp3","Ep8: The briefing (research report)","The research report behind Ep6 and Ep7 as a briefing: an evidence scorecard for ten claims, steelmanned controversies, a ten-year plan with decision gates and indicators, and the list of what remains unverified.",42),
  ("audio/Ep9-Rock-Weathering-Monaro.mp3","Ep9: Enhanced rock weathering on the Monaro","Basalt ERW mechanism, field evidence (Beerling 2024, Hasemer/Borevitz/Buss 2024, Queensland sugarcane, Vienne 2026, UK cores, Rineau 2026, Tefera 2026 review), acidity and nitrogen, Monaro rainfall, costs vs EU carbon prices.",50),
  ("audio/Ep10-Biochar-Rock-and-Snowy3.mp3","Ep10: Biochar, rock and a Snowy 3.0 model","Labile biomass to biochar, nitrogen and feedstock choice, biochar persistence, biochar plus basalt synergies, and a zone model of 1M ha across dry, average and wet years with costs per tonne.",51),
+ ("audio/Ep11-How-DAESim-Works.mp3","Ep11: How DAESim works","The Dynamic Agro-Ecosystem Simulator: the 2022 natural capital model and DAESim2's leaf-to-canopy physiology, plant hydraulics, allocation, crop phenology, perennial pasture extensions, and how to estimate carbon and water flux under management.",52),
+ ("audio/Ep12-DAESim-Results.mp3","Ep12: What the DAESim runs found","Harvestable pasture biomass, soil carbon input limits, nutrient export, net biochar carbon, water savings from defoliation, late cured harvest and the 3-cans-to-1 grazing rule at Nimmitabel and Cooma.",53),
 ]
 items=[]
 for n,(path,title,desc,minute) in enumerate(eps):

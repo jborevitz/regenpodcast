@@ -15,6 +15,28 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <item>
+   <title>Ep12: What the DAESim runs found</title>
+   <description>Harvestable pasture biomass, soil carbon input limits, nutrient export, net biochar carbon, water savings from defoliation, late cured harvest and the 3-cans-to-1 grazing rule at Nimmitabel and Cooma.</description>
+   <itunes:summary>Harvestable pasture biomass, soil carbon input limits, nutrient export, net biochar carbon, water savings from defoliation, late cured harvest and the 3-cans-to-1 grazing rule at Nimmitabel and Cooma.</itunes:summary>
+   <enclosure url="https://raw.githubusercontent.com/jborevitz/regenpodcast/main/audio/Ep12-DAESim-Results.mp3" length="9396663" type="audio/mpeg"/>
+   <guid isPermaLink="false">groundtruth-audio/Ep12-DAESim-Results.mp3</guid>
+   <pubDate>Thu, 17 Dec 2026 09:53:00 +0000</pubDate>
+   <itunes:duration>00:13:02</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Ep11: How DAESim works</title>
+   <description>The Dynamic Agro-Ecosystem Simulator: the 2022 natural capital model and DAESim2&#x27;s leaf-to-canopy physiology, plant hydraulics, allocation, crop phenology, perennial pasture extensions, and how to estimate carbon and water flux under management.</description>
+   <itunes:summary>The Dynamic Agro-Ecosystem Simulator: the 2022 natural capital model and DAESim2&#x27;s leaf-to-canopy physiology, plant hydraulics, allocation, crop phenology, perennial pasture extensions, and how to estimate carbon and water flux under management.</itunes:summary>
+   <enclosure url="https://raw.githubusercontent.com/jborevitz/regenpodcast/main/audio/Ep11-How-DAESim-Works.mp3" length="8173239" type="audio/mpeg"/>
+   <guid isPermaLink="false">groundtruth-audio/Ep11-How-DAESim-Works.mp3</guid>
+   <pubDate>Thu, 17 Dec 2026 09:52:00 +0000</pubDate>
+   <itunes:duration>00:11:20</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>Ep10: Biochar, rock and a Snowy 3.0 model</title>
    <description>Labile biomass to biochar, nitrogen and feedstock choice, biochar persistence, biochar plus basalt synergies, and a zone model of 1M ha across dry, average and wet years with costs per tonne.</description>
    <itunes:summary>Labile biomass to biochar, nitrogen and feedstock choice, biochar persistence, biochar plus basalt synergies, and a zone model of 1M ha across dry, average and wet years with costs per tonne.</itunes:summary>
