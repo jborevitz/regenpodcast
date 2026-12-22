@@ -32,12 +32,13 @@ eps=[
  ("audio/Ep11-How-DAESim-Works.mp3","Ep11: How DAESim works","The Dynamic Agro-Ecosystem Simulator: the 2022 natural capital model and DAESim2's leaf-to-canopy physiology, plant hydraulics, allocation, crop phenology, perennial pasture extensions, and how to estimate carbon and water flux under management.",52),
  ("audio/Ep12-DAESim-Results.mp3","Ep12: What the DAESim runs found","Harvestable pasture biomass, soil carbon input limits, nutrient export, net biochar carbon, water savings from defoliation, late cured harvest and the 3-cans-to-1 grazing rule at Nimmitabel and Cooma.",53),
  ("audio/Ep13-Mapping-Regen-Islands.mp3","Ep13: Mapping regen islands","Rock weathering follow-up (pH, bicarbonate durability, drainage, aggregates), then spatial design: gully and ridge points at elevation steps, applied nucleation and woodland islets, contour tree rows, connectivity conservation, staging from points to grassy woodlands.",54),
+ ("audio/Ep14-Paropsisterna-Beetles.mp3","Ep14: Paropsisterna, the eucalypt leaf beetles","Taxonomy, life cycle, hosts and flush feeding, larval cyanide defence, leaf chemistry gaps, generations and diapause, a degree-day model with a flush gate, defoliation and tree water use, and how to collect data with photos, drones and Sentinel-2.",55),
 ]
 items=[]
 for n,(path,title,desc,minute) in enumerate(eps):
     full=f"{R}/{path}"; size=os.path.getsize(full)
     dur=float(subprocess.check_output(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",full]).decode())
-    dt=datetime.datetime(2026,12,13 if minute<40 else (14 if minute<50 else (17 if minute<54 else 21)),9,minute,tzinfo=datetime.timezone.utc)
+    dt=datetime.datetime(2026,12,13 if minute<40 else (14 if minute<50 else (17 if minute<54 else (21 if minute<55 else 22))),9,minute,tzinfo=datetime.timezone.utc)
     h,m,s=int(dur//3600),int(dur%3600//60),int(dur%60)
     items.append(f"""  <item>
    <title>{html.escape(title)}</title>

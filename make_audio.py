@@ -2,6 +2,10 @@ import sys, re, numpy as np, soundfile as sf, subprocess, os
 from kokoro_onnx import Kokoro
 VOICES = {"SARAH": ("af_heart", 1.0), "TOM": ("am_michael", 1.0)}
 PRON = [
+ (r"\bParopsisterna\b", "pa-ROP-sis-TER-na"), (r"\bparopsines\b", "pa-ROP-sines"), (r"\bparopsine\b", "pa-ROP-sine"),
+ (r"\bParopsis\b", "pa-ROP-sis"), (r"\bChrysophtharta\b", "kris-off-THAR-ta"), (r"\bChrysomelidae\b", "kris-oh-MEL-ih-dee"),
+ (r"\bChrysomelinae\b", "kris-oh-mel-EYE-nee"), (r"\bChrysomelina\b", "kris-oh-mel-EYE-na"), (r"\bGonipterus\b", "go-NIP-ter-us"),
+ (r"\bEadya\b", "EE-dee-ya"), (r"\bSymphyomyrtus\b", "sim-fee-oh-MER-tus"), (r"\bnitens\b", "NIT-ens"),
  (r"\bMonaro\b", "Mon-AIR-oh"), (r"\bKosciuszko\b", "kozzy-OSS-ko"), (r"\bBombala\b", "bom-BAH-la"),
  (r"\bNgarigo\b", "Nah-ree-go"), (r"\bCooma\b", "Coo-mah"), (r"\bWodonga\b", "wo-DONG-ga"),
  (r"\bACCUs\b", "A C C U's"), (r"\bACCU\b", "A C C U"), (r"\bNDWI\b", "N D W I"), (r"\bTERN\b", "Tern"),

@@ -15,6 +15,17 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <item>
+   <title>Ep14: Paropsisterna, the eucalypt leaf beetles</title>
+   <description>Taxonomy, life cycle, hosts and flush feeding, larval cyanide defence, leaf chemistry gaps, generations and diapause, a degree-day model with a flush gate, defoliation and tree water use, and how to collect data with photos, drones and Sentinel-2.</description>
+   <itunes:summary>Taxonomy, life cycle, hosts and flush feeding, larval cyanide defence, leaf chemistry gaps, generations and diapause, a degree-day model with a flush gate, defoliation and tree water use, and how to collect data with photos, drones and Sentinel-2.</itunes:summary>
+   <enclosure url="https://raw.githubusercontent.com/jborevitz/regenpodcast/main/audio/Ep14-Paropsisterna-Beetles.mp3" length="14788599" type="audio/mpeg"/>
+   <guid isPermaLink="false">groundtruth-audio/Ep14-Paropsisterna-Beetles.mp3</guid>
+   <pubDate>Tue, 22 Dec 2026 09:55:00 +0000</pubDate>
+   <itunes:duration>00:20:31</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>Ep13: Mapping regen islands</title>
    <description>Rock weathering follow-up (pH, bicarbonate durability, drainage, aggregates), then spatial design: gully and ridge points at elevation steps, applied nucleation and woodland islets, contour tree rows, connectivity conservation, staging from points to grassy woodlands.</description>
    <itunes:summary>Rock weathering follow-up (pH, bicarbonate durability, drainage, aggregates), then spatial design: gully and ridge points at elevation steps, applied nucleation and woodland islets, contour tree rows, connectivity conservation, staging from points to grassy woodlands.</itunes:summary>
