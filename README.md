@@ -39,7 +39,7 @@ Episodes run 14 to 19 minutes (about 81 minutes in total) and ends with economic
 | 13 | Mapping regen islands: ERW pH and drainage follow-up, gully/ridge points, applied nucleation, contour rows, connectivity, staging | [MP3](audio/Ep13-Mapping-Regen-Islands.mp3) | [text](scripts/ep13-mapping-regen-islands.txt) |
 | 14 | Paropsisterna leaf beetles: life cycle, hosts, chemistry, diapause, degree-day model, defoliation and water, monitoring with photos, drones and satellites | [MP3](audio/Ep14-Paropsisterna-Beetles.mp3) | [text](scripts/ep14-paropsisterna-beetles.txt) |
 
-The DAESim2 runs behind Ep11–12 are in [research/daesim-offtake/](research/daesim-offtake/REPORT.md) (Taghikhah, Borevitz, Costanza & Voinov 2022, *Ecological Modelling* 468:109930; DAESim2 by Alex Norton, NortonAlex/DAESIM commit 4aa6858; the pasture driver is also in [jborevitz/pysoilwater PR 1](https://github.com/jborevitz/pysoilwater/pull/1) under contrib/daesim_pasture). The zone model behind Ep10 is in [research/snowy3-zone-model.md](research/snowy3-zone-model.md) with [CSV](research/snowy3_zone_model.csv). The research behind Ep6–8 is in [research/Grassland conservation and regen investment.md](research/Grassland%20conservation%20and%20regen%20investment.md).
+The DAESim2 runs behind Ep11–12 are in [DAESimTreeCell/pasture](https://github.com/jborevitz/DAESimTreeCell/blob/main/pasture/REPORT.md) (Taghikhah, Borevitz, Costanza & Voinov 2022, *Ecological Modelling* 468:109930; DAESim2 by Alex Norton, NortonAlex/DAESIM commit 4aa6858). The zone model behind Ep10 is in [research/snowy3-zone-model.md](research/snowy3-zone-model.md) with [CSV](research/snowy3_zone_model.csv). The research behind Ep6–8 is in [research/Grassland conservation and regen investment.md](research/Grassland%20conservation%20and%20regen%20investment.md).
 
 **Snowy 3.0 test (1M ha, $1B/yr, 10 MtCO2/yr).** 10 Mt over 1M ha needs 10 tCO2/ha/yr on every hectare. Soil carbon gives roughly 0.4 to 2.2 tCO2/ha/yr, front-loaded and saturating (Sanderman et al. 2010). Trees can't go on the native grassland. A blended full build gives roughly 1.5 to 4 MtCO2/yr (our estimate), with droughts possibly net negative. So 10 Mt is a theoretical upper bound, not an achievable average even in wet years. At ~$38/ACCU carbon pays well under $1000/ha/yr, so the case rests on the bundle of production, water, biodiversity and carbon.
 
@@ -136,4 +136,4 @@ The model paths are hard-coded near the top of `make_audio.py`, so edit them to 
 
 ## Licence
 
-[MIT](LICENSE) for the scripts, audio, text and tables. The DAESIM model code in `research/daesim-offtake/code/` is not covered: see [NOTICE](NOTICE).
+[MIT](LICENSE).
