@@ -1,0 +1,6 @@
+The MIT licence in LICENSE covers the original scripts, audio, text, data tables
+and code in this repository, except as below.
+
+It does NOT cover research/daesim-offtake/code/. That code builds on DAESIM
+(https://github.com/NortonAlex/DAESIM), which is licensed under AGPL-3.0, and
+its licence has not been chosen yet.

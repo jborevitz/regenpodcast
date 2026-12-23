@@ -133,3 +133,7 @@ pip install kokoro-onnx soundfile
 python3 make_audio.py scripts/ep1-light.txt audio/Ep1-Light.mp3
 ```
 The model paths are hard-coded near the top of `make_audio.py`, so edit them to match where you saved the files.
+
+## Licence
+
+[MIT](LICENSE) for the scripts, audio, text and tables. The DAESIM model code in `research/daesim-offtake/code/` is not covered: see [NOTICE](NOTICE).
