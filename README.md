@@ -136,4 +136,4 @@ The model paths are hard-coded near the top of `make_audio.py`, so edit them to 
 
 ## Licence
 
-[MIT](LICENSE) for the scripts, audio, text and tables. The DAESIM model code in `research/daesim-offtake/code/` is not covered: see [NOTICE](NOTICE).
+[MIT](LICENSE) for the scripts, audio, text and tables. The DAESIM model code in `research/daesim-offtake/code/` is [AGPL-3.0](research/daesim-offtake/code/LICENSE), like DAESIM itself: see [NOTICE](NOTICE).
