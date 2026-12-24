@@ -1,0 +1,121 @@
+SARAH: This is Ground Truth. I'm Sarah.
+TOM: And I'm Tom. Last episode was all about one group of beetles. Paropsisterna, the eucalypt leaf beetles. Today, we zoom out. Why study them at all?
+SARAH: [slow]Because of one deceptively simple question.[/slow] [pause] How different are two species, really?
+TOM: They look different, so they are different. No?
+SARAH: That's how we name things. Trees get names for their leaves, their bark and their flowers. Beetles get names for their shells and their spots. [pause] [slow]But looking different, and being old, are not the same thing.[/slow]
+TOM: Go on.
+SARAH: Some species split millions of years ago. Others are barely separate. And some aren't separate at all. They're one species, wearing different coats.
+TOM: Is there good evidence for that? In beetles?
+SARAH: There is, and it's lovely. The harlequin ladybird. It comes in more than two hundred colour patterns. Black with red spots. Red with black spots. No spots at all.
+TOM: Two hundred! And how many genes does that take?
+SARAH: [slow]Mostly... one.[/slow] [pause] A gene called pannier. It switches black pigment on in different parts of the wing cover. Two teams showed it in the same year. [quick]Ando and Niimi, 2018, Japan. And Gautier and Prud'homme, 2018, France.[/quick]
+TOM: So one switch, two hundred looks, and still one species.
+SARAH: Exactly. [slow]Spots can change fast. Lineages change slowly.[/slow] So if we only look at the outside, we can fool ourselves.
+TOM: Has anyone shown that for our beetles?
+SARAH: Not that we found. That's a guess for now, and it's worth testing. Several Paropsisterna species vary a lot in colour.
+
+TOM: Okay. So how do you tell an old species from a young one?
+SARAH: You look inside, at the D N A. And you need two kinds. [slow]First, the mother's line. Second, the rest of the genome.[/slow]
+TOM: Start with the mother's line.
+SARAH: Mitochondria are passed down from mothers. In insects, we read one mitochondrial gene, called C O one. It's the standard barcode. It changes at a fairly steady rate, so it works a bit like a clock.
+TOM: How fast does the clock tick?
+SARAH: In beetles, [slow]roughly two to four percent, per million years.[/slow] [pause] The top of that range is from darkling beetles on Greek islands. [quick]Papadopoulou and Vogler, 2010, London.[/quick] Slower rates have been published for leaf beetles.
+TOM: So give me an example.
+SARAH: Take Paropsisterna cloelia. Beetles from Tasmania and from New Zealand differ by about two percent. [quick]Peixoto and Sharanowski, 2018, Florida.[/quick] [slow]That suggests they parted roughly half a million, to one million years ago.[/slow]
+TOM: Roughly.
+SARAH: Very roughly! The clock is blunt. Treat it as young, middling or old. Not as a birthday.
+
+TOM: So why not stop there? One gene, one clock, done.
+SARAH: Because one gene can mislead you. [slow]Mitochondria can cross between species.[/slow] When two species mate now and then, one species can end up carrying the other's mitochondria.
+TOM: Does that really happen in leaf beetles?
+SARAH: It does. In Europe, there are two related leaf beetles called Gonioctena. Some beetles belonged to one species by their nuclear genes. But they carried the mitochondria of the other. [quick]Quinzin and Mardulyn, 2014, Brussels.[/quick]
+TOM: So the barcode alone would have given them the wrong name.
+SARAH: Yes. And that's why we add nuclear genes. Lots of them. [slow]Each gene has its own family history. One can lie. Fifty rarely tell the same lie.[/slow]
+
+TOM: I want to try something. Let's make it a simple two by two.
+SARAH: Good idea. [slow]On one side, the mother's line. Is the split deep, or shallow? On the other side, the nuclear genes. Do they form separate groups, or do they mix?[/slow]
+TOM: Case one. The mother's line is deep, and the nuclear genes are separate.
+SARAH: [slow]An old species.[/slow] Two lineages that went their own way, long ago.
+TOM: Case two. The mother's line is shallow, and the nuclear genes are mixed.
+SARAH: Then it's probably [slow]one variable species,[/slow] or a split so recent it hasn't finished. Different spots. Same family.
+TOM: Case three. Deep mother's line, but the nuclear genes are mixed.
+SARAH: Interesting! Old populations that were once apart, and have come back together. Or mothers moving in from somewhere else.
+TOM: And case four. Shallow mother's line, but separate nuclear genes.
+SARAH: Then suspect [slow]borrowed mitochondria.[/slow] Like those European beetles. Or a young species that split quickly.
+TOM: I like that. It's not just yes or no. It tells you what kind of story to look for.
+
+SARAH: And the same goes for the trees. Eucalypts are famous for hybrids.
+TOM: How old are they?
+SARAH: It varies enormously. One study assembled genomes from thirty-three eucalypt species. [slow]The splits between them ran from about one million, to fifty million years.[/slow] [quick]Ferguson and Borevitz, 2024, Canberra.[/quick] And we should say, Justin Borevitz's team is also behind this podcast.
+TOM: One to fifty! And we call every one of them, "a species".
+SARAH: That's the point. The word is the same. The depth is not.
+TOM: So here's a question. Do young beetle species live on young tree species?
+SARAH: [slow]We don't know.[/slow] And that would be a wonderful thing to find out. If beetles and trees split together, their family trees should match. If beetles jump between hosts, they won't.
+
+TOM: Now, you've been hinting at something bigger.
+SARAH: I have. [slow]No beetle is just a beetle.[/slow] [pause] Grind one up, and read all the D N A. You'll find beetle. You'll also find leaf, from its last meal. And bacteria from its gut. Perhaps a fungus. Perhaps a parasite.
+TOM: One sample, a whole community.
+SARAH: And it works. One team took whole leaf beetles from Australia, and read the plant D N A inside them. [slow]Seventy-six species. Thirteen plant families.[/slow] Mostly eucalypts and wattles. [quick]Jurado-Rivera and Gómez-Zurita, 2009, Spain.[/quick]
+TOM: So you can ask a dead beetle what it had for lunch.
+SARAH: You can! And you can ask who helped to digest it. Some leaf beetles can't break down pectin, the glue in plant cell walls. So they keep bacteria that do it for them, in special organs by the gut.
+TOM: Special organs. Just for bacteria.
+SARAH: Yes. [slow]And that bacterium has one of the smallest genomes known. About a quarter of a million letters.[/slow] Most bacteria have millions. It has lost nearly everything, except the job it does for the beetle. [quick]Salem and Kaltenpoth, 2017, Atlanta and Germany.[/quick]
+TOM: Is that one of our beetles?
+SARAH: No. That's a tortoise beetle, on thistles. We didn't find a published gut microbe study for Paropsisterna. So what helps them handle a eucalyptus leaf, full of oils and tannins... is open.
+
+TOM: Then the droppings fall. The larvae drop too.
+SARAH: Right. Larvae pupate in the soil. Adults spend winter in bark and litter. So the beetle carries leaf, nitrogen and microbes from the canopy to the ground. [slow]Leaf. Insect. Soil. And back to the root.[/slow]
+TOM: That's starting to sound like a cycle.
+SARAH: It's a one health idea. [slow]The health of people, animals, plants and ecosystems is linked.[/slow] An international expert panel set that out in 2022. We're applying it to a gum tree. And there are microbes on every surface of it. In the roots. In the leaf, right by the pores where the tree loses water.
+TOM: Hang on. Is that evidence, or speculation?
+SARAH: Good catch. That microbes live there is well established. [slow]Whether they change how much water a eucalypt loses, on a hot day on the Monaro... is speculation.[/slow] It's a test we'd like to see.
+TOM: So the plan is to sample all three. Leaf, insect, soil. From the same tree, on the same day.
+SARAH: Yes. [slow]Then you can follow D N A between them.[/slow] Is there beetle in the soil? Are there roots in the soil sample? Does the leaf share microbes with the gut?
+
+TOM: It can't be that easy.
+SARAH: It isn't. [pause] Every step has a bias. Which beetles did you catch? Tough cells are harder to crack open than soft ones. P C R favours some templates over others.
+TOM: How bad is it?
+SARAH: [slow]Two labs can take the same sample, use different extraction methods, and differ ten-fold.[/slow] Ten-fold, for the share of a single microbe. [quick]McLaren and Callahan, 2019, North Carolina.[/quick]
+TOM: That's awful.
+SARAH: There's good news in the same paper. The bias is consistent. [slow]So if everyone uses the same method, and you include a known mixture as a control, you can correct for much of it.[/slow]
+TOM: So same kit, same steps, and controls every time.
+SARAH: And be careful with words. D N A tells you something was there. It doesn't prove the beetle ate it. And it doesn't tell you it was alive.
+
+TOM: Let's get practical. What's been built so far?
+SARAH: A public website, called EucBeetle. It has photos of seventy-four Paropsisterna species. Larvae are the gap. Only twenty-four have a photo we could use.
+TOM: And the genetics?
+SARAH: A design for forty-eight genes. That's the mitochondrial barcode, plus forty-seven nuclear genes. They fit on one plate. The new ones were chosen by comparing six leaf beetle genomes.
+TOM: Does it work?
+SARAH: [slow]On a computer, yes. In a tube, we don't know yet.[/slow] We tested the design on a leaf beetle it had never seen. About three in four of the new genes should work. But no P C R has been run. And nobody has published a Paropsisterna genome, as far as we could find.
+TOM: So that comes first.
+SARAH: I'd say so. One good genome, from one beetle. It would sharpen everything else.
+
+TOM: Now my favourite part. Who's going to find all these beetles?
+SARAH: [slow]You are.[/slow] Students. Landholders. Anyone with a phone.
+TOM: Does that really work, for serious science?
+SARAH: It already has. A project called Insect Investigators worked with fifty regional schools. Students ran insect traps in their own school grounds. [slow]They collected more than twelve thousand insects. Over five thousand species.[/slow] And seventeen new species have been named so far. One wasp was called Darth Vader!
+TOM: No.
+SARAH: Apanteles darthvaderi. Really.
+TOM: Alright. So walk me through it. I'm a student. I've found a beetle on a gum tree.
+SARAH: [slow]Step one. Take photos while it's alive.[/slow] From above, and from the side. The colours fade after death. Photograph the leaf, the bark and the whole tree too.
+TOM: Step two?
+SARAH: [slow]Upload it to iNaturalist.[/slow] You get a date, a place and a number. Other people help you name it. Even with no specimen, that record is useful.
+TOM: And if we're collecting for D N A?
+SARAH: [slow]Step three. Ask first.[/slow] You need the landholder's permission. National parks need approval in advance, and the rules differ between states. If in doubt, photos only.
+TOM: Then the tube.
+SARAH: [slow]Step four. One beetle, one tube, one barcode.[/slow] Strong ethanol, about ninety-five percent, keeps D N A well. It's flammable, so a teacher handles it. Write the iNaturalist number on the label. Add a piece of the leaf in its own tube, and a spoon of soil from under the tree.
+TOM: And step five?
+SARAH: [slow]You see your result.[/slow] And this is the part I'm excited about. We'd like every collector to get a card back. It shows your beetle on the family tree. And it says how deep its branch is. Young, middling or old.
+TOM: So a student might find that two beetles, that look completely different, are close cousins.
+SARAH: Or that two that look identical, split a million years ago! [pause] That return card doesn't exist yet. It's a plan. But it's a good one.
+
+TOM: Let's finish with opportunities. Ecological first.
+SARAH: Knowing which lineages are old tells you what can't be replaced. [slow]Lose a young colour form, and it may evolve again. Lose an old lineage, and millions of years go with it.[/slow] That matters when you choose which patches of bush to protect, and which seed to plant.
+TOM: And economic?
+SARAH: Earlier warning for plantations and tree rows. If a barcode can name a larva in days, you know whether it's a harmless native or a known pest. And several of these beetles are already pests overseas, in Ireland and New Zealand.
+TOM: And open questions?
+SARAH: Four big ones. [pause] How many Paropsisterna species are old, and how many are young? Do beetles and eucalypts split together? What lives in the gut, and does it help with the leaf? And do outbreaks change the microbes in the soil below?
+TOM: Every one of those needs samples.
+SARAH: Lots of them. From lots of places. So go and look at a gum tree this summer.
+TOM: The links are in the show notes, with the beetle key and the primer design.
+SARAH: [slow]This has been Ground Truth.[/slow]

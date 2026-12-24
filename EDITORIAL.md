@@ -17,6 +17,12 @@ Guidance for every Ground Truth episode from Series 2 onward.
 8. **Every episode ends with opportunities,** economic and ecological, plus open research questions.
 9. **Citations in the README** for every episode, with DOI links.
 
+## Writing for the ear (from Episode 15)
+- **Slow down for complex ideas.** Mark the key sentence `[slow]like this[/slow]`, and use `[pause]` before a surprise.
+- **Speed through references.** Give first and last author surnames, year and place: `[quick]Papadopoulou and Vogler, 2010, London.[/quick]`. Full citations go in the README.
+- **Round every number,** to one digit where possible, and always say the unit: "about two percent per million years", not "1.77 percent". The number and its unit are what listeners remember.
+- **Use intonation.** Short sentences, real questions, and one idea at a time.
+
 ## The five cycles: series framework
 Episodes are organised around five interacting cycles.
 

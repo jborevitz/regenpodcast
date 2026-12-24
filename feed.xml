@@ -15,6 +15,17 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <item>
+   <title>Ep15: Old species, young species</title>
+   <description>Why spots and shells can mislead, how mothers&#x27; lines and many nuclear genes separate old species from young ones, one health biodiversity genomics across leaf, insect and soil, where bias creeps in, and how students and citizen scientists can help with iNaturalist photos and barcoded samples.</description>
+   <itunes:summary>Why spots and shells can mislead, how mothers&#x27; lines and many nuclear genes separate old species from young ones, one health biodiversity genomics across leaf, insect and soil, where bias creeps in, and how students and citizen scientists can help with iNaturalist photos and barcoded samples.</itunes:summary>
+   <enclosure url="https://raw.githubusercontent.com/jborevitz/regenpodcast/main/audio/Ep15-Old-Species-Young-Species.mp3" length="9603405" type="audio/mpeg"/>
+   <guid isPermaLink="false">groundtruth-audio/Ep15-Old-Species-Young-Species.mp3</guid>
+   <pubDate>Wed, 23 Dec 2026 09:56:00 +0000</pubDate>
+   <itunes:duration>00:13:20</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>Ep14: Paropsisterna, the eucalypt leaf beetles</title>
    <description>Taxonomy, life cycle, hosts and flush feeding, larval cyanide defence, leaf chemistry gaps, generations and diapause, a degree-day model with a flush gate, defoliation and tree water use, and how to collect data with photos, drones and Sentinel-2.</description>
    <itunes:summary>Taxonomy, life cycle, hosts and flush feeding, larval cyanide defence, leaf chemistry gaps, generations and diapause, a degree-day model with a flush gate, defoliation and tree water use, and how to collect data with photos, drones and Sentinel-2.</itunes:summary>

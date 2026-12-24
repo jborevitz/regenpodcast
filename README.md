@@ -38,10 +38,25 @@ Episodes run 14 to 19 minutes (about 81 minutes in total) and ends with economic
 | 12 | What the DAESim runs found: offtake vs soil C input, nutrients, net biochar, water, beer-can rule | [MP3](audio/Ep12-DAESim-Results.mp3) | [text](scripts/ep12-daesim-results.txt) |
 | 13 | Mapping regen islands: ERW pH and drainage follow-up, gully/ridge points, applied nucleation, contour rows, connectivity, staging | [MP3](audio/Ep13-Mapping-Regen-Islands.mp3) | [text](scripts/ep13-mapping-regen-islands.txt) |
 | 14 | Paropsisterna leaf beetles: life cycle, hosts, chemistry, diapause, degree-day model, defoliation and water, monitoring with photos, drones and satellites | [MP3](audio/Ep14-Paropsisterna-Beetles.mp3) | [text](scripts/ep14-paropsisterna-beetles.txt) |
+| 15 | Old species, young species: why spots mislead, mothers' lines and many nuclear genes, one health biodiversity genomics across leaf, insect and soil, bias, and how students and citizen scientists can collect | [MP3](audio/Ep15-Old-Species-Young-Species.mp3) | [text](scripts/ep15-old-species-young-species.txt) |
 
 The DAESim2 runs behind Ep11–12 are in [DAESimTreeCell/pasture](https://github.com/jborevitz/DAESimTreeCell/blob/main/pasture/REPORT.md) (Taghikhah, Borevitz, Costanza & Voinov 2022, *Ecological Modelling* 468:109930; DAESim2 by Alex Norton, NortonAlex/DAESIM commit 4aa6858). The zone model behind Ep10 is in [research/snowy3-zone-model.md](research/snowy3-zone-model.md) with [CSV](research/snowy3_zone_model.csv). The research behind Ep6–8 is in [research/Grassland conservation and regen investment.md](research/Grassland%20conservation%20and%20regen%20investment.md).
 
 **Snowy 3.0 test (1M ha, $1B/yr, 10 MtCO2/yr).** 10 Mt over 1M ha needs 10 tCO2/ha/yr on every hectare. Soil carbon gives roughly 0.4 to 2.2 tCO2/ha/yr, front-loaded and saturating (Sanderman et al. 2010). Trees can't go on the native grassland. A blended full build gives roughly 1.5 to 4 MtCO2/yr (our estimate), with droughts possibly net negative. So 10 Mt is a theoretical upper bound, not an achievable average even in wet years. At ~$38/ACCU carbon pays well under $1000/ha/yr, so the case rests on the bundle of production, water, biodiversity and carbon.
+
+### Key sources (Episode 15)
+Website: [EucBeetle](https://jborevitz.github.io/EucBeetle/), with the photo key, primer design and infographics.
+- Ando T et al. (2018) *Nature Communications* 9:3843. [doi:10.1038/s41467-018-06116-1](https://doi.org/10.1038/s41467-018-06116-1); Gautier M et al. (2018) *Current Biology* 28:3296–3302. [doi:10.1016/j.cub.2018.08.023](https://doi.org/10.1016/j.cub.2018.08.023) (ladybird colour patterns and *pannier*)
+- Papadopoulou A, Anastasiou I, Vogler AP (2010) *Molecular Biology and Evolution* 27:1659–1672. [doi:10.1093/molbev/msq051](https://doi.org/10.1093/molbev/msq051) (beetle mitochondrial clock, 3.54% per million years); lower published beetle rates are tabulated in [doi:10.1186/1471-2148-12-177](https://doi.org/10.1186/1471-2148-12-177)
+- Peixoto L et al. (2018) *PLoS ONE*. [doi:10.1371/journal.pone.0201276](https://doi.org/10.1371/journal.pone.0201276) (1.6% COI difference in *P. cloelia*)
+- Quinzin MC, Mardulyn P (2014) *Molecular Phylogenetics and Evolution* 78:14–24. [doi:10.1016/j.ympev.2014.05.003](https://doi.org/10.1016/j.ympev.2014.05.003) (*Gonioctena* introgression)
+- Ferguson S et al. (2024) *Genome Research* 34:606–619. [doi:10.1101/gr.277999.123](https://doi.org/10.1101/gr.277999.123) (33 *Eucalyptus* genomes)
+- Jurado-Rivera JA et al. (2009) *Proceedings of the Royal Society B* 276:639–648. [doi:10.1098/rspb.2008.1264](https://doi.org/10.1098/rspb.2008.1264) (host plant DNA in Australian leaf beetles)
+- Salem H et al. (2017) *Cell* 171:1520–1531. [doi:10.1016/j.cell.2017.10.029](https://doi.org/10.1016/j.cell.2017.10.029) (pectin-digesting symbiont)
+- McLaren MR, Willis AD, Callahan BJ (2019) *eLife* 8:e46923. [doi:10.7554/eLife.46923](https://doi.org/10.7554/eLife.46923) (metagenomic bias)
+- One Health High-Level Expert Panel (2022) *PLoS Pathogens* 18:e1010537. [doi:10.1371/journal.ppat.1010537](https://doi.org/10.1371/journal.ppat.1010537)
+- Insect Investigators: [CSIRO, October 2024](https://www.csiro.au/en/news/All/Articles/2024/October/citizen-science-new-insect-discovery) and [The Conversation via Yahoo News](https://au.news.yahoo.com/found-wasp-students-discovering-insect-191102921.html)
+- Ethanol strength and insect DNA: [PMC7883690](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7883690/). Collecting permits by state: [CSIRO ANIC](https://www.csiro.au/en/about/facilities-collections/collections/anic/permit-requirements)
 
 ### Key sources (Series 2)
 - Dorrough, McIntyre & Scroggie 2011, *Aust J Bot* 59:670–681 (P × stocking response surface)
