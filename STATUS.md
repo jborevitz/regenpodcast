@@ -4,8 +4,8 @@ Updated 29 December 2026.
 
 ## Done
 
-- Episodes 1 to 15 are on `main` and in the feed.
-- **Episodes 16 to 18 (trees)** are on branch `trees-episodes-16-18`: scripts, audio, figures, README sources and feed entries.
+- Episodes 1 to 18 are on `main` and in the feed.
+- **Episodes 16 to 18 (trees)**, published 29 December 2026: scripts, audio, figures, README sources and feed entries.
   - 16: flying, processing, tree heights, the flow chart and draping, phenology
   - 17: bark, cambium, branching, the growth model, and the stem fit (QSM)
   - 18: ecosystem wicks, effective rain and the Avonside trees
@@ -13,12 +13,13 @@ Updated 29 December 2026.
 
 ## Next
 
-- Merge the branch. The feed reads audio from `main`, so podcast apps see the new episodes only after the merge.
 - Later episode: re-run the wick with 6-minute rain, then report whether it changes the answer.
 
 ## Decisions
 
-- About 25 to 30 minutes an episode is fine (Justin, 29 December 2026).
+- About 25 to 30 minutes an episode is fine (Justin, 29 December 2026). These run 26, 21 and 22.
+- The feed reads audio from `main`, so an episode reaches podcast apps only once its branch is merged.
+- In `make_audio.py`, respell names in lower case. The voice reads capitals as separate letters.
 - Episode 16 says draping is new as a combination, not as a technique: following fixed crown outlines through time is already published. This rests on a quick search, not a full review.
 - Savings quoted in episode 16 are worked out from `docs/DATA.md` in ForestPoints2Trees: 950 route photos a visit, 2,000 more to circle 50 trees, one photo every 2 s, about an hour of computing for 130 photos. Draping itself has not been timed.
 - Written from the repositories and claude.ai artifacts. The chats themselves could not be opened.
