@@ -4,6 +4,10 @@ VOICES = {"SARAH": ("af_heart", 1.0), "TOM": ("am_michael", 1.0)}
 # Pace marks for scripts: [slow]key idea[/slow], [quick]First and Last author, year, place[/quick], [pause]
 PACE = {"slow": 0.86, "quick": 1.2, None: 1.0}
 PRON = [
+ (r"\bGriebel\b", "GREE-bel"), (r"\bArndt\b", "Arnt"), (r"\bHentz\b", "Hents"), (r"\bPauli\b", "POW-lee"), (r"\bMuller-Landau\b", "MULL-er LAN-dow"),
+ (r"\bZweifel\b", "TSVY-fel"), (r"\bFonti\b", "FON-tee"), (r"\bRaumonen\b", "ROW-mo-nen"), (r"\bKaasalainen\b", "KAH-sa-line-en"), (r"\bDemol\b", "de-MOL"), (r"\bVerbeeck\b", "ver-BAKE"),
+ (r"\bEloy\b", "EL-wah"), (r"\bShinozaki\b", "shee-no-ZAH-kee"), (r"\bFreudenberger\b", "FROY-den-ber-ger"), (r"\bSavernake\b", "SAV-er-nake"), (r"\bBulcock\b", "BULL-cock"),
+ (r"\bEldridge\b", "EL-dridge"), (r"\bTongway\b", "TONG-way"), (r"\bCallitris\b", "KAL-ih-tris"), (r"\bLandcare\b", "Land-care"), (r"\blidar\b", "LIE-dar"), (r"\bcambial\b", "KAM-bee-al"),
  (r"\bGonioctena\b", "gon-ee-OCK-ten-ah"), (r"\bApanteles darthvaderi\b", "ap-an-TEE-leez darth-VAY-der-eye"),
  (r"\bpannier\b", "PAN-ee-er"), (r"\bcloelia\b", "klo-EE-lee-ah"), (r"\biNaturalist\b", "eye-Naturalist"),
  (r"\bEucBeetle\b", "Yook Beetle"), (r"\bPapadopoulou\b", "Papa-DOP-oo-loo"), (r"\bPeixoto\b", "pay-SHOW-toe"),

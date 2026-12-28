@@ -39,10 +39,37 @@ Episodes run 14 to 19 minutes (about 81 minutes in total) and ends with economic
 | 13 | Mapping regen islands: ERW pH and drainage follow-up, gully/ridge points, applied nucleation, contour rows, connectivity, staging | [MP3](audio/Ep13-Mapping-Regen-Islands.mp3) | [text](scripts/ep13-mapping-regen-islands.txt) |
 | 14 | Paropsisterna leaf beetles: life cycle, hosts, chemistry, diapause, degree-day model, defoliation and water, monitoring with photos, drones and satellites | [MP3](audio/Ep14-Paropsisterna-Beetles.mp3) | [text](scripts/ep14-paropsisterna-beetles.txt) |
 | 15 | Old species, young species: why spots mislead, mothers' lines and many nuclear genes, one health biodiversity genomics across leaf, insect and soil, bias, and how students and citizen scientists can collect | [MP3](audio/Ep15-Old-Species-Young-Species.mp3) | [text](scripts/ep15-old-species-young-species.txt) |
+| 16 | Flying the forest: overlap at the treetops, dense matching on leaves, 12 trees flown twice, 81 trees found, Avonside lidar heights, the flow chart, draping photos on one standing 3D model, phenology | [MP3](audio/Ep16-Flying-the-Forest.mp3) | [text](scripts/ep16-flying-the-forest.txt) |
+| 17 | How a tree builds its stem: bark, phloem, cambium, sapwood, branching, Da Vinci's rule, the DAESimTreeCell growth model, and how a drone stem fit (QSM) connects to it | [MP3](audio/Ep17-How-a-Tree-Builds-Its-Stem.mp3) | [text](scripts/ep17-how-a-tree-builds-its-stem.txt) |
+| 18 | Ecosystem wicks and effective rain: canopy, litter, water repellency, run-on, and what they may or may not have done to trees at Avonside | [MP3](audio/Ep18-Ecosystem-Wicks-and-Effective-Rain.mp3) | [text](scripts/ep18-ecosystem-wicks-and-effective-rain.txt) |
+
+**Follow-along figures for Ep16–18:** [PDF](figures/Ground-Truth-Ep16-18-figures.pdf), with each image in [figures](figures).
 
 The DAESim2 runs behind Ep11–12 are in [DAESimTreeCell/pasture](https://github.com/jborevitz/DAESimTreeCell/blob/main/pasture/REPORT.md) (Taghikhah, Borevitz, Costanza & Voinov 2022, *Ecological Modelling* 468:109930; DAESim2 by Alex Norton, NortonAlex/DAESIM commit 4aa6858). The zone model behind Ep10 is in [research/snowy3-zone-model.md](research/snowy3-zone-model.md) with [CSV](research/snowy3_zone_model.csv). The research behind Ep6–8 is in [research/Grassland conservation and regen investment.md](research/Grassland%20conservation%20and%20regen%20investment.md).
 
 **Snowy 3.0 test (1M ha, $1B/yr, 10 MtCO2/yr).** 10 Mt over 1M ha needs 10 tCO2/ha/yr on every hectare. Soil carbon gives roughly 0.4 to 2.2 tCO2/ha/yr, front-loaded and saturating (Sanderman et al. 2010). Trees can't go on the native grassland. A blended full build gives roughly 1.5 to 4 MtCO2/yr (our estimate), with droughts possibly net negative. So 10 Mt is a theoretical upper bound, not an achievable average even in wet years. At ~$38/ACCU carbon pays well under $1000/ha/yr, so the case rests on the bundle of production, water, biodiversity and carbon.
+
+### Key sources (Episodes 16 to 18)
+**Our own data and runs.** Drone surveys, methods and flight records: [ForestPoints2Trees](https://github.com/jborevitz/ForestPoints2Trees) (approach, data plan and Avonside flights are on branch `ribbon-oaks-flights-2026-12-27`). Avonside crowns and forest types: [pylidarterrain](https://github.com/jborevitz/pylidarterrain/tree/main/examples/avonside_vegetation). Growth model: [DAESimTreeCell](https://github.com/jborevitz/DAESimTreeCell). Effective rain and ten-year growth runs: [terrasim-avonside](https://github.com/jborevitz/terrasim-avonside), report on branch `plan/tree-growth-effective-rain`. The 81-tree map and 38 stem fits come from the private "Duffy Ainslie trees and stems" viewer and are not yet in a repository.
+
+*Episode 16*
+- Park JY, Muller-Landau HC et al. (2019) Quantifying leaf phenology of individual trees and species in a tropical forest using UAV images. *Remote Sensing* 11:1534. [doi:10.3390/rs11131534](https://doi.org/10.3390/rs11131534)
+- Griebel A, Bennett LT, Arndt SK (2017) Evergreen and ever growing: stem and canopy growth dynamics of a temperate eucalypt forest. *Forest Ecology and Management*. [doi:10.1016/j.foreco.2016.12.017](https://doi.org/10.1016/j.foreco.2016.12.017)
+- Dixon DJ, Callow JN, Duncan JMA, Setterfield SA, Pauli N (2021) [Satellite prediction of forest flowering phenology](https://agris.fao.org/search/zh/records/65df83750f3e94b9e5d9594e)
+- Hentz AMK et al., [Estimating forest uniformity in *Eucalyptus* spp. and *Pinus taeda* stands using UAV data](https://fs.revistas.csic.es/index.php/fs/article/view/11713), *Forest Systems* (drone heights low by about 0.7 m in eucalypts)
+
+*Episode 17*
+- Peters RL et al. (2021) Turgor: a limiting factor for radial growth in mature conifers along an elevational gradient. *New Phytologist* 229:213–229. [doi:10.1111/nph.16872](https://doi.org/10.1111/nph.16872)
+- Zweifel R et al. (2021) Why trees grow at night. *New Phytologist* 231:2174–2185. [doi:10.1111/nph.17552](https://doi.org/10.1111/nph.17552)
+- Eloy C (2011) Leonardo's rule, self-similarity and wind-induced stresses in trees. [arXiv:1105.2591](https://arxiv.org/abs/1105.2591) (also the source here for the pipe model of Shinozaki et al. 1964 and the exponent range)
+- Raumonen P et al. (2015) Massive-scale tree modelling from TLS data. *ISPRS Annals* II-3/W4:189–196. [doi:10.5194/isprsannals-II-3-W4-189-2015](https://doi.org/10.5194/isprsannals-II-3-W4-189-2015)
+- Demol M et al. (2022) [Volumetric overestimation of small branches in 3D reconstructions of *Fraxinus excelsior*](https://silvafennica.fi/article/10550). *Silva Fennica* 56
+
+*Episode 18*
+- Eldridge DJ, Freudenberger D (2005) Ecosystem wicks: woodland trees enhance water infiltration in a fragmented agricultural landscape in eastern Australia. *Austral Ecology* 30:336–347. [doi:10.1111/j.1442-9993.2005.01478.x](https://doi.org/10.1111/j.1442-9993.2005.01478.x)
+- Ellis TW, Leguédois S, Hairsine PB, Tongway DJ (2006) Capture of overland flow by a tree belt on a pastured hillslope in south-eastern Australia. *Australian Journal of Soil Research* 44:117–125. [doi:10.1071/SR05130](https://doi.org/10.1071/SR05130)
+- Bulcock HH, Jewitt GPW (2012) Field data collection and analysis of canopy and litter interception in commercial forest plantations in the KwaZulu-Natal Midlands, South Africa. *HESS* 16:3717–3728. [doi:10.5194/hess-16-3717-2012](https://doi.org/10.5194/hess-16-3717-2012)
+- Walden LL, Harper RJ, Mendham DS, Henry DJ, Fontaine JB (2015) Eucalyptus reforestation induces soil water repellency. *Soil Research* 53:168–177. [doi:10.1071/SR13339](https://doi.org/10.1071/SR13339)
 
 ### Key sources (Episode 15)
 Website: [EucBeetle](https://jborevitz.github.io/EucBeetle/), with the photo key, primer design and infographics.

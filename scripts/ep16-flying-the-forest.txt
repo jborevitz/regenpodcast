@@ -1,0 +1,196 @@
+SARAH: This is Ground Truth. I'm Sarah.
+TOM: And I'm Tom. Episode sixteen: flying the forest. This is the first of three episodes about trees. Today, how a small drone turns into tree heights. Next, how a tree builds its stem. And third, whether trees at Avonside get the rain we think they do.
+SARAH: There are figures to follow along with. They're numbered, and they're in one small document next to this episode. We'll tell you when to look. If you're driving, or on a bus, we'll describe them as we go.
+TOM: So what's the big idea?
+SARAH: [slow]Fly the same trees again and again, and give every tree its own diary.[/slow] How tall is it? How wide is its crown? Is it flushing new leaves, dropping bark, flowering, going brown? Then line that diary up with the weather in the weeks before each flight. And one day, with the genetics of each tree.
+TOM: And where are we up to?
+SARAH: The very start. Three surveys processed, from two places in Canberra, all in Christmas week. Four more flights at Avonside, on the Monaro side of the mountains, flown but not processed yet. So today is about method, and about how much to trust the numbers.
+
+TOM: Start with the flying. I'd have thought you just go up and take photos.
+SARAH: You can. That's what the first flight was. On the twenty-third of December, at Duffy Ainslie, a eucalypt woodland in Canberra, there were twenty-five photos, all looking straight down, from about fifty-five metres up.
+TOM: And that wasn't enough?
+SARAH: It wasn't. To see why, you need one idea. [slow]A single photo is flat. Depth comes from seeing the same leaf from two different places, like having two eyes.[/slow]
+TOM: So every leaf has to be in more than one photo.
+SARAH: In several. So photos must overlap. And here's the trap. [pause] [slow]What counts is the overlap at the treetops, not at the ground.[/slow]
+TOM: Why would they be different?
+SARAH: Because a treetop is much closer to the camera. Say you fly at thirty-eight metres. On the ground, one photo covers a strip about fifty-seven metres wide. But the top of a fifteen metre tree is only twenty-three metres below you. Up there, the same photo covers about thirty-four metres.
+TOM: So a plan that looks generous on the map can have gaps right where the leaves are. What settings worked?
+SARAH: On the twenty-sixth of December, this plan worked. Thirty-eight metres above ground. Lines seven metres apart. Two metres a second, which is a slow walk. One photo every two seconds. That gives about eighty percent overlap at the top of a fifteen metre tree, both forwards and sideways. And then a second pass. A loop around the outside, with the camera tilted, looking in at the trees from all four sides.
+TOM: Why tilt it?
+SARAH: Two reasons. First, from straight above you only see the top of the hat. You never see under the brim. Tilted photos see the sides of the crown, the limbs and the trunk.
+TOM: And the second?
+SARAH: The second is sneaky. The software has to work out where the drone was, and also the focal length of the lens. If every photo looks straight down, those two get confused. [slow]A longer lens from higher up, looks the same as a shorter lens from lower down.[/slow]
+TOM: So it could get the height of the whole scene wrong.
+SARAH: And it did. At the ANU South Oval, with straight-down photos only, the software decided the ground was twenty-seven metres below the drone. The drone was flying at about forty.
+TOM: That's a big error!
+SARAH: The fix was to lock the lens to its known value, which brought it back to thirty-six. But it means heights from the twenty-third of December could be up to about ten percent low. Once there were tilted photos, the software could solve the lens by itself, and it came out close to the maker's number.
+
+TOM: Alright. The photos are on the card. What happens next?
+SARAH: Four steps. Step one: work out where every photo was taken. The software picks out little features in each picture. A twig, a stone, a corner of a path. It finds the same features in other photos, and it solves for all the camera positions at once.
+TOM: How many features?
+SARAH: On the good flight, about sixty thousand matched points tied one hundred and thirty-four photos together. All of them found a place. The fit to the drone's own G P S was about forty centimetres sideways, and about ten centimetres in height.
+TOM: So the trees are located to within forty centimetres?
+SARAH: Careful. [pause] That says how well the model agrees with the drone's G P S. It doesn't say the G P S is right. There were no surveyed markers on the ground.
+TOM: Good distinction. Step two?
+SARAH: Step two is the hard one. Go from sixty thousand points to millions. This is called dense matching. And the standard method failed on trees.
+TOM: Failed how?
+SARAH: It recovered the grass, and the paths, beautifully. And almost no crowns. Leaves are difficult. They're small, they all look alike, they move in the wind, and at close range one photo looks quite different from the next. So the method was changed. [slow]Imagine a sheet of glass, slowly lowered through the forest.[/slow] At each level, you ask: if there were a leaf at exactly this height, would all the photos agree on its colour and texture?
+TOM: And if they do agree, you've found a leaf.
+SARAH: Yes. The software tried about two hundred heights for every patch. Then it kept a point only if at least three other photos placed it within thirty-five centimetres.
+TOM: So it's a vote.
+SARAH: It's a vote. That's why overlap matters so much. With few photos, there aren't enough voters. The good flight ended up with about fourteen million points.
+TOM: Step three?
+SARAH: Find the ground. You need it because a tree's height is the treetop minus the ground beneath it. The software takes the low points, fills in under the crowns, and smooths. Then everything is measured as height above that surface.
+TOM: And if the ground is wrong, every tree is wrong.
+SARAH: By the same amount, yes. That matters on steep country. Avonside falls about three hundred metres from top to bottom.
+TOM: And step four?
+SARAH: Step four. Draw a circle around each crown, and measure. Height is taken near the very top, at the ninety-ninth percentile, so one stray point can't fool it. But if a taller neighbour leans into the circle, the height will come out too tall.
+
+TOM: Let's look at some results. Figure one.
+SARAH: Figure one. There are twelve trees, one per row, named D four to D fifteen. The open circles are the first flight, on the twenty-third. The blue squares are the second flight, three days later. On the left is how much of each crown was actually captured. On the right is the height.
+TOM: On the left, nearly every square is further right than its circle.
+SARAH: Eleven out of twelve. A typical tree went from about half its crown captured, to about eighty percent. Look at D nine, the sixth row. It's a very open, browned tree. It went from sixteen percent to sixty-one.
+TOM: And one goes backwards. D eleven.
+SARAH: D eleven is dead. It has no leaves. On the first flight, the software mixed it up with the sloping ground behind it, and gave it a crown that wasn't there. The lower number is the honest one.
+TOM: Now the right-hand side. Heights. Most of the squares are to the right again. So the trees grew?
+SARAH: [pause] In three days?
+TOM: Ah.
+SARAH: [slow]A typical tree came out one metre taller, in three days, over Christmas. That's not growth. That's better photography.[/slow]
+TOM: That's a great warning.
+SARAH: It's the most important number in this episode. D nine gained almost five metres. The first flight simply missed its thin top. So if you fly one way this year, and another way next year, you can't call the difference growth. The change in method can be bigger than a whole year of real growth.
+TOM: Do we know which improvement did it? The tilt, the height, the overlap?
+SARAH: No. The drone, the height, the overlap and the camera angle all changed at once. So we can say the whole package worked. We can't say which part mattered most. That would be a neat experiment.
+TOM: What does the wider literature say about accuracy?
+SARAH: The direction is familiar. Drone photos tend to clip the tops off trees. [quick]Hentz and colleagues, in Forest Systems,[/quick] compared drone heights with field measurements in plantations. Their eucalypts came out about seventy centimetres short on average. A fine top shoot is thin, it moves, and it fails the vote.
+TOM: And have these trees been checked from the ground?
+SARAH: Not yet. No height here has been checked with a tape, a pole or a laser. That's the first job. Measure five to ten trees, and something fixed, like a light pole.
+
+TOM: Figure two is a map.
+SARAH: Figure two. You're looking straight down on Duffy Ainslie, about a hundred metres across. Each circle is a tree, drawn at the true size of its crown. Yellow is tall, about sixteen metres. Dark purple is short, about three.
+TOM: So this isn't the twelve trees that were drawn by hand?
+SARAH: No. This time the computer found the trees itself. Eighty-one of them. The typical one is about seven and a half metres tall. Only eleven are over twelve metres.
+TOM: How does a computer find a tree?
+SARAH: The obvious way is from above. Look for bumps in the canopy, and call each bump a tree. That works for pines. [slow]But an old eucalypt has several bumps. Each big limb carries its own dome of leaves.[/slow] Working from above broke single trees into pieces.
+TOM: So go from below.
+SARAH: That was the advice in the project notes. Start at the trunk and grow the tree upwards, because most trees have one trunk at the bottom. A trunk could be seen for fifty-one of the eighty-one.
+TOM: And the dashed circles?
+SARAH: Those are the doubtful ones. The search was repeated again and again, with slightly different settings each time. [slow]If a tree is real, it should come back every time.[/slow] About half of them did. Fifty-two came back at least nine times out of ten. But seven came back less than half the time, and those are dashed.
+TOM: I like that. The map tells you which trees not to believe.
+SARAH: And notice the tall ones. The big yellow circles, T twelve and T thirty-five, came back every time. We'll meet both of them in the next episode, because the computer also drew their branches.
+
+TOM: Now, Avonside. That's a much bigger place.
+SARAH: Forty-six hectares. And there, we have something from before the drone. In 2018, the New South Wales government flew it with lidar. That's lasers from a plane. Some pulses slip through the gaps and hit the ground, so it's very good at the ground surface under forest.
+TOM: And how many trees?
+SARAH: About three thousand crowns. Three thousand and twenty-seven, each with a number. Look at figure three. It has three panels. Each is a pile of trees sorted by height, short on the left and tall on the right. The black line marks the middle tree.
+TOM: The top one, in green, is shifted to the right.
+SARAH: That's the tall moist forest, mostly the upper forest. The middle tree is about seventeen metres. The tallest is about thirty-seven. The lower two are shorter. The shrubby forest near the creek has a middle of twelve metres, and the dry woodland, on the north-facing slopes, eleven.
+TOM: Who decided which forest is which?
+SARAH: The satellite did. Colour from almost four hundred clear Sentinel-2 images split the closed canopy into three groups. And here's what makes it convincing. [slow]The computer was never told which way the slopes face.[/slow] Yet one of its groups turned out to cover more than ninety percent of the trees on north-facing slopes.
+TOM: So are those species?
+SARAH: Not proven. They could be species, or soil moisture, or shrubs, or dieback, or a mix. Red stringybark has been reported in the dry woodland. But the field points to test it haven't been visited yet. So for now they have plain names.
+TOM: And one crown isn't always one tree.
+SARAH: Right. That lidar was sparse, less than one pulse per square metre. In dense forest, one crown on the list can be two or three trees touching.
+
+TOM: Now I want to stop and look at the whole plan. Because so far, every flight sounds like starting from scratch. New photos, new points, new trees.
+SARAH: And that's exactly the trap. Look at figure four. It's a flow chart, and it's the most important picture today.
+TOM: Describe it.
+SARAH: There are three rows. The top row is things you do once. The middle row is things you do on every visit. The bottom row is the models. They all meet on the right, in one box: seen, against expected.
+TOM: Start with the top row.
+SARAH: The top row builds a standing model of the forest. It starts with the 2018 lidar: the shape of the ground, and three thousand numbered crowns. Then, for the major trees, you fly a circle around each one, and build its exact shape in three dimensions. [slow]You do that carefully, and you keep it. Each tree gets one permanent number.[/slow]
+TOM: And the middle row?
+SARAH: The middle row is every ordinary visit. Fly the same route. Take the photos. And now, here's the shift. [pause] [slow]Don't build a new forest. Find where each photo was taken, against the forest you already have. Then drape the photo over it.[/slow]
+TOM: Drape it. Like a cloth over a chair?
+SARAH: Like a slide projector. Imagine a white plaster model of a tree. You stand where the drone was, point the projector the way the camera pointed, and shine the photo onto the model. The leaves in the photo land on the crown they came from.
+TOM: So the shape comes from the old model, and the colour comes from today.
+SARAH: That's it exactly. [slow]The shape is the page. Each visit writes a new line on it.[/slow]
+
+TOM: Is that new? It sounds like something people would already do.
+SARAH: Parts of it are not new, and we should say so. Following the same crown through time is well established. [quick]Park and Muller-Landau, 2019, Panama.[/quick] They flew a tropical forest thirty-four times in a year, drew each crown once on the images, and followed its leaves. And painting photos onto a three D shape is everyday work in films and in mapping.
+TOM: So what's different here?
+SARAH: The usual way, on every visit, is to run the whole reconstruction again. New points, a new surface, and then one flat map of the forest, seen from straight above. The crown outlines are laid on that flat map.
+TOM: And you lose the sides.
+SARAH: You lose the sides, and the trunk, and the bark. [slow]Here, the thing that stays fixed is not an outline on a map. It's a whole tree, in three dimensions, that you can look at from any side.[/slow] That's what lets you see bark peeling on a trunk, or browning on the north side only.
+TOM: And that's the first new part.
+SARAH: The second is what the tree is joined to. The same numbered tree carries its photos, its branch skeleton from the next episode, its water supply, and its own growth model. Seen and expected, tree by tree. We didn't find another project joining all of those up. But that was a quick search, not proof that nobody has.
+TOM: So, new as a combination.
+SARAH: New as a combination, and not yet built. That's the fair way to put it.
+
+TOM: Then what does it save?
+SARAH: Five things. The first is identity. If you rebuild from nothing, the computer has to find the trees again. We just heard that some trees come and go when you search the very same photos with slightly different settings. So tree forty on Monday may not be tree forty on Friday. With a standing model, the tree keeps its number, and the photo comes to the tree.
+TOM: So you save the matching up.
+SARAH: Second, noise. Remember, a typical height changed by a metre in three days, just from the method. If every visit makes a new shape, every visit makes new errors, and they look like change. Hold the shape still, and that false change goes away. What's left is mostly colour and texture.
+TOM: Which is the timing of the seasons, really. Leaves, flowers, bark.
+SARAH: Phenology, yes. We'll come to it in a moment. You don't need fourteen million new points to see that a crown has turned gold.
+TOM: Third?
+SARAH: Third, flying. To build a shape, a leaf has to be seen from many sides. To drape, one or two good views of each crown can be enough. At Avonside, a routine visit is about nine hundred and fifty photos. Circling fifty trees adds about two thousand more. [slow]So a visit without the circles takes about a third of the photos.[/slow]
+TOM: And in time?
+SARAH: At one photo every two seconds, two thousand photos is more than an hour in the air. Circle every three months instead of every month, and you save roughly nine hours of flying a year.
+TOM: Fourth?
+SARAH: Fourth, computing. The full rebuild takes about an hour for a hundred and thirty photos. So a routine visit would be about seven hours, every time. Draping skips the slowest part of that. How long it really takes, we can't say, because it hasn't been built.
+TOM: And fifth is storage.
+SARAH: Fifth is storage. Circling less often brings a year of photos down from about five hundred and fifty gigabytes, to about three hundred. And you don't keep a new point cloud for every date. You keep the original photo, its camera position, and the tree's number. From those three things, you can draw any view again.
+TOM: So the drape isn't even a new picture you have to store.
+SARAH: No. It's a recipe.
+
+TOM: How do you line up a new photo with an old model? The trees move in the wind. Some have grown.
+SARAH: You line up on things that don't change. The paths, the rocks, the ground, the base of the trunks. Not the leaves, and not the G P S alone. Once those match, the crowns fall into place.
+TOM: And where does it go wrong?
+SARAH: Good question, because it does. If a limb has fallen, the photo of the empty gap gets painted onto a branch that isn't there any more. If the tree has grown a metre, the new top has nothing to land on. And if the camera direction is a few degrees out, one tree's leaves land on its neighbour.
+TOM: So the old model goes stale.
+SARAH: Slowly, yes. And that's the cost. [slow]Draping can show you leaves, colour and bark. It can't, by itself, show you growth.[/slow] For growth, you have to measure the shape again. So you refresh it, but on purpose. Circle the major trees every three months or so, and do perhaps one full survey a year.
+TOM: Often for leaves and bark. Rarely for shape.
+SARAH: Exactly. And a bad fit is useful in itself. If the drape won't sit properly on tree forty, that's a flag. Go and look at tree forty.
+TOM: So a misfit becomes a detector.
+SARAH: That part is an idea, not a result.
+TOM: And the bottom row of the chart, the models?
+SARAH: That's the next two episodes. The bottom row runs from weather and rain, into the soil, and into a growing tree inside the computer. It tells you what you should expect. The middle row tells you what you saw. [slow]And the gap between the two is where you learn something.[/slow]
+TOM: And the question at the end of the chart?
+SARAH: Whether logs laid along the contour bring earlier, or longer, growth to the trees below them. You compare trees below a log line with trees that have none. Same species, same size, same slope, and photographed before the logs go in.
+
+TOM: Let's turn to phenology, then. The timing of life events.
+SARAH: Leaf flush, flowering, bark shedding, leaf drop. For a European oak it's easy. Bare, green, gold, bare. A eucalypt is harder. It's evergreen. It's always doing a bit of everything.
+TOM: So is there a season at all?
+SARAH: There is. [quick]Griebel, Bennett and Arndt, 2017, Melbourne.[/quick] They followed a eucalypt forest in Victoria for thirty-five months, with bands on the stems, and a laser scanning the canopy every day. [slow]The crowns grew mainly in summer and early autumn. The stems grew mainly in spring and autumn.[/slow]
+TOM: So the leaves and the wood take turns.
+SARAH: They take turns. That's a lovely result, and we'll need it next time.
+TOM: What do our own photos show?
+SARAH: So far, just one snapshot, judged by eye. At Duffy Ainslie, of twelve trees, seven had dense crowns. Two were open. Two were browned. And one was dead. At South Oval, one big pale-barked eucalypt had orange-gold leaf tips, and long strips of bark on the ground below.
+TOM: Fresh leaves and falling bark together, in December.
+SARAH: Which is what you'd hope to see in early summer. But one tree on one day is an anecdote. It's a reason to go back. [quick]Dixon and Pauli, 2021, Western Australia,[/quick] used drone images of flowering marri to teach a satellite what flowering looks like.
+TOM: So the drone is the teacher, and the satellite covers the ground.
+SARAH: That's a model to copy. At Avonside, it's satellite colour first, then a walk to named trees, then species for each crown. Snow gum, candlebark and ribbon gum. We expect them to flush, peel and use water differently.
+TOM: How do you measure greenness fairly, if the light changes?
+SARAH: That's the hard part. The Panama team found that changing light spoils simple colour measures, and that the texture of a crown helped. So fly at the same time of day, in similar light, with fixed camera settings. A simple start is the share of green in each pixel. Green, divided by red plus green plus blue. But a cloud can change that more than a new leaf does. A colour card on the ground helps.
+
+TOM: Tell me about the Avonside flights. Four of them, on the twenty-seventh of December.
+SARAH: Four flights. The house pad, straight down. The upper farm, straight down, and then again with the camera tilted. And the upper forest, tilted. They were higher and faster than the ones in Canberra, between about sixty and a hundred and fourteen metres above ground. So expect less detail on each tree.
+TOM: And results?
+SARAH: No results. [pause] But some very useful mistakes.
+TOM: Go on.
+SARAH: One. The plans called for about seven hundred photos. So far, about three hundred have turned up. Many may still be on the drone's internal memory. Two. Thirty-eight of the thirty-nine house pad photos were taken at two times zoom, by accident. That changes the lens, so they can't simply be mixed with the rest. Three. The drone's compass was about sixteen degrees off on the forest flight.
+TOM: Do those ruin it?
+SARAH: No, because the software can solve the camera direction from the photos themselves. But you have to know. If you trusted the compass, your drape would paint the leaves of one tree onto its neighbour.
+TOM: So what's the checklist?
+SARAH: Four things before take-off. [slow]Zoom at one. Save to the card, not the drone. Start the photos before the route. And copy the original files, with a card reader.[/slow] Exporting them another way lost the camera angle and the height.
+TOM: And there are rules about where you can fly.
+SARAH: Yes. Check the drone safety app every time. Nature reserves in the A C T need permission, and you stay thirty metres from people. [pause] And keep every original photo, in two places. [slow]You can always rebuild the model. You can't go back and photograph last month's leaves.[/slow]
+
+TOM: So let's separate evidence from hope.
+SARAH: Evidence. The improved flight plan captured far more of each crown. The tree map mostly repeats when you re-run it. And the lidar gives a solid baseline of three thousand crowns from 2018.
+TOM: And the hope?
+SARAH: That we can see growth. For that, we need to know the noise. [slow]Fly the same plan twice on one day. Nothing has grown, so any difference is error.[/slow] If that error is thirty centimetres, then thirty centimetres of growth is invisible. That test hasn't been done.
+TOM: And in three days, with a changed method, the shift was a metre.
+SARAH: So the method has to be frozen before the growth science can start.
+
+TOM: Opportunities, then. Ecological first.
+SARAH: A tree-by-tree record of a woodland under stress. On the Monaro, ribbon gums have died back over huge areas. If you can see one crown thinning, while its neighbour holds on, you can ask why. Is it the soil? The water? Or its genes?
+TOM: And seed from the survivor.
+SARAH: Seed from the survivor. That's speculation today. But it's the reason the genetics is in the plan.
+TOM: Economic?
+SARAH: Cost. A drone under two hundred and fifty grams, free software, and a laptop. No graphics card. About an hour of computing for a hundred and thirty photos. That puts tree monitoring within reach of a farm, a school or a Landcare group. If tree plantings are ever paid by results, someone has to measure the results.
+TOM: And open questions?
+SARAH: Five. [pause] How big is the error when you fly twice in one day? How long can you keep draping onto one model before it goes stale? Which matters more, tilt, height or overlap? Can we name a species from its colour and its bark? And how many days after rain does a eucalypt flush?
+TOM: That last one is my favourite.
+SARAH: Mine too. And every tree at one site has the same weather. So a thousand trees don't answer it. More flights, and more places, do.
+TOM: Next time, we go inside the tree. What the bark is, what the cambium does, and why the computer's drawing of a tree is only thirty percent real.
+SARAH: The figures, the data and the links are in the show notes. [slow]This has been Ground Truth.[/slow]

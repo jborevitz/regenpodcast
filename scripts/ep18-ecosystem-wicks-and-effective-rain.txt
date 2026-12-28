@@ -1,0 +1,194 @@
+SARAH: This is Ground Truth. I'm Sarah.
+TOM: And I'm Tom. Episode eighteen: ecosystem wicks and effective rain. This is the third of our three episodes on trees. First we flew over them. Then we went inside the stem. Today we ask what they get to drink.
+SARAH: And we follow one farm, Avonside, on the edge of the Snowy Mountains. About forty-six hectares, falling three hundred metres from a grassy top farm, through tall forest, down to flats by the creek.
+TOM: The question sounds simple. It rains about five hundred and forty millimetres a year there. How much of that does a tree get?
+SARAH: [slow]The gauge tells you what fell. It doesn't tell you what got in.[/slow] What gets into the soil is called effective rain. And it turns out trees change it in two opposite ways.
+TOM: Go on.
+SARAH: They catch rain, and send it back to the sky. And they open the soil, and pull water in. So a tree is an umbrella, and it's a wick. Today is about which one wins.
+TOM: There are five figures in the follow-along document.
+SARAH: And two of them come straight from the model runs. We'll walk through all five.
+
+TOM: Start with the wick. Where does that idea come from?
+SARAH: From a paper with a lovely title. Ecosystem Wicks. [quick]Eldridge and Freudenberger, 2005, New South Wales.[/quick] They worked in the Riverina, at a place called Savernake. The rainfall there is about four hundred and eighty millimetres, so not far from Avonside's.
+TOM: What did they do?
+SARAH: They put a small disc on the ground, and measured how fast water soaked in. Under eucalypts. Under cypress pines. On the grassy slopes between the trees. And in cultivated paddocks.
+TOM: And?
+SARAH: On the fine, clay-rich soils, water went in about five times faster under the trees. [pause] Five times.
+TOM: Why?
+SARAH: Big pores. They ran a clever second test, where the water is held back slightly, so it can't enter the large holes. When they did that, the advantage of the trees vanished. So the difference was all in the big channels, wider than about a millimetre. Old root holes. Ant tunnels. Worm burrows.
+TOM: The tree is running a plumbing company.
+SARAH: And here's where the word wick comes in. On the bare, crusted slopes between the trees, heavy rain runs off. It flows downhill until it reaches a clump of trees, and there it dives in. [slow]The grass sheds, and the trees soak.[/slow] So the woodland patch gets its own rain, plus some of its neighbour's.
+TOM: That's a beautiful idea.
+SARAH: It is. And there's a local test of the second half. [quick]Ellis and Tongway, 2006, Canberra.[/quick] They made artificial rain on a pasture slope, with a fenced belt of trees below it. In the biggest storm, almost half the rain ran off the pasture and into the trees. And water soaked into the tree belt up to about half as fast again as into the pasture. Fallen leaves made little dams, that slowed the water down.
+TOM: So the wick is real.
+SARAH: In those places. But I left something out of the first paper. [pause] They also tested sandy soils.
+TOM: And?
+SARAH: Nothing. No clear difference between trees and grass. On coarse soil, water already goes in easily, so the big pores don't add much.
+TOM: And what's the soil at Avonside?
+SARAH: Sandy. Seventy to nearly eighty percent sand.
+TOM: Ah. So the wick might not work there at all.
+SARAH: At least, not by that route. So let's do it properly, and follow the rain down.
+
+TOM: From the top, then. A raindrop is falling on a gum tree.
+SARAH: Step one, the canopy. Some drops stick to the leaves, and dry off without ever reaching the ground. That's interception.
+TOM: How much can a gum tree hold?
+SARAH: Very little, it turns out. And there's a story in that. In an earlier version of this work, someone needed a number, and used three millimetres.
+TOM: Three millimetres of water, on the leaves.
+SARAH: It sounds reasonable. And it gave a shocking answer. Only half the rain reached the soil.
+TOM: Half!
+SARAH: Then the team looked for a real measurement. [quick]Bulcock and Jewitt, 2012, South Africa,[/quick] had measured it in a eucalypt plantation. It was about half a millimetre. Six times less.
+TOM: Why so small?
+SARAH: Gum leaves hang down, and they're waxy. The water just runs off them. With the measured number, across the farm's mix of trees and grass, the canopy takes about ten percent of the rain. Not fifty.
+TOM: One guess changed the whole story.
+SARAH: [slow]One assumed number halved the rain.[/slow] It's a good lesson to keep in mind for the rest of this episode, because there are more guesses coming.
+TOM: And ten percent is still a fair bit, from such a tiny store.
+SARAH: Because it's not about how much it holds. It's about how often it gets wet. Nearly three-quarters of the rain at Avonside falls in gentle hours, under three millimetres. The canopy fills, dries, fills and dries. Lots of small thefts.
+
+TOM: Step two?
+SARAH: Step two, the litter. Leaves, bark and twigs on the ground. They soak up rain like a doormat, and then dry out again. In the South African plantation, the litter took another eight or nine percent.
+TOM: So the tree catches it twice.
+SARAH: Twice. Now look at figure one. There are twelve bars, for twelve places on the farm. On the left, open ground with no trees. On the right, places that are more than ninety percent covered. Every bar is the same height, because the same rain falls on all of them. About five hundred and fifteen millimetres, for the last ten years.
+TOM: Blue is what reaches the soil.
+SARAH: Blue reaches the soil. The hatched gold is caught by litter. The green on top is caught by the canopy. In the open, it's all blue. As you move right, the blue shrinks. In the densest woodland, about a quarter of the rain never gets in.
+TOM: How many millimetres is that?
+SARAH: About a hundred and forty a year. About ninety five of those in the canopy, and about forty five in the litter.
+TOM: That's a big loss, when you only had five hundred to begin with.
+SARAH: It is. And one caution. How fast the leaves and litter dry was adjusted, so the model matched those published percentages. [slow]So the size of the loss is borrowed from another forest. It isn't measured at Avonside.[/slow]
+
+TOM: Step three. The water's at the soil surface.
+SARAH: Now it has to get in. Every soil has a speed limit. If rain falls faster than the soil can swallow, the rest runs off. And it's that run-off the wick depends on.
+TOM: And eucalypt litter can make soil water-repellent.
+SARAH: It can. When it's dry, waxes from the leaves coat the soil, and water sits on top in beads. [quick]Walden and Fontaine, 2015, Western Australia,[/quick] compared plantations with the pasture next door, at thirty-one sites. The soil became more water-repellent within five to eight years of planting eucalypts.
+TOM: So trees can open the soil, or seal it.
+SARAH: Both. That's why this is hard. The roots are making channels, and the leaves are waxing the lid. Which one wins can depend on the last fortnight's weather. After a dry spell, the lid is shut. Once it's damp, it opens again.
+
+TOM: So the team put all this in a model.
+SARAH: Four versions of the same ten years. Version zero is rain as normal. Version one takes off what the canopy and litter catch. Version two adds a speed limit on the soil, with the waxy litter, and lets the run-off escape. And version three is the wick. The run-off from the grass is handed to the trees next door. All of it.
+TOM: So version three is the best possible wick.
+SARAH: The most generous one you could imagine. Then each version watered a tree in the growth model, planted as tube stock in March 2017, and grown to Christmas Eve 2026.
+TOM: So what did the wick do?
+SARAH: [pause] Nothing.
+TOM: Nothing?
+SARAH: Exactly nothing. Versions one, two and three gave identical answers. [slow]In twenty-one years of hourly rain, it never once fell faster than the soil could swallow.[/slow] No run-off. And with no run-off, there's nothing for the wick to pull in.
+TOM: So the wick idea is wrong at Avonside?
+SARAH: That's what I thought, too. But look carefully at one word in what I said. Hourly.
+TOM: Ah.
+SARAH: Figure two. This is one real storm. The fifth of January, 2015. The Captains Flat radar saw about fifty millimetres fall on the farm, nearly all of it in one forty-five minute cell.
+TOM: That's a summer thunderstorm.
+SARAH: There are three pairs of bars, for three kinds of soil. The pale bar is how much runs off if you only look at rain hour by hour. The dark bar is the same storm, seen every six minutes. Look at the left-hand pair, which is ordinary, wettable soil.
+TOM: The pale bar is zero. The dark one is about ten millimetres.
+SARAH: Same storm. Same soil. [slow]Averaged over an hour, the burst disappears, and so does the run-off.[/slow] The peak was about seventy-five millimetres an hour. Smooth it out, and it looks like half that.
+TOM: So the model couldn't have seen the wick, even if it was there.
+SARAH: It couldn't. It was built from hourly rain, so it was blind to the very thing it was testing. It's like looking for lightning with a camera that takes one photo an hour.
+TOM: And the other pairs?
+SARAH: Those are water-repellent soils. The right-hand pair is strongly repellent. There, about forty of the fifty millimetres would run off.
+TOM: Almost the whole storm!
+SARAH: So the wick hasn't been disproved here. It hasn't been tested yet.
+
+TOM: How often do bursts like that happen?
+SARAH: The Bureau of Meteorology has tables for that. For ordinary soil at Avonside, a five-minute burst that beats the soil comes about once a year. Perhaps a little more. A ten-minute burst, about three years in four.
+TOM: So it's rare.
+SARAH: On good soil, rare. And it's a summer thing. About a fifth of summer rain falls harder than ten millimetres an hour. In winter it's less than one percent.
+TOM: So could it ever make up for what the canopy steals?
+SARAH: Let's try it on the back of an envelope. And this is our arithmetic, not a model result. Say half the ground is grass and half is trees. A storm like that one sheds about ten millimetres off the grass, onto an equal area of trees. So the trees gain about ten millimetres, perhaps once a year.
+TOM: And they lose?
+SARAH: The trees and litter are catching something like a hundred and fifty millimetres a year, directly under the crowns.
+TOM: So the umbrella beats the wick.
+SARAH: On wettable, sandy soil, by a long way, on the annual total. [slow]But a tree doesn't live on an annual total.[/slow] Ten millimetres, in January, delivered deep down a root channel, might be worth far more than ten in July.
+TOM: Is that evidence?
+SARAH: No. That's speculation. But it's a clear one, and you could test it.
+TOM: And if the grass were water-repellent?
+SARAH: Then the wick gets stronger. But there's a twist. The repellency should be worst under the trees, not in the grass. So in a dry summer storm, water could run away from the trees. The wick could work backwards.
+TOM: Now I don't know what to believe.
+SARAH: That's the honest state of it.
+
+TOM: Alright. Let's see what the lost rain does to the soil. Figure three.
+SARAH: Figure three has three panels. Start on the left. This is water in the root zone, month by month, from January to December. The dashed black line is rain as normal. The blue line is after the leaves and litter have had their share.
+TOM: Both lines have a hump in the middle of the year.
+SARAH: That's winter. June and July. The air is cool, and the plants aren't using much, so the soil fills. In the normal version, the root zone gets to about sixty percent full. In January it's down below thirty.
+TOM: And the blue line sits underneath, all the way along.
+SARAH: In every month. The gap is widest in winter, about ten points, because that's when the soil is storing. [slow]So the tree goes into spring with a smaller tank.[/slow]
+TOM: And the middle panel?
+SARAH: The water table, for four parts of the farm. Deeper is lower on the page. It drops by about ten centimetres. But notice the dotted line, at one metre. That's as deep as the model lets the tree roots go. The water table is at about two metres. So in this model, the trees never touch groundwater.
+TOM: Is that true in real life?
+SARAH: We doubt it. Eucalypt roots can go far deeper than a metre. The wick paper mentions roots drawing water from more than twenty metres down. So that's a real gap in the model, and it matters most in the forest on the flats.
+TOM: And the right-hand panel?
+SARAH: The yearly budget for the whole landscape. About ninety millimetres less goes in. About sixty less evaporates. And about twenty-four less drains down to feed the groundwater, so the creek gets about twenty-two less.
+TOM: So there's less for the air, less for the groundwater, and less for the creek.
+SARAH: That's the oldest argument in forest water. Trees cost water. This model agrees. What it can't show yet is what trees give back.
+
+TOM: Now the trees. Figure four.
+SARAH: Figure four is the staircase from last episode. Height on the top row, stem thickness on the bottom. Four columns for the four parts of the farm. The top farm, the upper forest, the northerly woodland, and the lower flats. Dashed black is normal rain. Blue is what gets past the leaves and litter.
+TOM: For the first few years, I can't tell them apart.
+SARAH: You can't. From 2017 to about 2021, the lines sit on top of each other. A small tree doesn't need much. [slow]Then, from about 2022, the lines begin to part. The tree has grown big enough to be thirsty.[/slow]
+TOM: And by the end?
+SARAH: In the northerly woodland, the normal-rain tree is about nine metres. The other is about eight. In the upper forest, it's about the same story. On the open top farm, the blue line stays on the dashed one, because there are no trees overhead to steal the rain.
+TOM: So about a metre lost, over ten years.
+SARAH: Between about thirty centimetres and one and a quarter metres, wherever there's existing forest. And one to two centimetres off the diameter, where the cover is heaviest. Now, look at figure five.
+TOM: It's almost a straight line.
+SARAH: Each marker is one of the twelve places. Along the bottom is how much tree cover is already there. Up the side is how much height was lost. No cover, no loss. Ninety percent cover, more than a metre lost.
+TOM: So the more trees above you, the shorter you grow.
+SARAH: And that's just from the rain. It doesn't include shade, or roots competing for the same water. So for a real seedling under a real forest, it would be harder still.
+TOM: Does the loss of growth match the loss of rain?
+SARAH: It's bigger, and that's the interesting part. In the densest woodland, water into the soil fell by about twenty-seven percent. But the water the tree used fell by about thirty-six percent. And so did its photosynthesis.
+TOM: Why would the tree lose more than its share?
+SARAH: Because the tree isn't first in the queue. The soil surface is. Sun and wind take their cut from the top few centimetres, before the roots get a chance. [slow]In every run, more water evaporated from bare soil than went through the tree.[/slow]
+TOM: More than went through the tree?
+SARAH: In the normal version, about three hundred millimetres off the soil, and between about a hundred and a hundred and seventy through the tree.
+TOM: So if you wanted to help the tree, you'd go after the evaporation.
+SARAH: That's what jumped out at me. Shade the soil. Slow the wind. Mulch. The same leaf litter that steals rain could also cut evaporation. This model charges litter for what it takes, but doesn't pay it for what it saves.
+TOM: That seems unfair to litter.
+SARAH: It is unfair to litter. It should be fixed before anyone uses this to rake up leaves.
+
+TOM: And 2026 was dry.
+SARAH: It was. About four hundred and forty millimetres to Christmas Eve, against an average of about five forty. In the model, the forest trees with normal rain grew about twenty-five centimetres. With leaves and litter taking their share, only ten to twenty.
+TOM: So half the growth, in some places.
+SARAH: In some places. The umbrella hurts most in a dry year.
+
+TOM: Alright, Sarah. The big question. What has all this actually done to the trees at Avonside?
+SARAH: We don't know. [pause] And I want to be careful, because it would be easy to say trees there are a metre shorter. They're not. That's a comparison between two versions of a model. Nobody has fitted it to a measured tree.
+TOM: So let's lay out what may have happened.
+SARAH: Three stories. Story one, the umbrella wins. In the dense woodland, each tree is living on perhaps three-quarters of the rain. Growth slows once trees are big, and dry years bite harder. That's what the model says, if you believe the borrowed numbers.
+TOM: Story two?
+SARAH: Story two, the wick rescues them. Summer bursts run off the grass, reach the tree line, and dive down old root channels. The trees at the lower edge of a paddock would grow better than the trees behind them. The model couldn't see that.
+TOM: And we could look for it.
+SARAH: From a drone. Tree by tree. That's exactly what the flow chart from episode sixteen is for. Seen, against expected.
+TOM: And story three?
+SARAH: Story three, the wick has broken. The ground gets waxy in a dry spell. Gullies cut down and drop the water table. Rain that used to soak in now runs past. That could be part of the story of dieback. In the dieback area down by the creek, eroded gullies have been suggested as the cause.
+TOM: Suggested?
+SARAH: Suggested. Not tested.
+TOM: So which one's true?
+SARAH: Possibly all three, in different parts of the same farm. An open ridge and a dense gully might follow different rules.
+
+TOM: There's a practical side to this. Logs on the contour.
+SARAH: Yes. The plan for the farm includes logs laid along the contour, to catch run-off and hold it long enough to soak in. In a way, a log line is an artificial wick.
+TOM: But by the model, there's hardly any run-off to catch.
+SARAH: By the hourly model. By the six-minute storm, there could be ten to forty millimetres in one afternoon. So a log line has nothing to do for most of the year, and then it has everything to do in half an hour.
+TOM: So you'd size it for the storm, and not for the average.
+SARAH: Exactly. An annual average would tell you not to bother. [slow]Summer rain is an event, not an average.[/slow]
+TOM: And how would you know it worked?
+SARAH: Soil water probes, about five to ten metres above and below one log line. In place before the logs go in, and left there for at least one summer. And photographs of the same trees, before and after.
+
+TOM: So let's do the scorecard. What's solid?
+SARAH: Solid, from measurements elsewhere: trees can multiply infiltration on clay soils. Eucalypts hold very little rain on their leaves. Litter can make soil repel water. And hourly rain hides run-off. That last one was shown with a real storm, on this farm.
+TOM: What's shaky?
+SARAH: The size of the litter loss. The drying rates. How repellent the ground really is. And the depth of the roots. Any of those could change the answer.
+TOM: And what's missing?
+SARAH: The reward for litter. Groundwater. And the big pores. Those were switched off, because the soil is sandy and the original paper found no gain on sand. That's a fair choice, but it's still a choice.
+TOM: What would settle it?
+SARAH: Four cheap things. [pause] One. Rain gauges under the trees and out in the open. That gives you the umbrella. Two. A rain gauge that records every minute. That gives you the bursts. Three. Put a drop of water on dry soil, under trees and in grass, and time how long it takes to sink. That gives you the wax. And four. A disc like the one at Savernake, under the trees and out in the grass, when it's dry and again when it's wet. That gives you the wick.
+TOM: You could do number three with a stopwatch, and a child.
+SARAH: You could do it this afternoon.
+
+TOM: Opportunities. Ecological first.
+SARAH: Put trees where run-off arrives. In bands along the contour, below open slopes. That's where a wick can do the most good, and it copies the way natural woodlands are patterned. And be careful about planting seedlings under dense cover, because the rain gauge will flatter you.
+TOM: Economic?
+SARAH: Water that sinks in is water you don't have to pump. Every farm that plants trees is making a bet about water, mostly without knowing it. A one-minute rain gauge, and a few soil probes, are cheap next to an earthwork in the wrong place.
+TOM: And open questions?
+SARAH: Four. [pause] Do trees at the lower edge of a paddock grow faster than the ones behind them? Does the wick run backwards when the litter is dry? How much evaporation does litter save, for every millimetre it steals? And how deep are these roots, really?
+TOM: And the next step for the modelling?
+SARAH: Run it again with six-minute rain. Give the wick a fair trial.
+TOM: So that's the trilogy. What you can see from above. What the tree builds inside. And what reaches the roots.
+SARAH: And the thread through all three is the same. [slow]Write down what you expect. Go and look. And pay attention to the gap.[/slow]
+TOM: The figures, the reports and the papers are in the show notes.
+SARAH: This has been Ground Truth.
