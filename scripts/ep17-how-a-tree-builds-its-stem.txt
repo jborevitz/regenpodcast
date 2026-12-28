@@ -1,0 +1,185 @@
+SARAH: This is Ground Truth. I'm Sarah.
+TOM: And I'm Tom. Episode seventeen: how a tree builds its stem. Last time we flew over the forest. This time we go inside one tree.
+SARAH: Three questions today. What is a woody stem actually made of? How does our growth model copy it? And how does the computer's drawing of a real tree, from drone photos, connect to that model?
+TOM: And there are three figures in the follow-along document.
+SARAH: We'll get to those in the second half. First, the biology.
+
+TOM: So I cut across the trunk of a gum tree. What do I see, from the outside in?
+SARAH: Six layers. Start with the outer bark. It's dead. It's the tree's raincoat, and its fire blanket.
+TOM: That's the part that peels.
+SARAH: On a gum, it peels in strips or plates, and the smooth new surface shows underneath. On a stringybark, it stays on, year after year, and builds a thick, fibrous coat. Same family of trees, very different habits.
+TOM: What's under it?
+SARAH: The cork layer, which makes the bark waterproof. Then the inner bark, which is alive. Its proper name is phloem. [slow]Phloem carries sugar, from the leaves down to the roots.[/slow]
+TOM: So if you ringbark a tree, that's what you're cutting.
+SARAH: That's what you're cutting. The leaves still get water for a while. But the roots starve.
+TOM: And then?
+SARAH: Then the thinnest layer of all, and the most important. The cambium. [slow]It's a sleeve of dividing cells, only a few cells thick, wrapped around the whole tree.[/slow] Every bit of girth the tree will ever have comes from there.
+TOM: And inside that is wood.
+SARAH: Inside that is wood, or xylem. The outer wood is sapwood. It carries water up. The inner wood is heartwood. It's stopped carrying water. It's there for strength.
+TOM: So: outer bark, cork, inner bark, cambium, sapwood, heartwood.
+SARAH: That's the whole stem. [slow]Sugar goes down on the outside of the cambium. Water goes up on the inside.[/slow]
+
+TOM: Tell me more about the cambium. It makes both sides?
+SARAH: That's its trick. One layer of cells, facing two ways. When a cell divides, one daughter stays as cambium. The other becomes something. If it's on the inside, it becomes wood. If it's on the outside, it becomes inner bark.
+TOM: And how does it choose?
+SARAH: Hormones, sugar and water all play a part, and the details are still being worked out. But in general, far more cells go to wood than to bark. And what happens next is completely different. Wood stays put forever. Bark gets pushed outwards.
+TOM: Because the tree is growing underneath it.
+SARAH: Yes. Imagine wearing the same shirt your whole life, and growing from the inside. The old bark is stretched, it dies, and it cracks or falls. [slow]Wood is the tree's diary. Bark is its old clothes.[/slow]
+TOM: Which is why you count rings in wood, and not in bark.
+SARAH: Although with eucalypts, even the wood is tricky. They can grow in any month that's warm and wet enough, so the rings are often faint or irregular.
+
+TOM: What stops the cambium from growing?
+SARAH: This is one of the most interesting ideas in tree science right now. We used to say: leaves make sugar, sugar makes wood, so more photosynthesis means more wood.
+TOM: That sounds sensible.
+SARAH: It's half the story. A new cell has to be inflated before it hardens. It needs water pressure inside, like blowing up a balloon. We call that pressure turgor. [slow]If the tree is short of water, the balloon won't inflate, however much sugar there is.[/slow]
+TOM: So growth can stop while photosynthesis carries on.
+SARAH: Yes. [quick]Peters and Fonti, 2021, Switzerland,[/quick] modelled the stem growth of conifers up a mountainside, using cell pressure. Warm, dry summers slowed growth, even though warmth on its own should have helped. And [quick]Zweifel and colleagues, also 2021, also Switzerland,[/quick] asked a simple question. What time of day do trees grow?
+TOM: Daytime. That's when the sun is out.
+SARAH: Night. [pause] Mostly after midnight.
+TOM: Really?
+SARAH: The air is moist, the leaves stop pulling, the stem refills, and the cells can stretch. And growth stops in dry air before the leaves shut their pores. So growth is more sensitive to dryness than photosynthesis is.
+TOM: Those are European trees, though.
+SARAH: They are, from temperate forests. So for snow gum and ribbon gum it's a good hypothesis, and not yet a measurement on our sites.
+
+TOM: Now branches. Where does a branch come from?
+SARAH: There are two kinds of growth in a tree. The first happens at the tips. A bud at the end of every twig pushes forward, and that's how a tree gets taller and wider. The second is the cambium, and that's how it gets thicker.
+TOM: So height and girth are two separate jobs.
+SARAH: Two separate jobs, done by different tissues, often at different times of year. And they share the same sugar.
+TOM: And a branch?
+SARAH: A branch is a side bud that got going. From then on, it has its own tip and its own cambium. But its cambium is continuous with the trunk's. It's one sleeve, like a glove with fingers.
+TOM: So where a branch joins, the wood is woven together.
+SARAH: Yes. And eucalypts have a special trick. They keep dormant buds hidden deep under the bark. After fire, or drought, or beetles, those buds wake up, and the trunk grows a fur of new shoots.
+TOM: You see that everywhere after a bushfire.
+SARAH: And after dieback too. It matters for us, because a tree that's died back and shot again is a completely different shape. It breaks the neat rules we're about to talk about.
+
+TOM: What rules?
+SARAH: The oldest one is from Leonardo da Vinci. He looked at trees, and wrote down that at every height, all the branches put together are as thick as the trunk.
+TOM: As thick, in what sense?
+SARAH: In cross-section. Cut the trunk below a fork and measure the area of the cut. Then cut both branches above it, and add their areas. [slow]Da Vinci says the two come out about the same.[/slow]
+TOM: Does it hold up?
+SARAH: Roughly. In formula terms, the perfect rule has an exponent of two. [quick]Eloy, 2011, from Marseille,[/quick] reviewed the few measurements there were, and most species fell between about one point eight and two point three.
+TOM: And why would trees do that?
+SARAH: Two explanations, and they still compete. The first is plumbing. It's called the pipe model, from [quick]Shinozaki and colleagues, 1964, Japan.[/quick] Picture every leaf with its own drinking straw, running all the way down to the roots. A branch is a bundle of straws. Two branches join, and the bundles simply sit side by side. So the area adds up.
+TOM: And the second?
+SARAH: Wind. That's Eloy's own argument. If a tree puts wood where the bending is greatest, so no part is much more likely to snap than another, you get Da Vinci's rule from mechanics alone.
+TOM: So which is it?
+SARAH: Probably both. The plumbing view fits the sapwood. The wind view fits the whole stem. What would settle it is measuring the same trees both ways.
+
+TOM: Alright. Now the model. We have a computer tree.
+SARAH: It's called DAESim Tree Cell. The leaves, the roots and the water come from DAESim, which we covered in episode eleven. What's new is everything that makes a plant into a tree.
+TOM: Such as?
+SARAH: Five things. One. It never finishes. A wheat plant sets seed and dies. This tree carries on. Two. It has a store of sugar, to get from good seasons to bad ones. Three. Its stem is built from yearly rings. Young rings carry water. After eight years, a ring stops, and becomes heartwood.
+TOM: So sapwood and heartwood, just as you described.
+SARAH: Four. It has phloem, and the phloem limits how much sugar reaches the roots. Five. It has a calendar.
+TOM: A calendar?
+SARAH: The model's year begins on the first of July. From then, the tree grows up. Leaves, roots and height. It counts the warmth as it goes. When enough warmth has built up, usually around January, a switch flips, and the stem's growth goes into girth.
+TOM: Up first, then out.
+SARAH: Up, then out. Let's see it. Figure three in the document, the one with eight small panels. The top row is height. The bottom row is stem diameter. Time runs from 2017 to 2026.
+TOM: They look like staircases.
+SARAH: They are staircases. Each step on the top row is a spring and early summer of getting taller. Then it goes flat. Now look directly below, at the diameter. The steps come later, just as the height goes flat.
+TOM: So they take turns.
+SARAH: They take turns, because we told the model to take turns.
+TOM: Is that what real trees do?
+SARAH: Partly. Remember the Victorian forest from last episode. There, the crowns grew mainly in summer and early autumn, and the stems mainly in spring and autumn. So taking turns is real. [slow]But the order may be wrong.[/slow] In our model, girth is mostly late summer and autumn. In that forest, there's a spring burst of girth as well.
+TOM: That's a big thing to get wrong.
+SARAH: It's a good thing to find. And it can be tested cheaply. A band around the trunk, read every month.
+
+TOM: How does the model decide between wood and bark?
+SARAH: There are two versions. The simple one just says half of each year's stem growth stays as wood. The other half is bark and phloem, which is renewed as it wears out. That's the version behind the results we're showing.
+TOM: Half seems like a lot for bark.
+SARAH: It may well be. It's a guess, and it's one to measure. The second version is the experimental one, and it has a real cambium. Cells divide, up to four a day in each row. Each new cell is about twenty thousandths of a millimetre across. And a switch decides whether each one is wood or phloem.
+TOM: What throws the switch?
+SARAH: Water, over about the last month. When it's wet, about nine cells in ten become wood. When it's dry, that falls to about six in ten.
+TOM: So in a drought, the tree makes fewer cells, and more of them are bark.
+SARAH: In the model. The reasoning is that a stressed tree still needs its sugar pipes. But the numbers are first guesses. That's speculation written as code, and the notes say so.
+TOM: Let me try something. If a cell is that small, how long does it take to add a centimetre to the trunk?
+SARAH: Lovely question. A centimetre of diameter is five millimetres on each side. That's two hundred and fifty cells. At top speed, four a day, about two months. [pause] But real trees are never at top speed for long. In the simple model, our tree adds about a centimetre a year.
+
+TOM: Now let's come back out, to a real tree. Figure one.
+SARAH: Figure one shows two of the trees from the Canberra woodland. T twelve on the left, and T thirty-five on the right. Both are about sixteen and a half metres tall. This is the computer's drawing of their trunks and branches, seen from the side.
+TOM: They really do look like gum trees.
+SARAH: This kind of drawing has a name. A quantitative structure model, or Q S M. [slow]You take a cloud of points, and you replace the woody parts with short cylinders, end to end, like a tree built from drinking straws.[/slow]
+TOM: And once it's cylinders, you can measure it.
+SARAH: That's the point. Each cylinder has a length and a thickness. Add them up and you have the volume of wood. Multiply by the density and you have carbon. You can count forks, measure angles, and find the longest path from root to leaf.
+TOM: Does it work?
+SARAH: With the right data, yes. [quick]Raumonen and Kaasalainen, 2015, Finland,[/quick] did it for a eucalypt plot, using a laser scanner standing on the ground. When the trees were cut and weighed, the total was about nine percent too high. That was twenty-seven trees.
+TOM: That's pretty good.
+SARAH: It is. But the small branches are the weak spot. [quick]Demol and Verbeeck, 2022, Belgium,[/quick] checked ash branches by hand, and found the thinner the branch, the worse the diameter. Everything looks fatter than it is.
+TOM: And ours isn't a laser on the ground. It's a drone, taking photos through leaves.
+SARAH: Which is much harder. So look at the two colours. Black is limb that could actually be seen in the points. Orange is a guess: a likely route, through leaves, or across a gap.
+TOM: There's an awful lot of orange.
+SARAH: There is. The computer drew thirty-eight of the eighty-one trees. Together that's about two and a half kilometres of trunk and branch. [slow]Less than a third of it was seen. The rest is inferred.[/slow]
+TOM: So the tree we're looking at is two-thirds imagination.
+SARAH: Informed imagination. The branch has to get from the trunk to the leaves somehow.
+TOM: Can you tell a good drawing from a bad one?
+SARAH: This is a trap worth knowing. The drawing was repeated with small changes, and the main limbs came back in the same place nearly every time. For T twelve, ninety percent of them. That sounds wonderful.
+TOM: But?
+SARAH: But only forty-four percent of T twelve's main limbs were visible. And there's a smaller tree, T twenty-one, whose main limbs repeat one hundred percent of the time. Do you know how much of them was seen?
+TOM: Go on.
+SARAH: Four percent.
+TOM: Four!
+SARAH: [slow]Repeatable is not the same as right. A computer can make the same guess every time.[/slow]
+
+TOM: What about the thickness of the branches? Do they follow Da Vinci's rule?
+SARAH: They do. Beautifully. At a typical fork, the branches add up to ninety-nine percent of the area below.
+TOM: So that's evidence for the rule!
+SARAH: [pause] No. It's us, reading our own homework. The branch thickness was never measured. The viewer says so plainly: modelled, not measured. The computer seems to have been told to follow the rule. So of course it does.
+TOM: That's a wonderful example of circular reasoning.
+SARAH: It's an easy one to fall into. There's a clue in the thin branches as well. Four pieces in ten are exactly seven centimetres thick. That's not a branch. That's a minimum setting. A real twig is thinner than your finger.
+TOM: So don't weigh this tree.
+SARAH: Not yet. The volume isn't ready for carbon.
+
+TOM: So here's the main question. How do the two trees connect? The one that grows inside the computer, and the one drawn from photos.
+SARAH: Figure two. This is where they meet, or fail to. Stem diameter runs along the bottom. Height goes up the side. The orange dots are the thirty-eight real trees in Canberra. The blue triangles are the model's ten-year-old trees at Avonside.
+TOM: They're nowhere near each other.
+SARAH: They're not. The model trees are slim. About eight or nine metres tall, and about ten centimetres thick. So they're about eighty times as tall as they are wide.
+TOM: And the drone trees?
+SARAH: Squat. Typically only about twenty-three times as tall as they are wide.
+TOM: Why so different?
+SARAH: Three possible reasons, and they're all worth taking seriously. The first is real biology. The model tree is ten years old, and planted at four hundred stems a hectare. The Canberra trees are older, and many stand in the open. Open trees feel more wind and carry bigger crowns, so they grow fat rather than tall.
+TOM: And second?
+SARAH: The model has a rule that height can't go past a hundred times the diameter. The tree runs along close to that limit. So its shape is partly written in, and not discovered.
+TOM: And third is that the drone is wrong.
+SARAH: Third is that the drone is wrong, at least for some. Look along the bottom right of the figure. There's a tree less than six metres tall, with a trunk sixty-five centimetres thick.
+TOM: That's a barrel, not a tree.
+SARAH: Or it's a stump, or several stems close together, or leaves and grass that got wrapped into the trunk. Here's the test I like. In a real stand, taller trees are usually thicker. [slow]In these thirty-eight, there's almost no link at all between height and thickness.[/slow] That tells you there's a lot of noise in the diameters.
+TOM: But the heights are alright?
+SARAH: The heights are better. So the link between the two trees, today, is mostly height. Not yet diameter.
+
+TOM: So what would a proper link look like?
+SARAH: Think back to the flow chart in the last episode. Seen, against expected. The growth model needs four numbers to describe a stem. How tall. How thick. How full, meaning how much the stem tapers. And how much sapwood is feeding how much leaf.
+TOM: And the drawing can supply those?
+SARAH: It can supply the first now. With better scans, the second and third. There's something interesting about the third. The model treats the whole tree as one tapering pole. It has no branches at all.
+TOM: No branches?
+SARAH: None. It keeps leaves, roots and one stem. It assumes the wood fills forty-five percent of a perfect cylinder of that height and thickness. But when we add up every drawn cylinder, branches and all, the Canberra trees fill about eighty percent.
+TOM: So the model could be missing nearly half the wood?
+SARAH: Careful, because those cylinders are too fat, as we said. But the direction makes sense. An old, open gum tree keeps a lot of its wood in its limbs. A slim young tree doesn't. So as the trees age, a pole won't do.
+TOM: And the sapwood?
+SARAH: That's where the cambium comes back in. The pipe model says each bit of leaf needs its share of sapwood. A drone can see the crown. The drawing gives you the path length. The growth model has the rings. Join them up, and you could ask, for one real tree: does it have enough plumbing for the leaves it's carrying?
+TOM: And if it doesn't?
+SARAH: Then it's a candidate for dieback, before the crown goes brown. [pause] That's speculation. Nobody has shown it here. But it's the reason to connect the two.
+
+TOM: Could we see the cambium at work from the drone? Watch a trunk get thicker?
+SARAH: No. And it's worth knowing why. The model tree thickens by about a centimetre a year. From thirty-eight metres up, one pixel covers about a centimetre and a half at ground level.
+TOM: So a year's growth is smaller than a pixel.
+SARAH: Smaller than a pixel, and hidden by leaves. For girth, use a tape or a steel band. They cost very little, and they beat any drone.
+TOM: And height?
+SARAH: Height is better in young trees. In its best years, the model tree shoots up about two metres. That you could see. But by 2026 it's adding only ten to forty centimetres in a year. And remember, last time, the method alone moved a typical tree by a metre.
+TOM: So each tool has its job.
+SARAH: [slow]Tape for girth. Drone for crown and colour. Circle flights for shape. And the model to hold them together.[/slow]
+
+TOM: Let's separate what we know from what we're guessing.
+SARAH: Known, from other people's work. The cambium makes wood inwards and bark outwards. Growth can stop from lack of water before photosynthesis does. Branch areas roughly add up. And cylinder models work well with ground lasers.
+TOM: And guessed?
+SARAH: The model's half for bark. The switch from wood to phloem in dry times. The eight years for a ring. And the timing of height and girth. The growth rate itself was tuned by hand, so that a tree reaches about ten metres in ten years. Nothing has been fitted to a measured tree.
+
+TOM: Opportunities. Ecological first.
+SARAH: Spotting trees that are losing their balance between leaf and plumbing. And keeping old, branchy trees in the picture. If we only model poles, we'll undervalue the big spreading ones, and those are the ones with the hollows.
+TOM: Economic?
+SARAH: Carbon and timber. If you can draw a tree from photos, and trust the volume, you can measure a planting without cutting it down. We're not there. The step that gets us there is dull but cheap. Take ten trees with a drone drawing, and put a tape around each one.
+TOM: That's one afternoon.
+SARAH: One afternoon, and it would do more for this work than another month of computing.
+TOM: And the open questions?
+SARAH: Four. [pause] When do snow gum and ribbon gum put on girth: spring, autumn, or both? How much of their new growth is bark, and does it change in drought? Does Da Vinci's rule hold in a tree that has died back and shot again? And can the shape of a crown tell you how much sapwood is under it?
+TOM: Next time, we give this tree a drink. Or try to. We'll follow the rain at Avonside, from the cloud to the root, and test a lovely old idea, that trees are the wicks of the landscape.
+SARAH: The figures and links are in the show notes. [slow]This has been Ground Truth.[/slow]

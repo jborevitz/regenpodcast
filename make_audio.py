@@ -4,6 +4,10 @@ VOICES = {"SARAH": ("af_heart", 1.0), "TOM": ("am_michael", 1.0)}
 # Pace marks for scripts: [slow]key idea[/slow], [quick]First and Last author, year, place[/quick], [pause]
 PACE = {"slow": 0.86, "quick": 1.2, None: 1.0}
 PRON = [
+ # Respell in lower case: the voice reads capitals such as LAN as separate letters.
+ (r"\bAvonside\b", "Avvonside"), (r"\bGriebel\b", "Greebel"), (r"\bArndt\b", "Arnt"), (r"\bHentz\b", "Hents"), (r"\bPauli\b", "Powly"), (r"\bMuller-Landau\b", "Muller Landau"),
+ (r"\bZweifel\b", "Zwyfel"), (r"\bFonti\b", "Fontee"), (r"\bRaumonen\b", "Rowmonen"), (r"\bKaasalainen\b", "Kahsalinen"), (r"\bDemol\b", "Demoll"), (r"\bVerbeeck\b", "Verbake"),
+ (r"\bEloy\b", "Elwah"), (r"\bShinozaki\b", "Shino zocky"), (r"\bFreudenberger\b", "Froydenberger"), (r"\bBulcock\b", "Bullcock"), (r"\blidar\b", "lie-dar"),
  (r"\bGonioctena\b", "gon-ee-OCK-ten-ah"), (r"\bApanteles darthvaderi\b", "ap-an-TEE-leez darth-VAY-der-eye"),
  (r"\bpannier\b", "PAN-ee-er"), (r"\bcloelia\b", "klo-EE-lee-ah"), (r"\biNaturalist\b", "eye-Naturalist"),
  (r"\bEucBeetle\b", "Yook Beetle"), (r"\bPapadopoulou\b", "Papa-DOP-oo-loo"), (r"\bPeixoto\b", "pay-SHOW-toe"),
