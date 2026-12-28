@@ -15,6 +15,28 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <item>
+   <title>Ep18: Ecosystem wicks and effective rain</title>
+   <description>A tree is an umbrella and a wick. Following rain at Avonside through canopy, litter and soil, why an hourly model could not see the wick, and what all this may or may not have done to ten years of tree growth. Figures: https://github.com/jborevitz/regenpodcast/tree/main/figures</description>
+   <itunes:summary>A tree is an umbrella and a wick. Following rain at Avonside through canopy, litter and soil, why an hourly model could not see the wick, and what all this may or may not have done to ten years of tree growth. Figures: https://github.com/jborevitz/regenpodcast/tree/main/figures</itunes:summary>
+   <enclosure url="https://raw.githubusercontent.com/jborevitz/regenpodcast/main/audio/Ep18-Ecosystem-Wicks-and-Effective-Rain.mp3" length="15645069" type="audio/mpeg"/>
+   <guid isPermaLink="false">groundtruth-audio/Ep18-Ecosystem-Wicks-and-Effective-Rain.mp3</guid>
+   <pubDate>Mon, 28 Dec 2026 09:59:00 +0000</pubDate>
+   <itunes:duration>00:21:43</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Ep17: How a tree builds its stem</title>
+   <description>Bark, phloem, cambium, sapwood and heartwood, why trees may grow at night, how branches form and Da Vinci&#x27;s rule. Then a growth model built from yearly rings, and how a computer&#x27;s drawing of a real gum tree connects to it, or doesn&#x27;t yet. Figures: https://github.com/jborevitz/regenpodcast/tree/main/figures</description>
+   <itunes:summary>Bark, phloem, cambium, sapwood and heartwood, why trees may grow at night, how branches form and Da Vinci&#x27;s rule. Then a growth model built from yearly rings, and how a computer&#x27;s drawing of a real gum tree connects to it, or doesn&#x27;t yet. Figures: https://github.com/jborevitz/regenpodcast/tree/main/figures</itunes:summary>
+   <enclosure url="https://raw.githubusercontent.com/jborevitz/regenpodcast/main/audio/Ep17-How-a-Tree-Builds-Its-Stem.mp3" length="14999661" type="audio/mpeg"/>
+   <guid isPermaLink="false">groundtruth-audio/Ep17-How-a-Tree-Builds-Its-Stem.mp3</guid>
+   <pubDate>Mon, 28 Dec 2026 09:58:00 +0000</pubDate>
+   <itunes:duration>00:20:49</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>Ep15: Old species, young species</title>
    <description>Why spots and shells can mislead, how mothers&#x27; lines and many nuclear genes separate old species from young ones, one health biodiversity genomics across leaf, insect and soil, where bias creeps in, and how students and citizen scientists can help with iNaturalist photos and barcoded samples.</description>
    <itunes:summary>Why spots and shells can mislead, how mothers&#x27; lines and many nuclear genes separate old species from young ones, one health biodiversity genomics across leaf, insect and soil, where bias creeps in, and how students and citizen scientists can help with iNaturalist photos and barcoded samples.</itunes:summary>
