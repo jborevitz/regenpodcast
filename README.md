@@ -11,7 +11,7 @@ Podcast RSS feed (Apple Podcasts: Library → ⋯ → **Follow a Show by URL**):
 https://raw.githubusercontent.com/jborevitz/regenpodcast/main/feed.xml
 ```
 
-Regenerate it after adding episodes with `python3 make_feed.py`. Edit the episode list inside the script first.
+Episodes 19 to 21 use quicker Piper voices (`make_audio_fast.py`); the others use Kokoro (`make_audio.py`). Regenerate the feed after adding episodes with `python3 make_feed.py`. Edit the episode list inside the script first.
 
 ## Series 1 (v2, December 2026): the five cycles
 
@@ -42,12 +42,22 @@ Episodes run 14 to 19 minutes (about 81 minutes in total) and ends with economic
 | 16 | Flying the forest: overlap at the treetops, dense matching on leaves, 12 trees flown twice, 81 trees found, Avonside lidar heights, the flow chart, draping photos on one standing 3D model, phenology | [MP3](audio/Ep16-Flying-the-Forest.mp3) | [text](scripts/ep16-flying-the-forest.txt) |
 | 17 | How a tree builds its stem: bark, phloem, cambium, sapwood, branching, Da Vinci's rule, the DAESimTreeCell growth model, and how a drone stem fit (QSM) connects to it | [MP3](audio/Ep17-How-a-Tree-Builds-Its-Stem.mp3) | [text](scripts/ep17-how-a-tree-builds-its-stem.txt) |
 | 18 | Ecosystem wicks and effective rain: canopy, litter, water repellency, run-on, and what they may or may not have done to trees at Avonside | [MP3](audio/Ep18-Ecosystem-Wicks-and-Effective-Rain.mp3) | [text](scripts/ep18-ecosystem-wicks-and-effective-rain.txt) |
+| 19 | The Mountain Buggy: shared wheel corners, gearing and climbing, tipping, the height lever, steer by wire, range, cost, safety | [MP3](audio/Ep19-The-Mountain-Buggy.mp3) | [text](scripts/ep19-the-mountain-buggy.txt) |
+| 20 | Cutting the forest track: route search, hairpins, turning on the spot, the creek, and rock slabs instead of soil | [MP3](audio/Ep20-Cutting-the-Forest-Track.mp3) | [text](scripts/ep20-cutting-the-forest-track.txt) |
+| 21 | Same trees, two machines: 194 trees by 2018 laser and 2026 drone, why +1.1 m is not yet growth, and the trees that got shorter | [MP3](audio/Ep21-Same-Trees-Two-Machines.mp3) | [text](scripts/ep21-same-trees-two-machines.txt) |
 
 **Follow-along figures for Ep16–18:** [PDF](figures/Ground-Truth-Ep16-18-figures.pdf), with each image in [figures](figures).
 
 The DAESim2 runs behind Ep11–12 are in [DAESimTreeCell/pasture](https://github.com/jborevitz/DAESimTreeCell/blob/main/pasture/REPORT.md) (Taghikhah, Borevitz, Costanza & Voinov 2022, *Ecological Modelling* 468:109930; DAESim2 by Alex Norton, NortonAlex/DAESIM commit 4aa6858). The zone model behind Ep10 is in [research/snowy3-zone-model.md](research/snowy3-zone-model.md) with [CSV](research/snowy3_zone_model.csv). The research behind Ep6–8 is in [research/Grassland conservation and regen investment.md](research/Grassland%20conservation%20and%20regen%20investment.md).
 
 **Snowy 3.0 test (1M ha, $1B/yr, 10 MtCO2/yr).** 10 Mt over 1M ha needs 10 tCO2/ha/yr on every hectare. Soil carbon gives roughly 0.4 to 2.2 tCO2/ha/yr, front-loaded and saturating (Sanderman et al. 2010). Trees can't go on the native grassland. A blended full build gives roughly 1.5 to 4 MtCO2/yr (our estimate), with droughts possibly net negative. So 10 Mt is a theoretical upper bound, not an achievable average even in wet years. At ~$38/ACCU carbon pays well under $1000/ha/yr, so the case rests on the bundle of production, water, biodiversity and carbon.
+
+### Key sources (Episodes 19 to 21)
+**Our own designs and data.** [solarbike](https://github.com/jborevitz/solarbike): the [buggy](https://jborevitz.github.io/solarbike/mountain-buggy/) and its design note, and the forest track notes, maps and time-lapse on branch `new-forest-track`. [ForestPoints2Trees](https://github.com/jborevitz/ForestPoints2Trees/tree/main/sites/ribbon-oaks): Ribbon Oaks flights, tree heights and names. Rock slabs in the turns: Justin Borevitz, field observation, 30 December 2026. The stone wall sums in Ep20 are a worked example, not a design.
+
+- *Ep19.* [SafeWork SA, quad bikes](https://www.safework.sa.gov.au/industry/agriculture/quad-bikes); [SafeWork NSW, child safety](https://www.safework.nsw.gov.au/hazards-a-z/quad-bikes-and-side-by-side-vehicles/child-safety) and [farm vehicles alert](https://www.safework.nsw.gov.au/safety-alerts/safety-alerts/the-ongoing-risk-of-farm-vehicles-safety-alerts); [Queensland Family and Child Commission](https://www.qfcc.qld.gov.au/sites/default/files/paper-understanding-the-dangers-quad-bikes-and-side-by-side-vehicles.pdf); [WorkSafe Victoria](https://www.worksafe.vic.gov.au/staying-safe-side-sides)
+- *Ep20.* Croke J, Mockler S (2001) Gully initiation and road-to-stream linkage in a forested catchment, southeastern Australia. *Earth Surface Processes and Landforms* 26(2):205–217. Read as an abstract only.
+- *Ep21.* Winsen M, Hamilton G (2023) *Remote Sensing* 15(6):1694. [doi:10.3390/rs15061694](https://doi.org/10.3390/rs15061694). Multi-angle drone photos against laser scanning: [EGUsphere preprint 2026-6343](https://egusphere.copernicus.org/preprints/2026/egusphere-2026-6343/egusphere-2026-6343.pdf), not peer reviewed. Both read as abstracts only.
 
 ### Key sources (Episodes 16 to 18)
 **Our own data and runs.** Drone surveys, methods and flight records: [ForestPoints2Trees](https://github.com/jborevitz/ForestPoints2Trees) (approach, data plan and Avonside flights are on branch `ribbon-oaks-flights-2026-12-27`). Avonside crowns and forest types: [pylidarterrain](https://github.com/jborevitz/pylidarterrain/tree/main/examples/avonside_vegetation). Growth model: [DAESimTreeCell](https://github.com/jborevitz/DAESimTreeCell). Effective rain and ten-year growth runs: [terrasim-avonside](https://github.com/jborevitz/terrasim-avonside), report on branch `plan/tree-growth-effective-rain`. The 81-tree map and 38 stem fits come from the private "Duffy Ainslie trees and stems" viewer and are not yet in a repository.

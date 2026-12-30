@@ -1,0 +1,194 @@
+SARAH: This is Ground Truth. I'm Sarah.
+TOM: And I'm Tom. Episode twenty-one: same trees, two machines. In twenty eighteen, a plane flew over a forest and measured it with a laser. Three days ago, a small drone flew over the same forest with a camera.
+SARAH: And now we have a hundred and ninety-four trees, measured both ways.
+TOM: Did they grow?
+SARAH: [pause] That's the question everyone asks. And the honest answer is the most interesting part of this episode. [slow]The numbers went up by about one metre. And we can't yet say that the trees did.[/slow]
+
+TOM: This follows on from episode sixteen, when you said the Avonside flights had been flown, but not processed.
+SARAH: Right. Now they have. So this is the update. First, what we flew and how it was turned into a forest. Then the comparison, tree by tree. Then the odd ones out. And then what to do about it.
+TOM: Remind me of the place.
+SARAH: It's called Ribbon Oaks, at Avonside, on the Monaro side of the Snowy Mountains. The top farm is at nearly twelve hundred metres, and the forest falls away steeply to the east. In the mapped area there's nearly two hundred metres of difference between the highest and lowest ground.
+TOM: Which makes flying awkward.
+SARAH: Very. The drone doesn't follow the ground by itself. It holds the height you planned from where you took off. So the plan has to step down the hill with the forest.
+
+TOM: So what did you fly?
+SARAH: Four flights, on the twenty-seventh of December. A small folding drone, a D J I Mini five Pro. One flight over the house pad. One looking straight down over the top farm. One over the farm with the camera tilted. And one over the upper forest, tilted as well.
+TOM: Why tilted?
+SARAH: Straight down, you see the tops of crowns, like a field of broccoli. Tilt the camera to about fifty degrees below the horizon, and you see the sides. And you see gaps between trees, down to the ground.
+TOM: And which photos did you use?
+SARAH: Only the tilted ones, in the end. Two hundred and forty-eight photos. The straight-down farm flight hasn't been found yet.
+TOM: Hasn't been found?
+SARAH: [pause] The photos may still be on the drone. A whole block of photo numbers is missing. And the house pad flight was taken at double zoom by accident.
+TOM: So the lesson is...
+SARAH: [slow]Check the zoom. Save to the card. And count your photos before you leave the field.[/slow] None of that is clever. All of it cost something.
+
+TOM: So you have two hundred and forty-eight photos. How do you get to a tree height?
+SARAH: Three steps. Step one, work out exactly where the camera was for every photo, and which way it was looking. The computer finds the same small details in many photos, and solves for the positions that make them all agree.
+TOM: And the drone's own compass can't tell you?
+SARAH: Not well enough. On the forest flight, the compass was off by about sixteen degrees. If you trusted it, you'd point at the wrong trees.
+TOM: Step two?
+SARAH: Fit the whole thing onto the laser map. This is the step that makes the comparison possible. [slow]You line up the two surveys on open ground, because open ground is the thing that shouldn't have changed.[/slow]
+TOM: Not on the trees.
+SARAH: Never on the trees. If you line up on the trees, you've hidden the thing you're trying to measure.
+TOM: And step three?
+SARAH: Depth. For every photo, the computer asks, how far away is each pixel? It tries lots of distances, and keeps the one where the neighbouring photos agree. That gives a cloud of points. This one has fifty-eight million.
+TOM: Fifty-eight million points, from a drone that fits in a bag.
+SARAH: And the laser survey has about point six points for every square metre. Fewer than one. The drone cloud is hundreds of times denser.
+
+TOM: So how good is the match on the ground?
+SARAH: Very good, on open ground. They compared about twenty-four thousand laser points in the open with the drone cloud. The middle difference was three centimetres. And ninety-two percent were within thirty centimetres.
+TOM: Three centimetres, between a plane and a toy.
+SARAH: On average, in the open, after fitting one to the other. That last part matters. They were lined up on open ground, so they ought to agree on open ground. It tells us the fit worked. It doesn't tell us that both are right.
+TOM: And in the forest?
+SARAH: Less certain. In the forest there were only about four hundred and fifty open points to line up on, where the farm had nearly sixty thousand. So the fit there is looser, about thirty centimetres instead of ten.
+
+TOM: Okay. The trees.
+SARAH: The laser map has seven hundred and thirty-four numbered trees in this area. The middle one is about seventeen metres tall. The tallest is thirty-seven.
+TOM: And the drone measured...
+SARAH: A hundred and ninety-four of them. To count, the drone cloud had to cover enough of the tree's crown. The rule was seventy percent.
+TOM: So over five hundred trees didn't pass.
+SARAH: Five hundred and forty. And that's an important number. [slow]Three out of four trees were not seen well enough to measure.[/slow]
+TOM: Why so many?
+SARAH: The flights were high and quick. About seventy to a hundred metres up, at six to eight metres a second. At Duffy, in Canberra, the plan that worked was thirty-eight metres up, at two metres a second. A slow walk. Here we covered far more ground, and paid for it in detail.
+TOM: A trade.
+SARAH: Always. And the ones that passed are the ones easiest to see. So they may not stand for the whole forest.
+
+TOM: So what did the hundred and ninety-four show?
+SARAH: The middle difference is one point one metres. The drone heights are taller. If you line up every tree from the most shrunk to the most stretched, the one in the middle is up by about a metre.
+TOM: And how consistent is that?
+SARAH: Surprisingly consistent. Half of the trees fall between about forty centimetres up, and one point seven metres up. And eighty-four percent of them agree within two metres.
+TOM: And do the tall ones stay tall?
+SARAH: They do. If you know the height in twenty eighteen, you can predict the drone height very well. The correlation is about point nine six, where one is perfect.
+TOM: So both machines are seeing the same trees.
+SARAH: That's the first real result. [slow]Tree by tree, a cheap drone and a laser on a plane put the forest in almost the same order.[/slow] The tall ones are tall in both. The small ones are small in both.
+
+TOM: And one metre in nearly nine years. That sounds like growth. That's a hand's width a year.
+SARAH: About twelve centimetres a year. It does sound like growth. It's a very believable number. And that's exactly what makes it dangerous.
+TOM: Because we'd like it to be true.
+SARAH: Because we'd like it to be true. [slow]A believable number is not the same as a measured one.[/slow]
+TOM: So what else could make a tree look a metre taller?
+SARAH: Three things. The first is the laser. Fewer than one point in every square metre. Imagine throwing darts at a tree from a plane, and only thirty hit it. What are the chances that one of them hits the very top twig?
+TOM: Low.
+SARAH: Low. So the laser usually lands a bit below the top. It reads short. That's well known with sparse laser surveys.
+TOM: And the second?
+SARAH: The way height is defined. For the drone, we take the ninety-ninth percentile. That means, sort all the points in the crown by height, and go almost to the top, but not quite, so that one stray point doesn't fool you. For the laser, the height came from a different recipe. Two recipes, two answers, even on the same tree on the same day.
+TOM: And the third?
+SARAH: Neighbours. We draw a circle where the crown is, and take the points inside it. If a taller neighbour leans into the circle, the tree borrows its height.
+TOM: And growth is the fourth.
+SARAH: Growth is the fourth. And they're all mixed together in that one metre.
+
+TOM: Can you pull them apart?
+SARAH: We tried one test for this episode. If the gap comes from the laser missing the top, then trees with only a few laser points should have a bigger gap. Fewer darts, more misses.
+TOM: That makes sense. And?
+SARAH: [pause] They don't. There's almost no link between how many laser points a tree had, and how big the gap was.
+TOM: So it isn't the laser?
+SARAH: Not so fast. It says the simplest version of that story isn't the whole answer. But the trees with few points are often small ones, so tree size is mixed in with it. It's a hint, not a verdict.
+TOM: What about size? Did tall trees change more than short ones?
+SARAH: Also no. Under fifteen metres, the middle gap is one point one. Fifteen to twenty, one point one. Twenty to twenty-five, one point four. Twenty-five to thirty, one point one.
+TOM: That's nearly flat.
+SARAH: Nearly flat. And that's a clue. [slow]Young, small trees usually grow faster than old, tall ones. If this were mostly growth, you might expect the small ones to gain more.[/slow] A gap that's the same for everyone smells more like a difference between the machines.
+TOM: Smells like.
+SARAH: I chose the word carefully. In a forest with fires, and drought, and dieback, small trees aren't always young. They might be old and struggling. So it's a clue pointing towards the machines. It isn't proof.
+
+TOM: What do other people find? This must have been tested.
+SARAH: It has. [quick]Winsen and Hamilton, twenty twenty-three, an Australian eucalypt forest.[/quick] They compared a drone laser with a model built from drone photos, taken in near infrared, in native dry eucalypt forest.
+TOM: And who won?
+SARAH: Neither one. Neither of them captured the whole canopy, and neither predicted tree heights accurately. But the laser was closer to the real canopy than the photos.
+TOM: That's sobering.
+SARAH: It is. Eucalypts are hard. The crowns are thin and patchy. The leaves hang down, and they move in the wind. You can see right through the tree. That's lovely when you're standing under it, and miserable for a computer matching photos.
+TOM: Is there better news?
+SARAH: There's a preprint from this year, not yet through review, that flew drones at several camera angles. [quick]EGUsphere, twenty twenty-six.[/quick] They found that using several angles made big improvements over the standard flight, close to a factor of two. In good conditions, the photo model came close to the laser. But in some forests, the laser still held up much better.
+TOM: So several angles, not just one.
+SARAH: And that matches what we saw at Duffy. Straight down plus tilted beats either one alone. Here at Ribbon Oaks, we only had the tilted ones.
+
+TOM: Now the odd ones out. You said the middle was up by a metre. What about the ones that went down?
+SARAH: This is my favourite part. Most trees are up. But thirty-one of them read shorter with the drone. Twelve are shorter by more than a metre. And four are shorter by more than three metres.
+TOM: Trees don't shrink.
+SARAH: Trees don't shrink by wobbling. They lose their tops. A storm. A dead leader that finally snaps. Dieback. Or, the drone just didn't see the top.
+TOM: How would the drone miss the top?
+SARAH: If the top is a few bare dead branches. A laser pulse can hit a dead stick. But photo matching needs texture, some leaves that look the same from two angles. A thin grey branch against a busy background can vanish.
+TOM: So a dying top would look like a shorter tree.
+SARAH: [slow]And that would be useful. A tree whose top vanishes from the photos might be a tree in trouble.[/slow] That's a guess. But it's one you can check with a walk.
+
+TOM: Is there one tree that stands out?
+SARAH: Tree five hundred and twenty. It's a candlebark, near the top of the farm. Justin named it from the photos. In twenty eighteen the laser said seventeen point six metres. The drone says eight point nine.
+TOM: It halved!
+SARAH: It halved. And it isn't a tree with bad data. The laser had fifty-six points on it, which is a lot for this survey. The drone had over twenty-nine thousand.
+TOM: So what happened to it?
+SARAH: We don't know. It may have lost its top. It may be that two trees were counted as one, and the tall one fell. It may be that the circle is in the wrong place. [pause] Somebody should go and stand under it.
+TOM: A walk, not a computer run.
+SARAH: And it's worth more than another day of computing. [slow]One tree, checked on the ground, will tell us whether the odd ones out are mistakes or stories.[/slow]
+
+TOM: And any trees that shot up?
+SARAH: Three that gained more than three metres. The largest gained four and a half, from about nineteen metres to about twenty-four. That one had twenty-seven laser points.
+TOM: In under nine years, is that possible?
+SARAH: For a young eucalypt in a good spot, yes. For a nineteen metre tree on a dry hill, I'd suspect a neighbour first. Another one had only three laser points in twenty eighteen. Three darts. I wouldn't believe that first height at all.
+
+TOM: So where does species come in? Because growth depends on what the tree is.
+SARAH: This is the other update. Justin looked through the drone photos and named twelve trees. Near the top of the farm, there's a mix of snow gum, many of them died back, with small new shoots, and big candlebarks. Lower down, below about eleven hundred and fifty metres, it's mostly ribbon gum.
+TOM: Can you tell them apart from the air?
+SARAH: Hardly. In these photos, one pixel covers about four centimetres on the ground. That's too coarse for bark, or for leaves. So some of those names lean on height above sea level, not on what you can see. Each name has a note beside it, saying how sure he is.
+TOM: That's good practice.
+SARAH: It matters, because otherwise you go in a circle. You call it ribbon gum because it's low. Then you find that ribbon gums grow low. And you've discovered your own assumption.
+TOM: So what would it take?
+SARAH: Close photos. From five or ten metres away, from all sides. The bark, the stem, a cluster of leaves. Candlebark and ribbon gum are close relatives, so it isn't easy even then.
+
+TOM: And what can you see from far away?
+SARAH: Condition. Green or brown. Thick or thin. New red leaves. Flowers. From high up, and from satellites, you're reading season and stress. Not names. There was a set of forest types made from satellite colours. When they were checked against Justin's names, one type held both the candlebarks and a likely snow gum cluster.
+TOM: So the satellite groups aren't species.
+SARAH: They're groups of trees living in similar conditions. Which is useful. It's just a different thing.
+
+TOM: Let's go back to the big question. How do you find out if a tree really grew?
+SARAH: You make the two measurements the same. [slow]Same machine, same height, same angles, same recipe, same time of day.[/slow] Then the mistakes repeat themselves, and they cancel when you subtract.
+TOM: So the December flight isn't the end of the comparison.
+SARAH: It's the beginning. It's the first point on a new line. The twenty eighteen laser tells you roughly where things stood. The next drone flight, flown the same way, is what tells you about change.
+TOM: And how soon could you see growth?
+SARAH: Suppose trees really add about ten centimetres a year. And suppose repeat drone flights wobble by half a metre for one tree. For a single tree, you'd wait years. But for two hundred trees, the wobble averages out. Two hundred trees shrinks half a metre to about four centimetres.
+TOM: So the forest tells you before the tree does.
+SARAH: If the mistakes are random from tree to tree. If the whole flight sits ten centimetres too high, then two hundred trees are all wrong together, and averaging doesn't help at all.
+TOM: That's the trap.
+SARAH: That's the trap. And it's why you line up on something that doesn't move. The road. The slab. Bare rock.
+
+TOM: And the half metre? Is that measured?
+SARAH: No, I made it up for the example. We really don't have it. And that's the most important missing number in this whole project. [slow]Fly the same plan twice on the same day. The trees can't grow over lunch. So any difference is pure error.[/slow]
+TOM: One extra battery.
+SARAH: One extra battery, and you know your noise. Everything after that means something.
+
+TOM: Was there anything else in the flight data? Beyond trees?
+SARAH: The ground. Where the drone could see it, the bare ground came out so well that it's been joined with the laser to make a one metre map of the farm. When they hid laser points and tested it, the typical error was about seven centimetres.
+TOM: And that map was used for the forest track, last episode.
+SARAH: It was. So the tree flights ended up designing a road. And there's bare soil too, round the building site and the septic trenches. There was an earlier drone survey in February. So there are two surveys ten months apart, that could show where sand is washing off.
+TOM: Has that been done?
+SARAH: Not yet. And the same warning applies. A few centimetres of erosion would be hidden in the noise. Look for the big cuts and the big piles first.
+
+TOM: So let's score it. What do we actually know after this?
+SARAH: Known. The two surveys line up on open ground to within a few centimetres, in the middle. Known. Tree by tree they rank the forest almost the same way. Known. The drone reads about one metre taller, whatever the size of the tree.
+TOM: Likely?
+SARAH: Likely, that much of that metre comes from the difference between the machines and the recipes. Possible, that some of it is growth. We'd expect some, after nearly nine years. We just can't say how much.
+TOM: And unknown?
+SARAH: What happened to the shrinking trees. And how the five hundred and forty trees we couldn't measure are doing.
+
+TOM: So what's next, in order?
+SARAH: One. Look for the missing photos on the drone. The straight-down flight could rescue some of those five hundred and forty trees. Two. Walk to tree five hundred and twenty, and to the other three that lost more than three metres. Take a photo of each.
+TOM: Three?
+SARAH: Measure five or ten trees from the ground, with a tape and a clinometer. That's a simple tool for reading an angle. Stand back a known distance, look at the top, read the angle, and work out the height. Then you know which machine is closer to the truth.
+TOM: Four?
+SARAH: Fly one small patch twice in a day. And five, fly the lower forest, which has never been covered. The bottom turns of the track need it, and the trees down there have no drone height at all.
+
+TOM: Opportunities. Economic?
+SARAH: The laser survey is public, so check whether your place has been flown. The drone is one you can buy in a shop. If the match holds up, a farmer could take the old laser map as a starting line, and add their own flights. That could make it much cheaper to track tree plantings, or shelter belts, or carbon.
+TOM: Could. Because the carbon people will ask about the one metre.
+SARAH: They will. And they should. [slow]If you're paid for growth, a one metre mistake is money.[/slow] So nobody should sell a tonne of anything on a comparison like this one.
+TOM: And ecological?
+SARAH: Finding trees in trouble early. Two hundred trees, each with a number, a place and a history. When one drops out of line, you go and look. That's what a good forester does, by memory. This lets you do it for a whole hillside.
+TOM: And write it down.
+SARAH: And hand it to the next person.
+
+TOM: Open questions.
+SARAH: Five. [pause] How much do two flights on the same day disagree? Which is closer to a tape measure, the laser or the drone? Did the shrinking trees really lose their tops? Would tilted plus straight-down photos have saved most of the missing trees?
+TOM: And the last?
+SARAH: Do ribbon gum, candlebark and snow gum grow at different speeds on the same hill? That's the one I'd love to answer. And we can't start until we know which tree is which.
+TOM: I like that this episode ends with a walk.
+SARAH: They all should. [slow]The machines tell you where to look. You still have to go and look.[/slow]
+TOM: If you're out for a run right now, and you pass a tree with a broken top, that's data.
+SARAH: Take a photo. The viewer, the measurements and the code are in the show notes. The voices today are synthetic. [slow]This has been Ground Truth.[/slow]

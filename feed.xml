@@ -15,6 +15,39 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <item>
+   <title>Ep21: Same trees, two machines</title>
+   <description>194 trees at Avonside measured by laser in 2018 and by drone on 27 December 2026. The drone reads about 1.1 m taller. Why that is not yet growth, the candlebark that halved, and the five things to do next.</description>
+   <itunes:summary>194 trees at Avonside measured by laser in 2018 and by drone on 27 December 2026. The drone reads about 1.1 m taller. Why that is not yet growth, the candlebark that halved, and the five things to do next.</itunes:summary>
+   <enclosure url="https://raw.githubusercontent.com/jborevitz/regenpodcast/main/audio/Ep21-Same-Trees-Two-Machines.mp3" length="13984461" type="audio/mpeg"/>
+   <guid isPermaLink="false">groundtruth-audio/Ep21-Same-Trees-Two-Machines.mp3</guid>
+   <pubDate>Wed, 30 Dec 2026 09:02:00 +0000</pubDate>
+   <itunes:duration>00:19:25</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Ep20: Cutting the forest track</title>
+   <description>Thirteen turns down a steep hill at Avonside: how the line was chosen, why hairpins cost so much, a creek with a bedrock floor, and what changes now that the turns turn out to be building-size rock slabs instead of soil.</description>
+   <itunes:summary>Thirteen turns down a steep hill at Avonside: how the line was chosen, why hairpins cost so much, a creek with a bedrock floor, and what changes now that the turns turn out to be building-size rock slabs instead of soil.</itunes:summary>
+   <enclosure url="https://raw.githubusercontent.com/jborevitz/regenpodcast/main/audio/Ep20-Cutting-the-Forest-Track.mp3" length="15235533" type="audio/mpeg"/>
+   <guid isPermaLink="false">groundtruth-audio/Ep20-Cutting-the-Forest-Track.mp3</guid>
+   <pubDate>Wed, 30 Dec 2026 09:01:00 +0000</pubDate>
+   <itunes:duration>00:21:09</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Ep19: The Mountain Buggy</title>
+   <description>A walking-pace electric buggy built from fat-bike wheels, sharing its corners with a farm robot. Gearing against hills, why it tips, the lever that lifts it, turning on the spot, what it costs, and the hard safety questions about children on farm vehicles. A design only: nothing has been built.</description>
+   <itunes:summary>A walking-pace electric buggy built from fat-bike wheels, sharing its corners with a farm robot. Gearing against hills, why it tips, the lever that lifts it, turning on the spot, what it costs, and the hard safety questions about children on farm vehicles. A design only: nothing has been built.</itunes:summary>
+   <enclosure url="https://raw.githubusercontent.com/jborevitz/regenpodcast/main/audio/Ep19-The-Mountain-Buggy.mp3" length="14717133" type="audio/mpeg"/>
+   <guid isPermaLink="false">groundtruth-audio/Ep19-The-Mountain-Buggy.mp3</guid>
+   <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+   <itunes:duration>00:20:26</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>Ep18: Ecosystem wicks and effective rain</title>
    <description>A tree is an umbrella and a wick. Following rain at Avonside through canopy, litter and soil, why an hourly model could not see the wick, and what all this may or may not have done to ten years of tree growth. Figures: https://github.com/jborevitz/regenpodcast/tree/main/figures</description>
    <itunes:summary>A tree is an umbrella and a wick. Following rain at Avonside through canopy, litter and soil, why an hourly model could not see the wick, and what all this may or may not have done to ten years of tree growth. Figures: https://github.com/jborevitz/regenpodcast/tree/main/figures</itunes:summary>
