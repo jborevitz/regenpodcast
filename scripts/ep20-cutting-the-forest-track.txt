@@ -1,0 +1,219 @@
+SARAH: This is Ground Truth. I'm Sarah.
+TOM: And I'm Tom. Episode twenty: cutting the forest track. Last time, a small electric buggy that can't drive across a steep hill. Today, the hill.
+SARAH: And a plan that changed this morning. We'll take you through the design as it stood yesterday, and then through the one sentence from Justin that turned it on its head.
+TOM: Don't give it away.
+SARAH: I won't. But listen for the word soil. Every time we say it, be suspicious.
+
+TOM: Set the scene.
+SARAH: Avonside, on the Monaro side of the Snowy Mountains. There's a pond near the top of the forest, at about eleven hundred and forty metres. There's another, Eva's pond, at about nine hundred and eighty. So the drop between them is about a hundred and sixty metres.
+TOM: And you want a track from one to the other.
+SARAH: A track two metres wide, that a light machine can drive down, and drive home again.
+TOM: How far apart are they, in a straight line?
+SARAH: Around four hundred and thirty metres. So if you went straight down, the grade would be close to forty percent.
+TOM: Which nothing drives.
+SARAH: Not a loaded buggy, no. So you use the oldest trick in the mountains. [slow]If the hill is too steep, make the road longer.[/slow]
+TOM: Zigzags.
+SARAH: Switchbacks. If you want a ten percent grade, and you have a hundred and sixty metres to lose, you need sixteen hundred metres of track. That's just division. And it's almost exactly where the design came out.
+
+TOM: So how do you choose where the zigzags go?
+SARAH: You let a computer search. The ground is a grid of heights, one for every square metre. The computer tries thousands of paths across it. Each step has a cost. Too steep costs a lot. Side slope costs, because you have to dig. Crossing a creek is forbidden, except at places you allow.
+TOM: And it finds the cheapest path.
+SARAH: The cheapest, for the costs you gave it. [slow]The computer doesn't find the best track. It finds the best answer to the question you asked.[/slow]
+TOM: So the question matters.
+SARAH: Enormously. There were a hundred and sixty-two searches in the end, with different rules. Different numbers of turns. Different places to cross the creek.
+
+TOM: Where did the one metre ground come from?
+SARAH: Two sources, joined. A laser survey flown from a plane in twenty eighteen, by the state. And the drone flights from the twenty-seventh of December this year. Where the laser is thin, the drone fills in.
+TOM: How good is it?
+SARAH: They tested it by hiding some laser points, building the ground without them, and seeing how far off it was. The typical error was about seven centimetres, where the drone also saw the ground.
+TOM: That's impressive.
+SARAH: Where the drone saw. But the drone didn't fly the lower part of the hill. Down there it's laser only, and the points can be metres apart. So a narrow slot in the creek could be deeper than the map says.
+TOM: And before that, the older map?
+SARAH: It was coarser. An eight metre grid in the viewer. A two metre track on an eight metre grid is like drawing a hair with a house paint brush.
+
+TOM: So what won?
+SARAH: Two finalists. One with nine turns, one with thirteen. The nine-turn line was shorter, about thirteen hundred and fifty metres. The thirteen-turn line was about sixteen hundred.
+TOM: Shorter sounds better.
+SARAH: It's steeper, though. The nine-turn line spends about seven hundred metres above a twelve percent grade. The thirteen-turn line spends less than three hundred. And one of the nine turns sat on a hillside of seventy percent.
+TOM: Seventy percent is thirty-five degrees.
+SARAH: Yes. You'd be on your hands and knees. So Justin chose thirteen turns.
+TOM: And how much digging?
+SARAH: About twenty-five hundred cubic metres.
+TOM: Help me picture it.
+SARAH: An Olympic pool, if it's two metres deep, holds twenty-five hundred. [slow]One Olympic pool, dug out of a hillside, along a strip two metres wide.[/slow]
+TOM: By a robot made from bicycles.
+SARAH: That's the ambition. And it's also the warning.
+
+TOM: Why so much? It's only two metres wide.
+SARAH: Because of the side slope. Think of a slope of fifty percent. For every metre you go sideways into the hill, the ground rises half a metre. So a flat shelf two metres wide leaves a wall one metre high at the back.
+TOM: And you can't leave a vertical wall in soil.
+SARAH: No, it falls down. You have to lean it back. In the plan, the bank rises one and a half metres for every metre across. But leaning it back means it cuts further up the hill, where the ground is higher still. So the digging grows quickly with slope.
+TOM: It's not a straight line.
+SARAH: Not at all. An earlier rough guess left out the leaning bank and the turns. It said about fourteen hundred and fifty cubic metres. The real design was over two thousand.
+
+TOM: And the turns are the worst part.
+SARAH: By far. Because at a turn you need width, on a slope. Here's one comparison. On a fifty percent hillside, take a wide loop, with a radius of four and a half metres, plus twenty-five metres of track each side. That's about three hundred cubic metres of digging.
+TOM: For one corner.
+SARAH: One corner. Tighten the loop to three metres, and it halves, to about a hundred and sixty. Then don't loop at all. Drive in, and come back out the other way. That's under ninety.
+TOM: So the shape of the corner matters more than almost anything.
+SARAH: And that's where turning on the spot comes in. If you missed the last episode, the farm robot can point all four wheels around a circle, and spin about its own middle.
+TOM: So it needs a pad, not a loop.
+SARAH: A level pad, about three metres across. With nearly flat track for five metres on each side.
+TOM: Why flat on each side?
+SARAH: Because the two legs of a hairpin run almost on top of each other. If the lower leg drops away too fast, it digs out the ground that's holding up the upper leg. [slow]On a hairpin, each half of the track is the other half's foundation.[/slow]
+
+TOM: So how much did that save?
+SARAH: This is a good lesson in checking. The total digging fell by only about eight percent. From about twenty-four hundred cubic metres down to twenty-two hundred and fifty.
+TOM: That's disappointing.
+SARAH: On digging, yes. But look at the fill. That's the material you have to build up on the outside of a loop, and pack, and hold there on a steep slope for years. That fell from about six hundred cubic metres to about one hundred.
+TOM: And fill is the part that fails.
+SARAH: In general, loose fill on a steep slope is where trouble starts. Water gets in, it gets heavy, it slides. So the gain isn't less digging. It's much less to go wrong.
+TOM: Was there a cost?
+SARAH: There's always a cost. The track got steeper between the turns, because it has to be flat near them. About five hundred and fifty metres are now above twelve percent, instead of three hundred. The steepest stays at fourteen. And two of the turns, numbers twelve and thirteen, are on gentle ground, so they keep an ordinary loop.
+
+TOM: Now the creek.
+SARAH: Jacob's Creek. The track runs beside it, and the plan keeps out of it. The closest point is about six metres from the mapped creek line.
+TOM: Why so careful?
+SARAH: Because tracks and creeks are a well-studied problem in this part of the world. [quick]Croke and Mockler, two thousand and one, south-eastern Australia.[/quick] They surveyed forest roads in a catchment, looking at how roads connect to streams.
+TOM: And?
+SARAH: A road is a hard surface. Water runs off it instead of soaking in. If that water finds a path to the creek, the road becomes a new branch of the creek. They found the roads had added about six percent to the density of the drainage network.
+TOM: Six percent more creek.
+SARAH: In effect. And most of those links came from pipes under roads that were cut and filled into the hillside. Each pipe was draining too long a piece of road.
+TOM: So what do you do?
+SARAH: [slow]Let the water off early, and let it off often.[/slow] In small amounts, onto rough ground, a long way from the creek, where it can soak in and drop its dirt. For this track, the drains haven't been designed yet. That's a real gap in the plan.
+TOM: And on thirteen turns, each turn is a chance to send water somewhere.
+SARAH: Or a chance to send it straight down onto the track below. So the drainage has to be drawn before the first corner is cut.
+
+TOM: But somebody will want to cross the creek.
+SARAH: They will. The north side is worth reaching. And the search gave a clear answer. Crossings don't make this track much shorter. They're worth building only to get to the other side.
+TOM: Where's the best place?
+SARAH: A site they call F. The banks there are low, only about a metre above the bed. At the other sites, the banks climb three metres or more, so you'd have to cut long ramps.
+TOM: And the bottom?
+SARAH: Bedrock, Justin says. The floor of the creek is solid rock, with some loose rock on it.
+TOM: Is that good or bad?
+SARAH: Good for a crossing. It won't wash out from underneath. Bad for digging a foundation. So you don't dig. You sit rocks on top of the bed.
+TOM: What would you build?
+SARAH: In stages. First a low sill of rock, about sixty centimetres high, that you drive across through the water. About twelve cubic metres of rock. Watch it for a wet season. If it holds, raise it to a metre, and it becomes a leaky weir you can drive over. That's about forty cubic metres.
+TOM: A leaky weir slows the water down.
+SARAH: Slows it, spreads it, and catches sediment. Not a dam. Water goes through it and over it. And we should say, nobody has looked up the permits yet for work in this creek. That comes before any rock.
+TOM: Forty cubic metres of rock, though. Where does that come from?
+SARAH: [pause] Funny you should ask.
+
+TOM: Okay. Tell us about this morning.
+SARAH: Here is what Justin wrote, roughly. Most of the turns, and the steep south-facing cuts, are not soft soil. They're rock boulders. Slabs, around ten to twenty centimetres in size, that can be used for building.
+TOM: So all that digging...
+SARAH: [slow]Isn't digging. It's quarrying.[/slow]
+TOM: And the ground model couldn't see it.
+SARAH: It can't. A laser from a plane tells you the height of the ground. It doesn't tell you what the ground is. And the design notes did say so, again and again. The ground model can't see rock. Every figure assumes loose ground.
+TOM: So the warning was right.
+SARAH: The warning was right, and now it's more than a warning. [slow]One person who has walked the hill knew more than fifty million points of data.[/slow]
+
+TOM: Let's work through what changes. First, the machine.
+SARAH: The plan for one corner was this. A small digger cuts a starter shelf, about a metre wide. Then the robot drives back and forth. Its tines loosen the bank. Its plow pushes the loose soil to the edge. For turn four, that was about seventy-six cubic metres in all. The digger took twenty-eight. The robot took the rest, in about a hundred and eighty passes, and six hours of driving.
+TOM: And with slabs?
+SARAH: The tines were designed for soil. They might still pry at the edge of a loose slab. But a plow that rolls soil sideways won't lift a wedged stone. The robot's design note says a loose rock slides easily. A half-buried one can need up to about five hundred newtons.
+TOM: And the robot can pull?
+SARAH: About eight hundred, on paper, at best. So it could shift one stuck stone at a time, on a good day. But not plow through a bank of them. So those hundred and eighty passes are gone. We shouldn't quote them for the rocky turns any more.
+TOM: So who does the work?
+SARAH: People and a small digger, mostly. A bar to lever the slabs out. The digger for the big ones. And the light machines do something they're much better at. They carry.
+
+TOM: How heavy is one of these slabs?
+SARAH: Let's do it together. Say twenty centimetres, by twenty, by ten. That's four litres. Rock like this is around two and a half times as heavy as water, or a bit more. So about ten kilos.
+TOM: One person can lift that.
+SARAH: One person can lift that all day. Well, all morning. And a smaller one, twenty by ten by ten, is about five kilos. [slow]These are the size of stones that people have built walls with for thousands of years.[/slow]
+TOM: No machine needed.
+SARAH: No crane, no concrete. That's the piece of luck.
+
+TOM: So what do you build?
+SARAH: Think back to the shelf. The old plan cut the whole two metres out of the hill, and pushed the spoil over the edge. At turn four, that spoil would have lain up to seventy centimetres deep on the slope below.
+TOM: Above the lower leg of the track. And above the creek.
+SARAH: Right. It was an open question. Where should the spoil go? Now it has an answer. You don't push it over. You stack it.
+TOM: A dry-stone wall on the downhill edge.
+SARAH: Yes. Cut into the hill a bit less. Stack the slabs along the outside, leaning in towards the hill. Fill behind the wall with the small broken stuff. And you get your two metres. Partly cut, partly built.
+TOM: And you've turned the waste into the edge.
+SARAH: [slow]Every slab you lift out is a slab you don't have to throw away, and a slab you don't have to buy.[/slow]
+
+TOM: Does the geometry work? How much wall is there?
+SARAH: Here's a worked example, and it's ours, not a design. Take turn four. Twenty-two metres of track on each side, so forty-four metres of edge. Say the wall is sixty centimetres high, and forty thick.
+TOM: That's about...
+SARAH: Ten and a half cubic metres of wall. But a dry-stone wall is full of gaps. Maybe a quarter of it is air. So about eight cubic metres of solid rock. That's roughly twenty tonnes.
+TOM: Twenty tonnes!
+SARAH: About two thousand slabs. At ten kilos each.
+TOM: And how many buggy loads?
+SARAH: Ninety kilos a load, so about two hundred and thirty loads. For one corner. That sounds awful. But most slabs don't need a ride. You lift them out of the bank, turn round, and put them on the edge two metres away.
+TOM: So the buggy only moves the leftovers.
+SARAH: From where there's too much stone, to where there isn't enough. Down to site F, for example, to build the sill.
+TOM: Twelve cubic metres.
+SARAH: The rocky turns could supply that. If there's as much good stone as we hope. We don't know that yet. [pause] That's the number we most need. What share of the bank is building stone, what share is rubble, and what share is soil?
+
+TOM: What about the back wall? The cut face?
+SARAH: This could be good news too. Soil has to lean back a long way. A bank of interlocked slabs, with the layers lying the right way, may stand much steeper. If the face can be steeper, it doesn't cut as far up the hill. And the digging shrinks.
+TOM: May stand.
+SARAH: May. It depends which way the slabs lie. If they tilt into the hill, they lock. If they tilt out, towards the track, they can slide out like books off a shelf.
+TOM: So that's a thing to look at.
+SARAH: It's the first thing to look at. At every cut, ask which way the slabs lean. You can do that with a phone. The angle app will tell you.
+TOM: And the danger?
+SARAH: It's serious. Pull out a bottom slab, and the ones above can come with it. Work from the top down. Nobody stands below. Any wall more than about knee height, on a slope like this, with a machine on top of it, needs someone who knows how to build one. A wall that holds up a garden is one thing. A wall that holds up three hundred kilos on a hairpin is another.
+
+TOM: How does a dry-stone wall actually stand up? There's no glue.
+SARAH: Weight and friction. Each stone sits on two below it, so the joints never line up. The wall leans back into the hill. Every so often you lay a long stone that runs right through, from the face to the back. That ties it together.
+TOM: And the gaps?
+SARAH: The gaps are the best part. Water pushes walls over. When soil behind a solid wall gets wet, the pressure builds up. In a dry-stone wall, the water just walks out through the holes.
+TOM: So it drains itself.
+SARAH: As long as you keep fine dirt from clogging it. That's why you put broken stone behind the face, not mud.
+TOM: And things live in it.
+SARAH: Lizards, spiders, small plants. We don't have a survey from this farm, so I'll call that a reasonable expectation, not a finding. But there's a flip side. Those rocks may be home to something now. Lifting surface rock takes away shelter. So look before you lift, and leave some patches alone.
+
+TOM: Why the south-facing cuts, do you think? Why is the rock there?
+SARAH: I want to be careful, because we haven't got a study from this slope. Here's what we can say from the map. We checked which way the ground falls at each turn. Every one of the thirteen faces somewhere between east-north-east and just short of south. And turns three, seven and nine face most towards the south, on slopes of about fifty percent.
+TOM: So the steep south-facing ones are a real group.
+SARAH: A real group on the map. Now the speculation. In the southern hemisphere, a south-facing slope is the shady one. It's colder. Water freezes in cracks and pushes rock apart. And on a steep slope, the fine soil washes away and leaves the stones.
+TOM: That's a nice story.
+SARAH: It's a story. The rock type and its layering could matter far more. A geologist could settle it in an hour.
+
+TOM: So what does the plan look like now?
+SARAH: First, sort the ground into three kinds. Soil, where the robot's tines and plow still make sense. Loose slab, where people lift and build. And solid rock, where you move the track or bring a rock breaker.
+TOM: How do you find out which is which?
+SARAH: Walk it. There's a list of the thirteen turns and four creek sites, with coordinates. At each one, push a steel rod in every two metres. Take photos up the slope and down. Mark it soil, slab or solid.
+TOM: Can the drone help?
+SARAH: The drone can help a lot, if it flies low enough. The December flights were too high to see a twenty centimetre slab well. Each pixel was about four centimetres. So one slab is five pixels wide.
+TOM: You'd miss it, or guess.
+SARAH: You'd guess. Fly lower, and you could count stones. And those flights never covered the bottom of the hill at all. Turns ten to thirteen, and site F.
+TOM: So that's the next flight.
+SARAH: Straight down, and at an angle, over a box about thirty metres wide at each site.
+
+TOM: Then which corner first?
+SARAH: The usual advice would be the easiest one. I'd argue for one that has slabs, but gentle slope. Because now the thing to learn isn't how to plow. It's how fast two people can lift and lay stone.
+TOM: Is there a number for that?
+SARAH: We don't have one we'd trust for this rock. So make one. Mark out two metres of edge. Time it. Weigh what you moved. [slow]Two metres of wall will tell you more than any model we could run.[/slow]
+TOM: And if it's slow?
+SARAH: Then you build narrower. Or you build only at the turns. Or you make it a walking track first, and widen it over the years. Walls like that are a winter's work, not a weekend's.
+TOM: That suits a farm.
+SARAH: It does. The track doesn't have to be finished to be useful. A foot track to turn twelve lets you carry gear to the creek.
+
+TOM: How sure are you about the rest of the design?
+SARAH: The line itself, I trust quite well on the upper part, because the ground there was measured twice. The digging totals, for loose ground, were checked by two methods and agreed closely. But now the loose ground part is wrong for many turns, so treat the volume as the size of the shelf, not the amount of soil.
+TOM: The hole is the same shape. It's just full of different stuff.
+SARAH: Beautifully put. And there are about seventy mapped trees in the path of the cut. That's from the twenty eighteen laser. Which trees, and how old, is worth a walk before anyone picks up a saw.
+TOM: Could the line dodge them?
+SARAH: Some of them. The search already slides past trunks where it can. But a big old tree with hollows is worth moving a turn for.
+
+TOM: Opportunities. Economic?
+SARAH: Stone. If the turns really are full of building slabs, the track pays for part of itself. Edges, crossings, weirs, all from rock you had to move anyway. No quarry, and no truck.
+TOM: And skills.
+SARAH: Dry-stone walling is a real trade, and you can learn the basics on a weekend course. A track like this could host one.
+TOM: Ecological?
+SARAH: A reachable creek. If you can carry rock to site F, you can build leaky weirs, slow the water, and look after what grows there. And a stone edge should shed less loose dirt than a bank of spoil, if it's built well and drained. Should. We'd want to measure it.
+TOM: How would you measure it?
+SARAH: Silt traps below two corners. One with spoil pushed over the edge the old way, one with a stone edge. After each storm, weigh the dirt. That's a proper experiment.
+
+TOM: Open questions.
+SARAH: Six today. [pause] What share of each bank is usable slab? Which way do the slabs lean? How long does one metre of wall take? How steep can the back face safely stand?
+TOM: Five?
+SARAH: Where does the water go at each turn? And six, what permits does a crossing in the creek need?
+TOM: What strikes me is that none of those are computer questions.
+SARAH: No. The computer has done its part. It said, here's a line that could work, and here's how big the job is. [slow]The next step is boots, a steel rod, and a crowbar.[/slow]
+TOM: And next time, the drone. It flew over this same hill, three days ago, and measured almost two hundred trees that a laser had measured before.
+SARAH: Did they grow? [pause] It's not as simple as you'd hope.
+TOM: The maps, the turn list and the time-lapse of one corner are in the show notes.
+SARAH: That time-lapse is being redrawn to show the rock. The voices today are synthetic. [slow]This has been Ground Truth.[/slow]

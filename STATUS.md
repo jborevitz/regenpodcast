@@ -1,10 +1,11 @@
 # Status
 
-Updated 29 December 2026.
+Updated 30 December 2026.
 
 ## Done
 
-- Episodes 1 to 18 are on `main` and in the feed.
+- Episodes 1 to 21 are on `main` and in the feed.
+- **Episodes 19 to 21**, 30 December 2026: the Mountain Buggy, the forest track, and the 2018 laser against 2026 drone tree heights. Made in about 15 minutes on request, with quicker Piper voices instead of the usual Kokoro ones. Not listened to before posting.
 - **Episodes 16 to 18 (trees)**, published 29 December 2026: scripts, audio, figures, README sources and feed entries.
   - 16: flying, processing, tree heights, the flow chart and draping, phenology
   - 17: bark, cambium, branching, the growth model, and the stem fit (QSM)
@@ -13,6 +14,8 @@ Updated 29 December 2026.
 
 ## Next
 
+- Re-render 19 to 21 with `make_audio.py` if Justin wants the usual voices (about 50 minutes on two cores; faster on his Mac).
+- Visit tree 520 (17.6 m in 2018, 8.9 m by drone) and the three others over 3 m shorter: 1185, 835 and 492.
 - Later episode: re-run the wick with 6-minute rain, then report whether it changes the answer.
 
 ## Decisions

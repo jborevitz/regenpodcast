@@ -1,0 +1,201 @@
+SARAH: This is Ground Truth. I'm Sarah.
+TOM: And I'm Tom. Episode nineteen: the Mountain Buggy. This is the first of three episodes from the last week of December, all from one steep farm. Today, a small electric buggy. Next, the forest track it has to drive on. And third, what happened when a drone measured the same trees a laser measured almost nine years ago.
+SARAH: The farm is Avonside, on the Monaro side of the Snowy Mountains. The house is at nearly twelve hundred metres. The lowest pond on the new track is about two hundred metres further down, through forest.
+TOM: And getting up and down that hill is the whole problem.
+SARAH: It is. [slow]If you want to look after a forest, you have to be able to reach it.[/slow] Carry tools in. Carry water, plants, sensors and rock. And do it without a two tonne vehicle that needs a wide road.
+TOM: So what is the buggy?
+SARAH: Four fat bicycle wheels, a frame of slotted steel, a battery, and a bench for two people side by side. There's a solar panel for a roof. It moves at walking pace.
+TOM: And we should say this straight away. [pause] It doesn't exist yet.
+SARAH: [slow]Nothing has been built. Nothing has been tested.[/slow] Every number about it today is calculated, from a design on a computer. We'll tell you which numbers we trust most, and which could be wrong.
+
+TOM: Start with where it comes from. It isn't designed from scratch.
+SARAH: No, and that's the clever part. There are three machines, and they share parts. The first is a solar bike. An electric fat bike, towing a trailer with four solar panels stacked flat. At camp, the panels lift up and become a roof.
+TOM: The second is the Phenomobile Lite.
+SARAH: That's a small farm robot. Four wheels, all driven, all steered. It carries a drill, cameras, and a water tank. Phenomobile is a word plant scientists use for a vehicle that measures plants. Phenotype means what a plant looks like and how it behaves. So, a mobile lab for phenotypes.
+TOM: And the buggy is the third.
+SARAH: The buggy takes the robot's four wheel corners and its battery, and puts a bench in the middle instead of the tools.
+TOM: Define a corner for me.
+SARAH: One wheel, and everything that makes it work. A twenty-six inch wheel with a four inch wide tyre. A bicycle fork. A steering motor on top. A small drive motor, about three hundred and fifty watts, geared down by two bicycle chains. You make one of those. Test it. Then make three more.
+TOM: So the smart unit isn't the vehicle. It's the corner.
+SARAH: [slow]Design one good corner, and you've designed a family of vehicles.[/slow] The robot uses it. The buggy uses it. And when something breaks, the spare is the same.
+TOM: What does a corner cost?
+SARAH: About eleven hundred Australian dollars in parts with real listed prices, plus about four hundred in estimates. Those listings were read just before Christmas, so check them before ordering.
+
+TOM: Why not a normal hub motor? Many e-bikes have the motor inside the wheel.
+SARAH: Two reasons. One is heat. A hub motor is happy at twenty kilometres an hour. Ask it to pull hard at two kilometres an hour, and it turns most of the electricity into heat.
+TOM: Because it's hardly spinning.
+SARAH: Right. An electric motor working hard while barely turning is a heater. The other reason is that many geared hub motors freewheel. They can push you forward. But they can't reverse, and they can't hold you back on a hill.
+TOM: And on this farm, holding back is the job.
+SARAH: So the motor sits outside the wheel, and turns fast, while the wheel turns slowly. The gearing is about nine to one. That gives about ninety newton metres at each wheel.
+TOM: Give me a feel for that.
+SARAH: Imagine a one metre spanner, with a nine kilo weight hanging on the end. That's the twist on each wheel. And there are four of them.
+
+TOM: So how steep can it climb?
+SARAH: With two children aboard, at the slow gearing, about fifteen degrees.
+TOM: Is that a lot?
+SARAH: It's steep. Fifteen degrees is about a twenty-seven percent grade. You climb about a quarter of a metre for every metre forward.
+TOM: And if you gear it to go faster?
+SARAH: Then it climbs less. This is a lovely, simple trade. The slow gearing is four and a half kilometres an hour, a walk. It climbs fifteen degrees. Speed it up to six and a half, and it climbs nine. Speed it up to eight and a half, and it climbs only five.
+TOM: Same motor, same battery.
+SARAH: [slow]Power is force times speed. If the power is fixed, you can have the hill or you can have the hurry. Not both.[/slow]
+TOM: And they chose the hill.
+SARAH: Justin chose the walking pace. It climbs better, and slower is safer.
+
+TOM: Let's do safety properly, because this is a vehicle with children in mind, on a farm.
+SARAH: Yes. And the record in Australia is grim. SafeWork South Australia says seventy-three people died in quad bike incidents between twenty twenty-one and twenty twenty-five. That's about fifteen a year. And by early November this year, there had already been seventeen.
+TOM: Those are quad bikes. This has seats side by side, and a cage.
+SARAH: Which is a different class, usually called a side-by-side. But they aren't safe for children either. SafeWork New South Wales counts eighteen children killed in side-by-sides in Australia since twenty eleven.
+TOM: What goes wrong?
+SARAH: In Queensland, the family and child commission looked at twenty-three child deaths, in quads and side-by-sides, over about twenty years. They involved rollovers, people thrown out, collisions, and tipping. Head injury was the leading cause. All of them were on private property. And most of the children were on vehicles that weren't right for their age.
+TOM: So the official advice?
+SARAH: SafeWork New South Wales says the person operating a farm vehicle should be over sixteen. WorkSafe Victoria says side-by-side drivers should generally be sixteen or over.
+TOM: And this design puts a twelve-year-old and a fourteen-year-old on the bench.
+SARAH: It does. So the design cuts against the advice. We shouldn't soften that. [slow]Going slowly reduces the risk. A low seat reduces the risk. Neither one removes it.[/slow] The design note says the same. Ask SafeWork, and ask the insurer, before a child ever drives it.
+TOM: And the roll cage?
+SARAH: The cage, the seat mounts and the harness need a qualified engineer. Not a drawing on a screen. A person who signs their name to it.
+
+TOM: Now the physics of tipping. Because I found this the most interesting part.
+SARAH: Me too. So picture the buggy parked across a slope, one side higher than the other. When does it fall over?
+TOM: When it's too steep?
+SARAH: But what sets too steep? Two things. How far apart the wheels are, and how high the weight sits. [slow]Draw a line straight down from the centre of the mass. When that line falls outside the lower wheel, it tips.[/slow]
+TOM: So wide and low is good.
+SARAH: Exactly. The wheels are one and a half metres apart, from centre to centre. And with the seat right down, the centre of mass is only about half a metre up. That gives a tipping angle of about fifty-five degrees.
+TOM: That sounds enormous.
+SARAH: It is, standing still on hard ground. And that's the catch. A bump under the top wheel, a hole under the bottom wheel, a turn, a soft edge, a child leaning out. Each of those takes degrees away.
+TOM: So what's the working limit?
+SARAH: Fifteen degrees sideways. At every height setting.
+TOM: You go from fifty-five down to fifteen.
+SARAH: That's what a safety margin looks like. The static number tells you which design is better. It doesn't tell you what's safe to drive.
+
+TOM: You said every height setting. So the height changes?
+SARAH: That's the signature feature. The seat can sit below the height of the axles, or well above them.
+TOM: Why would you want that?
+SARAH: Because this farm asks for two opposite things. On a side slope, you want to be low. Among rocks, you want to be high.
+TOM: Clearance.
+SARAH: Clearance. At the lowest setting, there are twelve centimetres under the floor. The practice stones in the model are about twenty-two centimetres high. You'd hit them. At the highest setting, you have forty-seven centimetres. You'd sail over.
+TOM: And you pay for it in tipping.
+SARAH: You do, but less than I expected. At the bottom it tips at about fifty-five degrees. At the top, about forty-three. So thirty-five centimetres of lift costs about twelve degrees.
+TOM: Why so little?
+SARAH: Because the heavy parts don't all move. The wheels, the forks and the motors stay where they are. The frame, the battery and the people go up.
+
+TOM: How do you lift it? Some electric jack?
+SARAH: No, a lever. A half metre handle, beside the right-hand seat. You pump it. It turns a shaft under the bench. The shaft pulls four bicycle chains. And each chain lifts one corner of the frame, so it stays level.
+TOM: More bicycle parts.
+SARAH: Everywhere. It takes about three strokes to go up one notch. There are eight settings, five centimetres apart. And the push on the handle is about eighty newtons. That's like holding up an eight kilo bag.
+TOM: With the kids in it?
+SARAH: With the kids out. That's a rule. It's lighter, and it keeps fingers away from sliding steel.
+TOM: And the chains hold it up?
+SARAH: [pause] No. [slow]The chains lift. The bolts hold.[/slow] Four big bolts slide through the posts once you've chosen a height. And there's a switch at each bolt. Until all four are home, the buggy won't drive.
+TOM: So if a chain snaps later, nothing falls.
+SARAH: Nothing falls. It's the same idea as a car on stands. You lift with the jack, but you never trust the jack.
+
+TOM: And the steering wheel slides too?
+SARAH: It runs on a rail across the bench. You pin it on the left, in the middle, or on the right. So either person can drive. Or one person alone can sit in the middle, and keep the weight centred.
+TOM: How does the steering column follow?
+SARAH: There isn't one. It's steer by wire. Two sensors read the wheel, and send that to the four steering motors. The two sensors have to agree with each other.
+TOM: That makes me a little nervous.
+SARAH: It should. Steering by wire is a real failure point. If the signal is lost, what do the wheels do? That's on the list of tests, before anyone sits in it. Cut the wire on purpose. Flatten the battery on purpose. Lose the radio on purpose. See what happens, with sandbags in the seats.
+TOM: And the brakes? Please tell me they aren't by wire.
+SARAH: They aren't. There's a red bar across the whole footwell, so either person can stamp on it. It works disc brakes on all four wheels, on two separate circuits. No electronics between your foot and the brakes.
+
+TOM: Let's talk energy. How far does it go?
+SARAH: About eight kilometres on flat ground, using four fifths of the battery. The battery is about one and a half kilowatt hours.
+TOM: And the weight?
+SARAH: About one hundred and ninety kilos empty, and two hundred and eighty with both kids.
+TOM: Eight kilometres doesn't sound far.
+SARAH: On this farm it's a lot. The whole new forest track is about one and a half kilometres. But hills change everything. Lifting two hundred and eighty kilos up a hundred and sixty metres takes about a hundred and twenty watt hours, at perfect efficiency. And we assume the drive wastes nearly half. So call it more than two hundred watt hours, just for the climb. Add the rolling, and a trip down and home takes something like half of the battery.
+TOM: So one good trip to the bottom pond, and then think about charging.
+SARAH: That's our own rough arithmetic, not a test. But yes. And the roof helps. It's one two hundred watt panel, the same as on the bike trailer. On a sunny day it puts back about three quarters of a kilowatt hour. That's about half the battery.
+TOM: From a panel you needed for shade anyway.
+
+TOM: You said rolling. What did you assume?
+SARAH: Drag of ten percent of the weight. On a hard road, a bicycle is far lower. On soft ground, ten is a guess. And it's one of the numbers that matters most, because it sets the range.
+TOM: So measuring it would be the first field experiment.
+SARAH: And it's easy. Pull it with a spring scale. [slow]One afternoon with a rope and a scale would beat a month of modelling.[/slow]
+
+TOM: Now, the farm. There's a viewer where you can drive it around.
+SARAH: There is, and it's on the web. It uses the drone survey round the house, and a coarser grid in the forest. You can drive the bike, the robot or the buggy. You can look from the seat, or follow from behind.
+TOM: And what did the virtual drive show?
+SARAH: Around the house paddock, it's fine. A loop of about half a kilometre. The steepest climb is about ten degrees, and the most it leans sideways is about twelve. That's inside the limits.
+TOM: And the forest?
+SARAH: The forest is not fine. [pause] There's a bike trail, and some machine trails on the map. If you drove the bike trail as the hill is today, about eleven hundred of its twelve hundred and fifty metres would lean past fifteen degrees.
+TOM: Nearly all of it.
+SARAH: Nearly all. The typical side lean is about twenty-five degrees. So the buggy can't just go down the hill. [slow]The vehicle isn't the limit. The ground is.[/slow]
+TOM: That's a good lesson for any farm machine.
+SARAH: It is. You can spend another ten thousand dollars on the vehicle, and it won't change the hillside. You need a flat shelf cut into the slope. A bench. And that's next episode.
+
+TOM: There was a question about turning on the spot.
+SARAH: Justin asked it, and it's a great question. The front wheels steer, and so do the rear wheels. So could it just spin around, in place?
+TOM: Like a shopping trolley.
+SARAH: Like a very deliberate shopping trolley. For that, each wheel has to point along a circle drawn around the middle of the machine. The front wheels swing one way, the rear wheels the other. For these machines the angle works out to about fifty degrees.
+TOM: Can they do it?
+SARAH: The robot can. Its frame sits above the tyres, so there's nothing in the way. The buggy, not quite. [pause] Its tyres touch the frame at about forty-seven degrees.
+TOM: Three degrees short!
+SARAH: Three degrees. So the fix is small. Move the posts seven centimetres inward. Shorten the front bumper by ten centimetres each side. Then you get about four centimetres of space.
+TOM: And why does turning on the spot matter so much?
+SARAH: Because on a steep hill, a hairpin is the most expensive place on the track. If the machine can turn in its own length, you don't have to dig out a big loop. You need a flat pad, about three metres across.
+TOM: Does the steering motor have the strength? Turning a parked wheel is hard work. You feel it in a car without power steering.
+SARAH: The estimate is that a parked wheel needs between twenty and thirty-two newton metres. The motor should give about fifty. So there's a margin, on paper. It's one of the first things to test on that first corner.
+
+TOM: Doesn't spinning in place chew up the ground?
+SARAH: It should do less harm than a skid steer. A skid steer turns by dragging its wheels sideways. Here each wheel rolls around the same circle. For the light robot, skid steering would need about a hundred and forty newton metres on each wheel. We only have about ninety. So it couldn't even do it.
+TOM: So four steered wheels isn't a luxury.
+SARAH: On a slope, it's the thing that makes it work. The cost is four steering motors, and more things to break.
+
+TOM: Money. What's the total?
+SARAH: The buggy is about eleven thousand Australian dollars in parts. Twelve with some spares. No labour, no freight.
+TOM: And the robot?
+SARAH: Also a bit over eleven thousand. The target was ten. It went over when real prices replaced guesses.
+TOM: Which is what real prices do.
+SARAH: And over half the lines on the buggy's parts list are still estimates. So expect it to move again. [slow]A budget made of guesses isn't a budget yet. It's a list of questions.[/slow]
+TOM: How does that compare with buying something?
+SARAH: We haven't done that comparison, and it's worth doing honestly. A factory machine will be faster and stronger. It'll also be heavier, and want a wider and firmer road.
+TOM: So the case isn't that it's cheaper.
+SARAH: The case is that it's light, quiet and repairable, and it shares its parts with a robot that does farm work. Whether that's worth it depends on whether the robot earns its keep.
+
+TOM: So what would the robot do, day to day?
+SARAH: Drill a small hole. Look down it with a camera. Drop in a plant, and water it. In the model, it plants about four hundred plants along contour rows in about two days. It could also move small rocks, and scrape a track. And at night, it can scan plants for stress, using the faint glow that leaves give off.
+TOM: Chlorophyll fluorescence.
+SARAH: Yes. If a leaf has rested in the dark, a flash of light tells you how well its light-catching machinery is working. That particular test needs darkness. So a slow, quiet robot that works at night is exactly the right animal.
+
+TOM: What about the buggy as a farm worker, not a ride?
+SARAH: This is where I think it gets most useful. Leave the seats empty. Drive it by remote. Then you have a light carrier that can take up to about ninety kilos.
+TOM: The weight of the two children.
+SARAH: That's where the number comes from. So ninety kilos of rock, or water, or fence posts. And there's fresh news about the rock.
+TOM: Go on.
+SARAH: This morning, Justin told us that most of the turns and the steep south-facing cuts aren't soft soil. They're rock, in slabs. Around ten to twenty centimetres across. The kind of stone you can build with.
+TOM: So a buggy load might be...
+SARAH: A slab that's twenty by twenty by ten centimetres weighs about ten kilos. So eight or nine slabs to a load. One person could lift each one. And that turns the buggy from a passenger vehicle into a stone barrow.
+TOM: And changes the track completely.
+SARAH: Completely. Hold that thought for the next episode.
+
+TOM: Let's separate what's solid from what's soft. What do you trust most?
+SARAH: The geometry. The wheel spacing, the turning circle, the clearance. That's arithmetic on known sizes. I also trust the pattern in the climbing numbers. Slower gearing climbs steeper.
+TOM: And the middle?
+SARAH: The weight. Many of the part weights are estimates. If the buggy comes out thirty kilos heavier, it climbs less and goes less far.
+TOM: And the least?
+SARAH: The drag, the grip, and anything to do with failure. What happens when a wheel drops in a hole, and a tall steel post takes the bending? What happens when the posts have worn a little loose? The design note lists those as open. Good. [slow]A design that lists its own weak points is worth more than one that looks finished.[/slow]
+
+TOM: What's the order of building it?
+SARAH: One corner, on the bench. Push with it. Measure the motor's temperature at walking pace. Measure the steering force. If that passes, build the frame and the lever. Lift a hundred and sixty kilos of sandbags through all eight settings, and shake the bolts.
+TOM: Then drive it.
+SARAH: By radio, with sandbags in the seats. Then put it on a tilting table, and test the real tipping angle. Then get the cage signed off. Then an adult rides it. And only then would you even have the conversation about children, on flat ground, with the frame low.
+TOM: And in between, somebody builds the track.
+
+TOM: Opportunities. Economic first.
+SARAH: One is shared parts. If one wheel corner works, small farms and Landcare groups could build carriers, robots and trailers around it. The plans are public, under an open licence.
+TOM: Another?
+SARAH: Light access. Most bush tracks are built for heavy vehicles. If the work can be done by something under three hundred kilos, tracks could be narrower. We'll put numbers on the digging next time.
+TOM: And ecological?
+SARAH: Reaching places that don't get managed because nobody can carry gear there. Weeds in a gully. Young trees that need water in their first summer. A leaky weir that needs rock. A small machine, going often, might do what a big one can't.
+TOM: That's a hope, not a result.
+SARAH: It's a hope. Nobody has measured it here.
+
+TOM: Open questions, then.
+SARAH: Five. [pause] What is the real rolling drag on this soil, wet and dry? Can the steering motor turn a parked, loaded wheel? How hot does the motor get on a long, slow climb? Is nearly two metres too wide for the gates and the trail?
+TOM: And the fifth?
+SARAH: Who will engineer the roll cage? Because without that answer, it's a rock barrow. A very good one. But a barrow.
+TOM: I'd be happy with the barrow.
+SARAH: So would I, to start. [slow]Prove the corner. Then prove the carrier. Then talk about passengers.[/slow]
+TOM: Next time, we go down the hill. Thirteen turns, a creek with a rock floor, and what happens to a careful digging plan when the soil turns out to be stone.
+SARAH: The design, the parts list and the drivable model are in the show notes. The voices today are synthetic. [slow]This has been Ground Truth.[/slow]

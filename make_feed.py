@@ -37,12 +37,16 @@ eps=[
  ("audio/Ep16-Flying-the-Forest.mp3","Ep16: Flying the forest","How drone photos become tree heights: overlap at the treetops, why leaves defeat ordinary matching, the same trees flown three days apart, 81 trees found by computer, and Avonside's lidar heights. Then the flow chart: draping each visit's photos over one standing 3D forest instead of rebuilding it, what is new in that and what it saves. Figures: https://github.com/jborevitz/regenpodcast/tree/main/figures",57),
  ("audio/Ep17-How-a-Tree-Builds-Its-Stem.mp3","Ep17: How a tree builds its stem","Bark, phloem, cambium, sapwood and heartwood, why trees may grow at night, how branches form and Da Vinci's rule. Then a growth model built from yearly rings, and how a computer's drawing of a real gum tree connects to it, or doesn't yet. Figures: https://github.com/jborevitz/regenpodcast/tree/main/figures",58),
  ("audio/Ep18-Ecosystem-Wicks-and-Effective-Rain.mp3","Ep18: Ecosystem wicks and effective rain","A tree is an umbrella and a wick. Following rain at Avonside through canopy, litter and soil, why an hourly model could not see the wick, and what all this may or may not have done to ten years of tree growth. Figures: https://github.com/jborevitz/regenpodcast/tree/main/figures",59),
+ ("audio/Ep19-The-Mountain-Buggy.mp3","Ep19: The Mountain Buggy","A walking-pace electric buggy built from fat-bike wheels, sharing its corners with a farm robot. Gearing against hills, why it tips, the lever that lifts it, turning on the spot, what it costs, and the hard safety questions about children on farm vehicles. A design only: nothing has been built.",60),
+ ("audio/Ep20-Cutting-the-Forest-Track.mp3","Ep20: Cutting the forest track","Thirteen turns down a steep hill at Avonside: how the line was chosen, why hairpins cost so much, a creek with a bedrock floor, and what changes now that the turns turn out to be building-size rock slabs instead of soil.",61),
+ ("audio/Ep21-Same-Trees-Two-Machines.mp3","Ep21: Same trees, two machines","194 trees at Avonside measured by laser in 2018 and by drone on 27 December 2026. The drone reads about 1.1 m taller. Why that is not yet growth, the candlebark that halved, and the five things to do next.",62),
 ]
 items=[]
 for n,(path,title,desc,minute) in enumerate(eps):
     full=f"{R}/{path}"; size=os.path.getsize(full)
     dur=float(subprocess.check_output(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",full]).decode())
-    dt=datetime.datetime(2026,12,13 if minute<40 else (14 if minute<50 else (17 if minute<54 else (21 if minute<55 else (22 if minute<56 else (23 if minute<57 else 28))))),9,minute,tzinfo=datetime.timezone.utc)
+    dt=datetime.datetime(2026,12,13 if minute<40 else (14 if minute<50 else (17 if minute<54 else (21 if minute<55 else (22 if minute<56 else (23 if minute<57 else 28))))),9,min(minute,59),tzinfo=datetime.timezone.utc)
+    if minute>=60: dt=datetime.datetime(2026,12,30,9,minute-60,tzinfo=datetime.timezone.utc)   # Ep19 onward
     h,m,s=int(dur//3600),int(dur%3600//60),int(dur%60)
     items.append(f"""  <item>
    <title>{html.escape(title)}</title>
