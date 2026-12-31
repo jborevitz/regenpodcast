@@ -1,5 +1,5 @@
 SARAH: This is Ground Truth. I'm Sarah.
-TOM: And I'm Tom. Episode twenty-two: the rock digger. A short one today, about ten minutes. It's the machine for building the forest track we talked about in episode twenty.
+TOM: And I'm Tom. Episode twenty-two: the rock digger. A short one today, about twelve minutes. It's the machine for building the forest track we talked about in episode twenty.
 SARAH: [slow]Nothing in this episode has been built.[/slow] Every number is an estimate from a design. There's a handout in the show notes, with the pictures and the sums.
 TOM: So, where did we get to? Set the scene for me.
 SARAH: The job is a farm hillside full of rock slabs, mostly ten to twenty centimetres across. We want a small solar machine that can loosen that rock, pick it up, carry it and drop it. And it's built from bicycle parts: fat wheels, bike forks and hub motors.
@@ -63,23 +63,37 @@ TOM: And because each corner has its own screw?
 SARAH: You can level it. On a slope, the downhill wheels go long and the uphill wheels stay short, and the bowl of rocks sits flat. At the narrow size, it can level out eleven degrees. The steepest track is eight.
 TOM: So it could ride up the whole track, level, on a rope.
 SARAH: That's the picture, yes.
-TOM: Now for the screw itself. There's more than one way to do it.
-SARAH: Three ways. Way A: the fork itself is the screw. Spin the fork, and it climbs through a fixed nut. It's lovely and simple. But thirty centimetres is forty three turns. The tyre scrubs round and round, and the motor cable winds itself up.
-TOM: So that's one to set by hand, with the wheel off the ground.
-SARAH: Way B: the fork stays still and the nut turns, with its own small motor. That's better, but the thread is out in the dust. Way C: hide a slim screw inside, and let it push a smooth tube in and out. The tube takes the knocks, and the thread stays clean.
-TOM: And our pick?
-SARAH: C for the real machine. A to try it out.
-TOM: Does it need a big motor?
-SARAH: Tiny. Each corner carries about a hundred kilos, and it takes around four newton metres to lift. That's a firm twist of the hand. The thirty centimetres takes about forty five seconds.
-TOM: And why doesn't it slide back down when you let go?
-SARAH: Because the thread is shallow. Think of a long gentle ramp, wrapped round a pole. The ramp is so gentle that friction holds the load where it is. A car jack works the same way. That's worth checking on a real one though, because grease and shaking both make it slip more easily.
-TOM: There has to be a catch.
+TOM: Now for the screw itself. What turns it?
+SARAH: This is Justin's answer, and I like it. The motor that's already there. Every wheel has a steering motor on top, to point it left or right. So make the stem of the fork a big thread, running through a fixed nut. [slow]Now keep steering. Round, and round, and round.[/slow] The whole wheel spins on the spot like a top, and that corner climbs.
+TOM: So steering a little bit steers. And steering a lot lifts.
+SARAH: One motor, two jobs. A quarter turn steers, and changes the height by about three millimetres. You'd never notice. A full turn lifts it twelve millimetres. Twenty-five turns gives you the whole thirty centimetres.
+TOM: But then the wheel might stop pointing the wrong way.
+SARAH: [pause] It hardly matters. A wheel works just as well backward. So it can stop at any half turn, which is every six millimetres, and still point where you want.
+TOM: That's neat. Is the motor strong enough?
+SARAH: On paper, yes. The hard part isn't the lifting. Twisting a parked tyre on the ground takes maybe twenty to thirty newton metres. Lifting the corner only adds about five. And the steering motor in the earlier design gives about fifty.
+TOM: So most of the work is rubbing rubber on dirt.
+SARAH: Most of it. And that's the main worry. Twenty-five turns on one spot will grind a hole in soft ground, and wear the tyre. So do it on rock, or on a steel plate.
+TOM: And why doesn't it slide back down when you stop?
+SARAH: Because the thread is shallow. Think of a long gentle ramp, wrapped round a pole. The ramp is gentle enough that friction holds the load. A car jack works the same way. But shaking makes it slip more easily, and a rock can knock the wheel sideways. So the steering needs a brake.
+TOM: What else does it need?
+SARAH: Two small things. The wheel has a motor too, and its cable would wind up like a phone cord. So the power goes through a slip ring, a contact that can turn for ever. And a counter, so it knows which turn it's on. Not just which way it's pointing.
+TOM: Do all four corners wind together, or one at a time?
+SARAH: Justin wants to see both, so let's do both. All together, first. All four wheels spin, and the whole body rises, level, like a lift. It's quick. If the motors do ten turns a minute, and that's a guess, it's up in two and a half minutes.
+TOM: And the catch?
+SARAH: All four tyres are slipping at once, so nothing is holding the machine still. If they all twist the same way, the body wants to turn the other way. So give two corners a left-hand thread. Then two wheels spin one way, two spin the other, and the twists cancel.
+TOM: And one at a time?
+SARAH: One wheel spins, and three stand still and hold on. It takes a quarter of the power, and it's much safer on a slope. But it's four times slower. About ten minutes for the whole lift. And you have to go in small steps, round and round the corners, like tightening the nuts on a car wheel.
+TOM: Why small steps?
+SARAH: Because a table with one long leg rocks. Wind one corner up by five centimetres, and the body leans about a degree and a half. That's fine. Wind it up by thirty, and the load is balanced on two legs.
+TOM: So which one wins?
+SARAH: [slow]Together to lift. One at a time to level.[/slow] On flat rock, wind all four and rise. On a rough track, let each corner find its own height. The same motors do both. It's only a different program.
+TOM: There has to be a catch with going high.
 SARAH: There is. High means tippy. Down low, squeezed and loaded, it tips at about forty degrees. All the way up, it's about thirty two. So go high to clear a rock or to level the load, and then come back down.
 TOM: Let's wrap up. What do we build first?
-SARAH: One corner. One mast, one wheel, and one screw turned by hand. Put a hundred kilos on it. Wind it up, wind it down, and give it a shove sideways.
+SARAH: One corner. One mast, one wheel, one threaded fork, and one steering motor. Put a hundred kilos on it, and spin it up and down. Do it on rock, then on dirt. Count the turns, time it, and look at the hole.
 TOM: And for the winch?
-SARAH: Before buying any winch, do a pull test. Tow a loaded trolley up the track with a cheap luggage scale or a crane scale on the rope. That one number tells us how good our guesses are.
-TOM: And three questions for Justin to think about. Should the winch ride on the machine, or stay at the tree? Did you mean the fork spins, or the nut spins? And should the corners move one at a time, or all together?
+SARAH: Before buying any winch, do a pull test. Tow a loaded trolley up the track with a crane scale on the rope. That one number tells us how good our guesses are.
+TOM: Which leaves two questions for Justin. Should the winch ride on the machine, or stay at the tree? And how fast can that steering motor really turn?
 SARAH: These are still ideas with estimated numbers. An engineer needs to check the winch, the straps and the screws before anyone hauls rock.
 TOM: The handout has the pictures. Next time, we go back up the hill, and grow the forest track one flush of water at a time.
 SARAH: The voices today are synthetic. [slow]This has been Ground Truth.[/slow]
