@@ -15,6 +15,28 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <item>
+   <title>Ep23: Growing the forest track</title>
+   <description>Ten minutes on letting water widen the track: start with a rock gully, then loosen, flush and reset. Why twice the width is about four times the digging, what could undo it, and how a winch and a line of trees change the plan. A design only. Handout: https://github.com/jborevitz/regenpodcast/blob/main/handouts/ep23-growing-the-forest-track.md</description>
+   <itunes:summary>Ten minutes on letting water widen the track: start with a rock gully, then loosen, flush and reset. Why twice the width is about four times the digging, what could undo it, and how a winch and a line of trees change the plan. A design only. Handout: https://github.com/jborevitz/regenpodcast/blob/main/handouts/ep23-growing-the-forest-track.md</itunes:summary>
+   <enclosure url="https://raw.githubusercontent.com/jborevitz/regenpodcast/main/audio/Ep23-Growing-the-Forest-Track.mp3" length="7700589" type="audio/mpeg"/>
+   <guid isPermaLink="false">groundtruth-audio/Ep23-Growing-the-Forest-Track.mp3</guid>
+   <pubDate>Wed, 30 Dec 2026 09:04:00 +0000</pubDate>
+   <itunes:duration>00:10:41</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Ep22: The rock digger</title>
+   <description>A ten-minute catch-up on the machine for building the forest track: how it learned to squeeze from 2 m to 1.5 m, four hinged plates that dig and carry, a winch round the centre stack that hauls it up to a big tree, and three ways to make a wheel fork climb like a screw. A design only: nothing has been built. Handout: https://github.com/jborevitz/regenpodcast/blob/main/handouts/ep22-the-rock-digger.md</description>
+   <itunes:summary>A ten-minute catch-up on the machine for building the forest track: how it learned to squeeze from 2 m to 1.5 m, four hinged plates that dig and carry, a winch round the centre stack that hauls it up to a big tree, and three ways to make a wheel fork climb like a screw. A design only: nothing has been built. Handout: https://github.com/jborevitz/regenpodcast/blob/main/handouts/ep22-the-rock-digger.md</itunes:summary>
+   <enclosure url="https://raw.githubusercontent.com/jborevitz/regenpodcast/main/audio/Ep22-The-Rock-Digger.mp3" length="7740909" type="audio/mpeg"/>
+   <guid isPermaLink="false">groundtruth-audio/Ep22-The-Rock-Digger.mp3</guid>
+   <pubDate>Wed, 30 Dec 2026 09:03:00 +0000</pubDate>
+   <itunes:duration>00:10:45</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>Ep21: Same trees, two machines</title>
    <description>194 trees at Avonside measured by laser in 2018 and by drone on 27 December 2026. The drone reads about 1.1 m taller. Why that is not yet growth, the candlebark that halved, and the five things to do next.</description>
    <itunes:summary>194 trees at Avonside measured by laser in 2018 and by drone on 27 December 2026. The drone reads about 1.1 m taller. Why that is not yet growth, the candlebark that halved, and the five things to do next.</itunes:summary>

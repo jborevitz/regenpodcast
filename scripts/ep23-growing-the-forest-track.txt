@@ -1,0 +1,87 @@
+SARAH: This is Ground Truth. I'm Sarah.
+TOM: And I'm Tom. Episode twenty-three: growing the forest track. Last time, we caught up on the digger. This time, it's the hill it has to climb.
+SARAH: And the best idea in here is that water might do a lot of the digging for us. It's a design, not a track. Nothing has been cut yet.
+TOM: The handout has the numbers, and a checklist for the first test. Where do we start?
+SARAH: At the top. There's a pond at the top of the hill, at about eleven hundred and forty two metres. The bottom is at nine hundred and eighty four. So it's a drop of nearly a hundred and sixty metres.
+TOM: And we can't just go straight down.
+SARAH: No. The hillside is about twenty four degrees. That's steep. You could walk up it, but you wouldn't want to drive it. So the track zigzags. Thirteen turns, and just over one and a half kilometres long.
+TOM: Quick lesson on grade. If you climb ten metres for every hundred you travel, that's a ten percent grade. Our track averages about ten, and its steepest part is fourteen.
+SARAH: Fourteen percent sounds like a lot, but it's only eight degrees. Percent and degrees are not the same thing, and it's easy to mix them up.
+TOM: So what did the first design run find?
+SARAH: The first run was about cutting the track. We took one corner, turn four, and built a time-lapse of it on the real shape of the ground. And then came a really useful bit of local knowledge.
+TOM: The rock.
+SARAH: The rock. We'd been planning to plough soft soil over the edge. But most of the turns, and the steep south-facing cuts, are slabs of rock, ten to twenty centimetres across. And they're good for building.
+TOM: So the waste became the material.
+SARAH: Exactly that. Build with what comes out. The slabs get lifted from the bank and stacked along the outer edge, like a dry-stone wall. The outer sixty centimetres of the track stands on that edge, so you cut less out of the hill.
+TOM: And what about those tight corners?
+SARAH: The digger can turn on the spot. All four wheels swing until they sit on one circle, and it spins about its own middle. It needs a flat pad, about three point two metres across.
+TOM: That's for the older, wider machine.
+SARAH: Yes. And turning on the spot meant that eleven of the thirteen corners didn't need big loops. The interesting thing is where the saving came from.
+TOM: Not from the digging?
+SARAH: Only a bit. The digging went down about eight percent. But the fill, the loose stuff you have to build up and hold on the slope, went from six hundred and ten cubic metres down to a hundred.
+TOM: That's the good kind of saving, because fill on a steep slope is the part that wants to slide away.
+SARAH: There's a price, though. Each leg has to run nearly level for five metres near the corner. So the parts in between get steeper.
+TOM: Now, the second run. Growing the forest track. This is my favourite one.
+SARAH: Mine too. Instead of cutting the full width at once, you start with a small rock gully, about sixty centimetres wide. Two lines of boulders with a stone floor between them. And then you let water come down it.
+TOM: On purpose.
+SARAH: On purpose, and under control. There are three steps, and you repeat them. Step one, loosen. Drag a small tine along the foot of the bank, while the ground is damp. That's just a hook on a sled, pulled by a winch.
+TOM: Step two, flush.
+SARAH: Open the gate and let the water run. It carries away the loose soil, and it leaves the rock behind, clean and easy to see. Nobody is on the track while it's running.
+TOM: And step three, reset.
+SARAH: Shut the gate. Move the top boulders back against the new bank, and lay the loose slabs across the gap, packed in tight. That's the armour for next time.
+TOM: So the bottom boulder never moves, and the top one walks uphill.
+SARAH: That's it. That's the whole idea in one sentence. And every round, the track is a little bit wider.
+TOM: Here's a lesson that surprised me. How does the digging grow as the track gets wider?
+SARAH: You'd think twice the width means twice the digging. But it doesn't. On a slope, a wider track also cuts deeper into the hill. So twice the width is about four times the digging.
+TOM: It grows with the square.
+SARAH: So let's use that. A walking track is about ninety centimetres. A bike track is one point two metres. The full bench, for the big machine, is two and a half. The bike track is about half the width, but it takes less than a quarter of the digging.
+TOM: So you get something useful very early on.
+SARAH: You get a walking track, then a bike track, and you're using it the whole time. The expensive part is the last half metre. And this is where the two stories join up.
+TOM: Because of the Squeeze Digger.
+SARAH: Because of the squeeze. If the machine can shrink to one and a half metres, it fits on a two metre bench. Then you never have to dig that last half metre at all. That's the nine hundred and eighty cubic metres we talked about last time.
+TOM: How much water are we talking about?
+SARAH: Less than you'd fear. The plan uses fifty litres a second, for an hour, about twenty times a year. Each flush would use a hundred and eighty cubic metres of water, and move about six cubic metres of soil.
+TOM: How sure are we about that six?
+SARAH: Not very. It rests on a guess that the water carries five percent soil. So the first test is to catch a bucket of it, let it settle, and measure the mud at the bottom.
+TOM: I love that. A bucket tells you more than a computer.
+SARAH: And remember, the water only moves soil. The rock still has to be lifted, by people, or a winch, or the digger.
+TOM: What about the corners? Water doesn't like a sharp turn.
+SARAH: No, it goes straight over the edge. So every turn gets a small rock-lined pool on the uphill side. The water stops, drops its mud, and starts the next leg slowly.
+TOM: And where does it end up?
+SARAH: The track passes close to Eva's Pond at turn ten, about seventeen metres away. So the water leaves there. The last three hundred and fifty metres stays dry, and has to be dug the ordinary way.
+TOM: Okay. What could go wrong?
+SARAH: The big one is a real flood. If the whole creek gets onto the track, you haven't made a track. You've made a gully, and you can't stop it. So there's a gate at the top. The track only gets the water you choose, and storms stay in the creek.
+TOM: So start small.
+SARAH: Start very small. Five to ten litres a second, and then step it up. By the published rock-chute formula we used, slabs of about fifteen centimetres, laid two deep, should cope with much more than our fifty. But rock usually fails from underneath, when the soil washes out. So put gravel or cloth under the slabs.
+TOM: And there's the outside edge.
+SARAH: Yes. That bottom boulder ends up holding a bench that carries machines. Set it a third of the way into the ground. And have someone who knows dry-stone work look at it, before anything heavy drives there.
+TOM: And then there's the paperwork.
+SARAH: It's important, that one. In New South Wales, changing how water flows, or moving material within forty metres of a creek bank, may need approval. So the rule is to ask the water department before cutting the intake, not after.
+TOM: Now let's bring in the new idea. A winch on the digger, tied to a big tree. What does that do for the track?
+SARAH: I think it changes the order of things. The plan always had the big machine arriving late, because the early track is too narrow for it. But a winch can work from a distance.
+TOM: So the digger parks at the top.
+SARAH: It parks on firm, flat ground, and its winch pulls the tine sled up along the bank, while somebody guides the sled from the uphill side. So the machine is helping from the first day, without ever driving on the narrow part.
+TOM: And later on, when the track is wide enough?
+SARAH: Then it hauls itself. A strap round a tree, a pulley, and it climbs with a load of rock. And think about where that rock goes. The best slabs come out near the cuts, but you want them on the outside edges, and at the pools. A machine that can carry a hundred kilos uphill, slowly, is just what a stone wall needs.
+TOM: How long are the legs?
+SARAH: The longest is about a hundred and eighty metres, corner to corner. And our little drum holds maybe sixty metres of rope, or only thirty with the pulley. So you'd do it in short pulls, from tree to tree.
+TOM: So here's a job for a walk in the forest.
+SARAH: Yes! Take a map, walk every leg, and mark the good trees. Big, alive and healthy, above the track, with a straight line down to it. Trees near the corners are worth the most, because a rope can only pull straight.
+TOM: And where there's no good tree?
+SARAH: Then you need an anchor in the ground. A big buried log might do it, or a ground screw. But test each one by pulling on it, before you trust it with a loaded machine.
+TOM: And the screw forks, do they help the track as well?
+SARAH: They do. The track will never be perfectly smooth, not with slabs in it. Forks that go up and down can keep all four wheels on the ground, and the load level. And there's a subtle one. When the inside wheels run in the stone gutter, the machine leans about three degrees into the hill.
+TOM: Which is the safe way to lean.
+SARAH: The safe way. So you might choose to leave that lean in, and not level it out completely. It's a good thing to try on the first corner.
+TOM: Let's finish with the first test. If you did one thing this season, what would it be?
+SARAH: Pick twenty metres near the top, somewhere that drains to a safe place. Set the two lines of boulders. Drag the tine once. Then run five litres a second, for half an hour.
+TOM: And measure three things.
+SARAH: How far did the bank move? How much soil was in the bucket? And did any of the slabs shift?
+TOM: Three numbers.
+SARAH: Three numbers, and they replace most of the guesses in the plan. And while you're out there, put a scale on the tine rope and write down the pull. That's a fourth number, and it sizes the winch.
+TOM: So the track teaches us about the machine.
+SARAH: And the machine is shaped by the track. That's been the story of all these runs, really. The hill said two metres is too wide, so the digger learned to squeeze. The rocks said soil is the wrong idea, so the edge became a stone wall.
+TOM: And now the slope says, bring a rope.
+SARAH: As before, these are ideas with estimated numbers, not an engineered design. The edge, the water and the anchors all need checking by people who know them.
+TOM: The handout has the checklist. Go and find your trees.
+SARAH: The voices today are synthetic. [slow]This has been Ground Truth.[/slow]
