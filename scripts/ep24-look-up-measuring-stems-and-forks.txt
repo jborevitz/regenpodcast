@@ -1,0 +1,125 @@
+SARAH: This is Ground Truth. I'm Sarah.
+TOM: And I'm Tom. Episode twenty-four: look up. Three episodes ago, we compared tree heights, from a laser and a drone. And then Justin told us we'd been measuring the wrong thing.
+SARAH: Politely. [pause] He made three points. Crown size is a better measure than height. Branch structure is better still. And best of all is the thickness of the big stems and forks, down low, where a normal drone flight can't see.
+TOM: So today we test that. Is he right?
+SARAH: [slow]Mostly. And the part where he's most right is the part we can't measure yet.[/slow]
+
+TOM: Start with why height is the boring number.
+SARAH: Picture two gum trees, both twenty-five metres tall. One stands in a crowd, thin as a pole, with a small tuft on top. The other stands in a paddock, with limbs as thick as a person.
+TOM: Same height. Completely different trees.
+SARAH: And we can see that in our own data. In the twenty eighteen laser survey at Avonside, there are fifty-six trees between twenty-five and twenty-eight metres tall. The smallest crown among them covers about fifty square metres. The largest, about two hundred and ten.
+TOM: Four times bigger, at the same height.
+SARAH: Across all seven hundred and thirty-four trees, height explains only about a third of the differences in crown size. [slow]So if you only record height, you throw away most of what makes one tree different from the next.[/slow]
+
+TOM: So crown wins.
+SARAH: Not so fast. What do we want the measurement for? Usually, it's wood. How much wood is in that tree? So the fair question is, which one predicts the wood?
+TOM: And?
+SARAH: It depends who you ask. The closest study to our kind of country is from an open eucalypt savanna, in the Northern Territory. [quick]Brede and Herold, twenty twenty-two.[/quick] They flew a laser on a drone, and checked it against laser models made from the ground. Crown area explained about three quarters of the differences in wood volume. Height explained about six tenths.
+TOM: So crown wins, in open eucalypts.
+SARAH: There, yes. Now the other side. A global study, with more than a hundred thousand trees. [quick]Jucker and Coomes, twenty seventeen.[/quick] They tried to predict the thickness of the trunk. Using height alone, they were out by about fourteen centimetres. Using crown width alone, about seventeen.
+TOM: So height did better!
+SARAH: On that score, yes. But height on its own also leaned a long way to one side. It was biased by about twenty-five percent. And with both together, the error dropped to about ten centimetres.
+TOM: So the answer isn't crown or height.
+SARAH: [slow]It's crown times height. Together they beat either one alone.[/slow]
+TOM: And what about our own trees?
+SARAH: We had thirty-eight trees at Duffy, in Canberra, where the computer traced the limbs. We asked, which one matches the total length of limb that you can see? Height scored point eight five. Crown scored point eight. With only thirty-eight trees, that's a tie.
+TOM: And length of limb isn't wood.
+SARAH: No. It's half the story. And here comes the other half.
+
+TOM: The radius.
+SARAH: The radius. Think of a branch as a cylinder. How much wood is in it? Pi, times the radius squared, times the length.
+TOM: Radius squared. That's the bit to listen for.
+SARAH: [slow]Double the length of a branch, and you double the wood. Double its radius, and you get four times the wood.[/slow]
+TOM: So thickness matters more than length.
+SARAH: And it cuts both ways. If you get the length wrong by ten percent, your wood is wrong by ten percent. Get the radius wrong by ten percent, and your wood is wrong by about twenty.
+TOM: The square bites you.
+SARAH: Now put a real number in. Say your drone model makes every stem one centimetre too fat. On a big trunk, forty centimetres in radius, that's nothing. About five percent too much wood. On a branch that's five centimetres in radius?
+TOM: Go on.
+SARAH: Forty-four percent too much.
+TOM: From one centimetre.
+SARAH: From one centimetre. And that's why the big low stems are the prize. [slow]They hold a lot of the wood, and they're the only part where a small mistake stays small.[/slow]
+
+TOM: So can't we just measure the trunk, and stop there?
+SARAH: For a plantation pine, maybe. For an open-grown tree, no. There's a study of twenty-four honey locusts, wide spreading trees. [quick]Arseniou and Raumonen, twenty twenty-five.[/quick] On average, the branches held about one point seven times as much wood as the main stem.
+TOM: More wood in the branches than in the trunk!
+SARAH: In that species. We don't know the number for ribbon gums. I'd love to. But look at an old paddock gum, with its forks down low, and it's easy to believe. So the target is the trunk, plus the first two or three levels of forks.
+TOM: And that's what a Q S M does.
+SARAH: Yes. We met those in episode seventeen. A quantitative structure model. The computer takes a cloud of points, and builds the tree out of cylinders. Each cylinder has a length, a radius, and a parent. Add them up, and you have the wood. You also have the pattern, which limb comes from which.
+TOM: And how good are they?
+SARAH: From the ground, with a good laser, very good on the big parts. In nine tropical trees, the models found about ninety-five percent of the branches over thirty centimetres thick. But of the branches between ten and twenty centimetres, less than half. [quick]Lau and Herold, twenty eighteen.[/quick]
+TOM: So trust the thick ones.
+SARAH: Trust the thick ones. The thin twigs often come out too fat, as well.
+
+TOM: So what do our own drone models say about the stems?
+SARAH: [pause] This is the uncomfortable part. We went back to the Duffy trees, and took slices through each trunk, one above the other, like slicing a carrot. We fitted a circle to each slice.
+TOM: And neighbouring slices should be nearly the same size.
+SARAH: They should. A trunk doesn't change much in half a metre. But ours did. In twenty-nine trees, the circles on the same trunk differed by a typical twenty-four percent.
+TOM: And then you square it.
+SARAH: And then you square it. That's roughly fifty percent, in wood. [slow]So right now, we cannot weigh a tree with that drone survey.[/slow] Not the trunk, and certainly not the limbs.
+TOM: Even though the pictures look beautiful.
+SARAH: The pictures look wonderful. And the viewer shows lovely thick branches. But those thicknesses came from a rule, not a measurement. The page says so, in small print.
+TOM: Why is it so rough? It's a good camera.
+SARAH: Two reasons, and one may be easy to fix. The computer used the photos shrunk down to a fifth of their size, to save time. At that size, one dot in the picture covers about seven centimetres. You can't measure a twenty centimetre branch with a seven centimetre ruler.
+TOM: So use the full photos.
+SARAH: That's step one, and it doesn't need a new flight. The second reason is harder. [pause] We were looking from the wrong place.
+
+TOM: From above.
+SARAH: From above. Think about what you see from thirty-eight metres up. Leaves. The top of the leaves. The trunk is hiding underneath, and the forks are the most hidden part of all.
+TOM: So tilt the camera.
+SARAH: That helps. You start to see the sides. Then fly lower, and you see in under the edge of the crown. And then comes Justin's idea. Fly under the tree, and look up.
+TOM: Can the drone do that? Most of them only look down.
+SARAH: Most can't look up very far. But the one he has, the D J I Mini five Pro, can tilt its camera up to fifty-five degrees above level. That's from the maker's own list.
+TOM: Fifty-five degrees up. That's like looking at the ceiling, from across the room.
+SARAH: And it can focus from half a metre away. So on paper, it can see the undersides of the forks. [slow]The part of the tree that holds the wood, seen from the one place where the leaves aren't in the way.[/slow]
+
+TOM: Has anyone shown that it works?
+SARAH: Close, but not quite this. [quick]Scher and Cannon, twenty nineteen.[/quick] They flew around three trees, an elm, a walnut and an oak, and took hundreds of photos of each. Then they checked the branches by hand. Down to three centimetres thick, the diameters were within about two and a half centimetres.
+TOM: That's good!
+SARAH: It's very good. But there's a catch. It was winter. Those trees had no leaves.
+TOM: And a gum tree never takes its leaves off.
+SARAH: Never. So we can't just copy it. That's exactly why the low flights and the flights underneath matter more for us than for them. And notice, those branches also came out a little too fat, on the whole.
+
+TOM: So describe the flight. I'm standing in front of a big candlebark. What do I do?
+SARAH: Five passes. Imagine wrapping the tree in rings. Pass one, straight down from above, for the crown and the ground. Pass two, a circle just above the top, looking down at an angle.
+TOM: Like walking around the rim of a bowl.
+SARAH: Pass three, more circles, stepping down the side of the crown every four or five metres, with the camera nearly level. Pass four, a low ring, at about head height or a bit above, four to six metres out from the trunk. Once looking level, and once tilted up a little.
+TOM: That's the trunk and the first forks.
+SARAH: And pass five, underneath. A few slow, straight lines, through the clear gaps, with the camera tilted right up.
+TOM: How many photos?
+SARAH: A few hundred for one tree. One photo at least every ten degrees around the ring. That's thirty-six for each circle. And change the tilt gradually, so the computer can link one pass to the next.
+TOM: And how does it know the size of anything?
+SARAH: Good question. It doesn't, unless you tell it. So put four printed targets on the ground, and measure between them with a tape. If your scale is out by one percent, your wood is out by three.
+TOM: Because it's length, times radius, times radius.
+SARAH: You've got it.
+
+TOM: Now, flying under a tree. That makes me nervous.
+SARAH: It should. Satellite positioning gets unreliable under leaves, so the drone can drift. Don't trust the return home button under there. And the sensors need light and something with a pattern on it. The maker doesn't promise that they'll see a thin twig.
+TOM: So a bare twig is the enemy.
+SARAH: Fly by hand. Fly slowly. Keep it in sight, keep everyone else well back, and check the aviation rules before you go. And if there's no clear gap, don't fly in at all.
+TOM: What do you do instead?
+SARAH: [pause] Walk. Hold the camera in your hand, and walk under the tree looking up. It's the same photo, and nothing falls on your head.
+TOM: I love that. The best drone for the job might be your arm.
+
+TOM: Then how do we know if any of it worked?
+SARAH: A tape measure. Here's the most important gap in the whole project. [slow]We haven't got one single taped stem to check against.[/slow] Not one. Every number so far is a computer checking a computer.
+TOM: So what's the test?
+SARAH: Six trees at Avonside. Two snow gums, two candlebarks, two ribbon gums. Before flying, wrap a tape around each one. Near the ground. At chest height. Just below each main fork, and just above it, on each limb. Only as high as you can safely reach.
+TOM: And you get the radius from the girth.
+SARAH: Divide by six point two eight. That's two pi. Then fly, build the model, and compare.
+TOM: What counts as a pass?
+SARAH: We've set our own bar. On stems over twenty centimetres in radius, be within about seven percent. That gives the wood to about fifteen percent. If it's worse than ten percent on radius, the method failed, and we say so.
+TOM: Is there a check that doesn't need a tape?
+SARAH: There's Da Vinci's rule. We talked about it in episode seventeen. When a branch splits, the two smaller cross sections should add up to about the same as the big one. Real trees don't follow it perfectly. But if a fork is miles out, go and look at it again.
+TOM: And one of those six trees is an old friend.
+SARAH: Tree five hundred and twenty! The candlebark that seemed to halve. Somebody has to go and stand under it anyway. So take a tape, and take a camera.
+
+TOM: Opportunities.
+SARAH: Economic. If a shop-bought drone can weigh the big limbs of a living tree, then carbon, and firewood, and habitat logs could all be counted without cutting anything down. If. Nobody should sell on it until the tape agrees.
+TOM: And ecological?
+SARAH: The low forks and thick limbs are where the hollows form. They're where the bark hangs. And they're next year's fallen logs, slowing the water on the hillside. A map of big limbs is a map of habitat.
+TOM: Open questions.
+SARAH: Three. How much of a ribbon gum's wood is in its branches? Does the full size photo fix the trunks, without any new flying? And does looking up beat simply walking underneath with a camera?
+TOM: So was Justin right?
+SARAH: About the stems and forks, yes. The square makes sure of it. About crown over height, half right. Use both. [slow]Fly high to count the forest. Fly low to weigh the tree.[/slow]
+TOM: And look up.
+SARAH: The handout has the flight plan, the six trees and a sheet for your tape measurements. The voices today are synthetic. [slow]This has been Ground Truth.[/slow]
