@@ -1,0 +1,99 @@
+SARAH: This is Ground Truth. I'm Sarah.
+TOM: And I'm Tom. Episode twenty-two: the rock digger. A short one today, about twelve minutes. It's the machine for building the forest track we talked about in episode twenty.
+SARAH: [slow]Nothing in this episode has been built.[/slow] Every number is an estimate from a design. There's a handout in the show notes, with the pictures and the sums.
+TOM: So, where did we get to? Set the scene for me.
+SARAH: The job is a farm hillside full of rock slabs, mostly ten to twenty centimetres across. We want a small solar machine that can loosen that rock, pick it up, carry it and drop it. And it's built from bicycle parts: fat wheels, bike forks and hub motors.
+TOM: And the first proper version of that was design four, the Mountain Rock Digger.
+SARAH: Right. Two metres square, with a wheel at each corner. Every wheel can steer, so it drives in any direction. There's a rock box in the middle, with a drill going down through it, and the floor is four plates that open to drop the load.
+TOM: What was wrong with it?
+SARAH: Its size. Two metres between the wheels needs a track two and a half metres wide. On a hillside, every extra bit of width means a lot more digging.
+TOM: Which brought us to design five, the Squeeze Digger.
+SARAH: This is where it got clever. One cable runs round all four corners, like the drawstring on a bag. Wind it in, and the machine shrinks from two metres square to one and a half. Now it fits on a two metre track.
+TOM: And that saved a lot of digging.
+SARAH: About nine hundred and eighty cubic metres, on the stretch down to Eva's Pond. More than a third.
+TOM: And it went up as it went in, didn't it?
+SARAH: It did. The corners hung on sloping arms. Squeeze them together, the arms stand up, and the body rises thirty centimetres. Let the cable out, and the body sinks and presses the bucket into the ground.
+TOM: Here's the lesson in that one. A squeeze and a lift are the same movement, seen from two sides. But look at when it's hardest. When the arms lie flat, the cable has to pull with about one kilonewton. That's like hanging a hundred kilos on it. By the end, it takes only a third of that.
+SARAH: It's the same as pushing a car. Getting started is the hard part.
+TOM: So then, design six. The Grip Digger.
+SARAH: Design six throws out the bucket, and the sloping arms too. Instead there are four pointed plates, one on each corner. Each plate hangs on a hinge, ninety centimetres up.
+TOM: And one hinge gives you three jobs.
+SARAH: Exactly. Points down, they dig. Points in, all four tips meet in the middle and make a bowl for carrying rock. Points up, they fold out of the way, and the middle is clear for the drill.
+TOM: I like that one. What holds the corners together?
+SARAH: A zigzag fence. Think of an old lift gate, or one of those folding coat racks. Forty eight identical steel bars, pinned where they cross. It folds from two metres down to one and a half.
+TOM: But it gave something up.
+SARAH: It did, and hold on to this, because it matters later. Without the sloping arms, it no longer rises thirty centimetres. The body stays at one height. When the bowl is closed, there's only twenty four centimetres under it. On a track full of boulders, it's going to hit something.
+TOM: Remember that number. Twenty four.
+SARAH: Then came design seven, the Wedge Module. It asks a simple question. If one corner works, why not just build more of them?
+TOM: So it's a kit.
+SARAH: It's a kit. One corner, repeated. Join three for a triangle, four for a square, five, six, or two squares end to end. We called that last one the two by three.
+TOM: And which one won?
+SARAH: For the forest track, the square, or the two by three. Both fit the two metre track when they're squeezed. The two by three carries about seventy percent more rock, in two bowls.
+TOM: What about the triangle? It must be the cheapest.
+SARAH: It is, and all three wheels always touch the ground, just like a three-legged stool. But squeezed and loaded, it tips over at about twenty six degrees. That's too close to the fifteen degree limit we work to, once it's bouncing around.
+TOM: Quick lesson on tipping, then. Picture where the weight sits. Draw a line straight down from it. As long as that line lands between the wheels, you stay upright. Go narrower, or carry the weight higher, and the line reaches the edge sooner.
+SARAH: And design seven also put a big sand auger down the middle. It drills, it holds the tips of the plates, and it can work as an anchor in the ground.
+TOM: Okay, that's the story so far. Now, the new ideas. First one. The central stack, the part that ties all the corners together, gets a winch. The digger ties a rope to a big tree, and pulls itself uphill with a load of rocks.
+SARAH: And the nice surprise is how well it suits the middle. Start with the direction. This machine drives any way it likes. So the winch should pull any way it likes.
+TOM: How do you do that?
+SARAH: Lay the drum flat. Make it a ring, sitting round the centre column, like a cotton reel standing on its end. The rope can come off on any side. A little arm swings round to guide it.
+TOM: And the height?
+SARAH: That's the second nice surprise. Loaded up, the weight of the digger is centred about ninety centimetres off the ground. The drum fits in the space at eighty seven.
+TOM: Here's why that matters. Imagine pulling a tall fridge up a ramp. Tie the rope at the bottom, and the fridge wants to fall over backward. Tie it at the top, and you can pull it onto its face. Tie it level with the weight, and it just comes along.
+SARAH: So how strong does it need to be? Let's say four hundred kilos, with the rock, the winch and the new forks. On the steepest part of the track, it takes about nine tenths of a kilonewton. Roughly a ninety five kilo pull.
+TOM: And off the track, on the open hillside?
+SARAH: That's about twenty four degrees. There it takes about two kilonewtons. And if a wheel jams on a rock, it could double. So we'd plan for four.
+TOM: Is there a trick to make that easier?
+SARAH: A pulley at the tree. The rope goes up, round the pulley and back to the machine. The winch only has to pull half as hard. You pay for it with twice the rope, and half the speed.
+TOM: Nothing's free.
+SARAH: Nothing's free. But the energy is small. Fifty metres up the steepest bit takes about eight minutes, and around twenty five watt hours. That's about two phone charges.
+TOM: And going down?
+SARAH: The same rope can lower a full load of rock gently. That might turn out to be the bigger win. It does need a drive that can't run backward, and a brake that locks if the power fails.
+TOM: What worries you about it?
+SARAH: Three things. One, the zigzag frame is made to fold. If the rope only pulls on the middle, it will try to fold it. So two straps run from the winch to the two uphill corners, and the size pins stay locked.
+TOM: Two?
+SARAH: The rope. A tight rope that breaks is dangerous. Nobody stands near it, nobody stands in line with it, and nobody stands below the machine.
+TOM: And three?
+SARAH: The tree. It has to be big, alive and healthy. Use a wide strap, low on the trunk, never bare rope or chain. And get someone who knows trees to look at it first.
+TOM: Right, second idea. The fork is a screw, so the wheel can be set high or low.
+SARAH: And this fixes the problem from design six. Remember the number?
+TOM: Twenty four centimetres under the bowl.
+SARAH: With thirty centimetres of screw, that becomes fifty four. It also brings back the lift that design five had. So you can start high, point the plates down, and screw the body lower to press them into the ground.
+TOM: And because each corner has its own screw?
+SARAH: You can level it. On a slope, the downhill wheels go long and the uphill wheels stay short, and the bowl of rocks sits flat. At the narrow size, it can level out eleven degrees. The steepest track is eight.
+TOM: So it could ride up the whole track, level, on a rope.
+SARAH: That's the picture, yes.
+TOM: Now for the screw itself. What turns it?
+SARAH: This is Justin's answer, and I like it. The motor that's already there. Every wheel has a steering motor on top, to point it left or right. So make the stem of the fork a big thread, running through a fixed nut. [slow]Now keep steering. Round, and round, and round.[/slow] The whole wheel spins on the spot like a top, and that corner climbs.
+TOM: So steering a little bit steers. And steering a lot lifts.
+SARAH: One motor, two jobs. A quarter turn steers, and changes the height by about three millimetres. You'd never notice. A full turn lifts it twelve millimetres. Twenty-five turns gives you the whole thirty centimetres.
+TOM: But then the wheel might stop pointing the wrong way.
+SARAH: [pause] It hardly matters. A wheel works just as well backward. So it can stop at any half turn, which is every six millimetres, and still point where you want.
+TOM: That's neat. Is the motor strong enough?
+SARAH: On paper, yes. The hard part isn't the lifting. Twisting a parked tyre on the ground takes maybe twenty to thirty newton metres. Lifting the corner only adds about five. And the steering motor in the earlier design gives about fifty.
+TOM: So most of the work is rubbing rubber on dirt.
+SARAH: Most of it. And that's the main worry. Twenty-five turns on one spot will grind a hole in soft ground, and wear the tyre. So do it on rock, or on a steel plate.
+TOM: And why doesn't it slide back down when you stop?
+SARAH: Because the thread is shallow. Think of a long gentle ramp, wrapped round a pole. The ramp is gentle enough that friction holds the load. A car jack works the same way. But shaking makes it slip more easily, and a rock can knock the wheel sideways. So the steering needs a brake.
+TOM: What else does it need?
+SARAH: Two small things. The wheel has a motor too, and its cable would wind up like a phone cord. So the power goes through a slip ring, a contact that can turn for ever. And a counter, so it knows which turn it's on. Not just which way it's pointing.
+TOM: Do all four corners wind together, or one at a time?
+SARAH: Justin wants to see both, so let's do both. All together, first. All four wheels spin, and the whole body rises, level, like a lift. It's quick. If the motors do ten turns a minute, and that's a guess, it's up in two and a half minutes.
+TOM: And the catch?
+SARAH: All four tyres are slipping at once, so nothing is holding the machine still. If they all twist the same way, the body wants to turn the other way. So give two corners a left-hand thread. Then two wheels spin one way, two spin the other, and the twists cancel.
+TOM: And one at a time?
+SARAH: One wheel spins, and three stand still and hold on. It takes a quarter of the power, and it's much safer on a slope. But it's four times slower. About ten minutes for the whole lift. And you have to go in small steps, round and round the corners, like tightening the nuts on a car wheel.
+TOM: Why small steps?
+SARAH: Because a table with one long leg rocks. Wind one corner up by five centimetres, and the body leans about a degree and a half. That's fine. Wind it up by thirty, and the load is balanced on two legs.
+TOM: So which one wins?
+SARAH: [slow]Together to lift. One at a time to level.[/slow] On flat rock, wind all four and rise. On a rough track, let each corner find its own height. The same motors do both. It's only a different program.
+TOM: There has to be a catch with going high.
+SARAH: There is. High means tippy. Down low, squeezed and loaded, it tips at about forty degrees. All the way up, it's about thirty two. So go high to clear a rock or to level the load, and then come back down.
+TOM: Let's wrap up. What do we build first?
+SARAH: One corner. One mast, one wheel, one threaded fork, and one steering motor. Put a hundred kilos on it, and spin it up and down. Do it on rock, then on dirt. Count the turns, time it, and look at the hole.
+TOM: And for the winch?
+SARAH: Before buying any winch, do a pull test. Tow a loaded trolley up the track with a crane scale on the rope. That one number tells us how good our guesses are.
+TOM: Which leaves two questions for Justin. Should the winch ride on the machine, or stay at the tree? And how fast can that steering motor really turn?
+SARAH: These are still ideas with estimated numbers. An engineer needs to check the winch, the straps and the screws before anyone hauls rock.
+TOM: The handout has the pictures. Next time, we go back up the hill, and grow the forest track one flush of water at a time.
+SARAH: The voices today are synthetic. [slow]This has been Ground Truth.[/slow]

@@ -45,12 +45,32 @@ Episodes run 14 to 19 minutes (about 81 minutes in total) and ends with economic
 | 19 | The Mountain Buggy: shared wheel corners, gearing and climbing, tipping, the height lever, steer by wire, range, cost, safety | [MP3](audio/Ep19-The-Mountain-Buggy.mp3) | [text](scripts/ep19-the-mountain-buggy.txt) |
 | 20 | Cutting the forest track: route search, hairpins, turning on the spot, the creek, and rock slabs instead of soil | [MP3](audio/Ep20-Cutting-the-Forest-Track.mp3) | [text](scripts/ep20-cutting-the-forest-track.txt) |
 | 21 | Same trees, two machines: 194 trees by 2018 laser and 2026 drone, why +1.1 m is not yet growth, and the trees that got shorter | [MP3](audio/Ep21-Same-Trees-Two-Machines.mp3) | [text](scripts/ep21-same-trees-two-machines.txt) |
+| 22 | The rock digger: squeezing to fit the track, hinged plates, a tree winch on the centre stack, and steering motors that wind the forks up and down | [MP3](audio/Ep22-The-Rock-Digger.mp3) | [text](scripts/ep22-the-rock-digger.txt) |
+| 23 | Growing the forest track: loosen, flush and reset, digging against width, floods, and winching from tree to tree | [MP3](audio/Ep23-Growing-the-Forest-Track.mp3) | [text](scripts/ep23-growing-the-forest-track.txt) |
+| 24 | Look up: crown against height, why radius squared rules, and flying under the crown to measure stems and forks | [MP3](audio/Ep24-Look-Up.mp3) | [text](scripts/ep24-look-up-measuring-stems-and-forks.txt) |
+
+**Handouts for Ep22 to Ep24:** the rock digger ([page](handouts/ep22-the-rock-digger.md), [PDF](handouts/ep22-the-rock-digger.pdf)), growing the forest track ([page](handouts/ep23-growing-the-forest-track.md), [PDF](handouts/ep23-growing-the-forest-track.pdf)), and look up ([page](handouts/ep24-look-up.md), [PDF](handouts/ep24-look-up.pdf)).
 
 **Follow-along figures for Ep16–18:** [PDF](figures/Ground-Truth-Ep16-18-figures.pdf), with each image in [figures](figures).
 
 The DAESim2 runs behind Ep11–12 are in [DAESimTreeCell/pasture](https://github.com/jborevitz/DAESimTreeCell/blob/main/pasture/REPORT.md) (Taghikhah, Borevitz, Costanza & Voinov 2022, *Ecological Modelling* 468:109930; DAESim2 by Alex Norton, NortonAlex/DAESIM commit 4aa6858). The zone model behind Ep10 is in [research/snowy3-zone-model.md](research/snowy3-zone-model.md) with [CSV](research/snowy3_zone_model.csv). The research behind Ep6–8 is in [research/Grassland conservation and regen investment.md](research/Grassland%20conservation%20and%20regen%20investment.md).
 
 **Snowy 3.0 test (1M ha, $1B/yr, 10 MtCO2/yr).** 10 Mt over 1M ha needs 10 tCO2/ha/yr on every hectare. Soil carbon gives roughly 0.4 to 2.2 tCO2/ha/yr, front-loaded and saturating (Sanderman et al. 2010). Trees can't go on the native grassland. A blended full build gives roughly 1.5 to 4 MtCO2/yr (our estimate), with droughts possibly net negative. So 10 Mt is a theoretical upper bound, not an achievable average even in wet years. At ~$38/ACCU carbon pays well under $1000/ha/yr, so the case rests on the bundle of production, water, biodiversity and carbon.
+
+### Key sources (Episode 24)
+**Our own data.** Avonside laser survey, 2018 (734 trees), and the Duffy Ainslie drone cloud, December 2026 (81 trees, 38 with traced limbs, 29 with fitted trunk slices). No stem has been taped yet.
+
+- Jucker T, Coomes DA et al. (2017) *Global Change Biology* 23:177–190. [doi:10.1111/gcb.13388](https://doi.org/10.1111/gcb.13388)
+- Brede B, Herold M et al. (2022) *Remote Sensing of Environment* 280:113180. [doi:10.1016/j.rse.2022.113180](https://doi.org/10.1016/j.rse.2022.113180)
+- Lau A, Herold M et al. (2018) [Branch architecture of tropical trees](https://cifor-icraf.org/publications/pdf_files/articles/ALau1802.pdf). *Trees*
+- Scher CL, Griffoul E, Cannon CH (2019) *Trees* 33:1385–1397. [doi:10.1007/s00468-019-01866-x](https://doi.org/10.1007/s00468-019-01866-x). Leafless trees
+- Arseniou G, MacFarlane DW, Raumonen P (2025) *Trees* 39:24. [doi:10.1007/s00468-024-02597-4](https://doi.org/10.1007/s00468-024-02597-4)
+- [DJI Mini 5 Pro specifications](https://www.dji.com/ca/mini-5-pro/specs?set_region=CA): camera tilt -90° to 55°, focus from 0.5 m
+
+### Key sources (Episodes 22 and 23)
+**Our own designs.** The digger and track design pages, versions 4 to 8, 30 December 2026. Loads, angles and digging volumes are our own estimates, not tests; the assumptions are listed in each [handout](handouts).
+
+- *Ep23.* [Rock chute design guidelines](https://bwsr.state.mn.us/sites/default/files/2021-07/Appendix%2011_Rock%20Chutes%20Design%20Guidelines.pdf) (Minnesota Board of Water and Soil Resources); [NSW controlled activity approvals](https://www.water.dcceew.nsw.gov.au/our-work/licensing-and-approvals/controlled-activity-approvals).
 
 ### Key sources (Episodes 19 to 21)
 **Our own designs and data.** [solarbike](https://github.com/jborevitz/solarbike): the [buggy](https://jborevitz.github.io/solarbike/mountain-buggy/) and its design note, and the forest track notes, maps and time-lapse on branch `new-forest-track`. [ForestPoints2Trees](https://github.com/jborevitz/ForestPoints2Trees/tree/main/sites/ribbon-oaks): Ribbon Oaks flights, tree heights and names. Rock slabs in the turns: Justin Borevitz, field observation, 30 December 2026. The stone wall sums in Ep20 are a worked example, not a design.
